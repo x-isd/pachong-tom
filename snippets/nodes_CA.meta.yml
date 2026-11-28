@@ -64,25 +64,23 @@ proxies:
   server: 51.222.136.236
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,537,538|🇨🇦CA-51.222.155.113-0460 | 2.0...
+  name: 306,378,519,537,538|🇨🇦CA-51.222.155.113-0460 | 2.0...
   password: Y6R9pAtvxxzmGC
   port: 5601
   server: 51.222.155.113
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,537,538|🇨🇦CA-51.79.49.116-0461 | 3.315...
+  name: 306,378,519,537,538|🇨🇦CA-51.79.49.116-0461 | 3.315...
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 51.79.49.116
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,477,482,519,537,538|🇨🇦CA-51.222.12.127-0231 | 9.68...
+  name: 306,378,519,537,538|🇨🇦CA-51.222.12.127-0231 | 9.68...
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
-  sub_tag: A004-260618
   type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 306,378,519,537,538|🇫🇷FR-167.17.64.27-0210 | 16.83...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -101,9 +99,31 @@ proxies:
   port: 19999
   server: 167.17.64.22
   type: ss
+- name: '306,340,523,524|🇨🇦_加拿大 (10) #1'
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 23.227.38.61
+  servername: 44-ml-1.ccc4vortex.top
+  skip-cert-verify: true
+  sni: 44-ml-1.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-1.ccc4vortex.top
+    path: /images
+- name: '306,340|🇲🇾 马来西亚 | MYS #3'
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 23.227.38.61
+  skip-cert-verify: true
+  sni: 44-ml-1.ccc4vortex.top
+  type: trojan
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 340,456,494,502,514,551,580|🇨🇦CA_21|715KB/s|A004-260618 01
+  name: '340,453,456,502,514,551|🇨🇦[www.v2nodes.com] vless-CA-1... #4'
   network: raw
   port: 443
   reality-opts:
@@ -111,12 +131,33 @@ proxies:
     short-id: f98843107912e782
   server: 209.200.246.148
   servername: www.cloudflare.com
-  tls: false
+  tls: true
   type: vless
   uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: neurex
+  name: 340|🇨🇦 加拿大 | CAN
+  network: grpc
+  port: 443
+  server: 79.141.166.81
+  servername: hazelforge.xyz
+  tls: true
+  type: vless
+  uuid: ba373a70-295f-482d-a471-8bc17b54e23b
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '340|🇨🇦 加拿大 | CAN #1'
+  network: grpc
+  port: 443
+  server: 79.141.166.81
+  servername: hazelforge.xyz
+  tls: true
+  type: vless
+  uuid: ba373a70-295f-482d-a471-8bc17b54e23b
 - cipher: aes-128-gcm
-  country: 🇸US
-  name: 356,378,435,523,524,537,538|🇨🇦CA-149.22.95.183-0221 | 92.1...
+  name: 356,378,523,524,537,538|🇨🇦CA-149.22.95.183-0221 | 92.1...
   password: shadowsocks
   port: 443
   server: 149.22.95.183
@@ -180,14 +221,12 @@ proxies:
   udp: true
   uuid: 52704bc6-015d-4c36-bead-87053a8a9641
 - cipher: rc4-md5
-  name: 378,477,482,537,538|🇨🇦CA-137.184.174.93-0198 | 38....
+  name: 378,537,538|🇨🇦CA-137.184.174.93-0198 | 38....
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 137.184.174.93
-  sub_tag: A004-260618
   type: ss
-  udp: true
-- name: 378,453,456,494,536,537,538|🇨🇦CA-216.152.147.93-0166 | 0.0...
+- name: 378,456,536,537,538|🇨🇦CA-216.152.147.93-0166 | 0.0...
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
@@ -213,7 +252,7 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,494,508,509,536,537|🇦CA-134.122.41.160-0633 #1'
+  name: '378,508,509,536,537|🇦CA-134.122.41.160-0633 #1'
   network: http
   port: 3389
   server: 134.122.41.160
@@ -984,123 +1023,10 @@ proxies:
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: '438,453,456,494,508,509|美国 296 #1'
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: '@vpnine1'
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: '438,453,456,477,482,494,508,509|美国 288 #1'
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 23.162.200.198
-  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  skip-cert-verify: false
-  sub_tag: M002-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- name: '453,456,580|🇨🇦加拿大丨yoyapai.com #6'
-  network: httpupgrade
-  port: 2052
-  server: 104.21.88.174
-  tls: false
-  type: vless
-  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
-  ws-opts:
-    headers:
-      Host: nexo.xelviro.ir
-    path: '%2Fwss'
-- client-fingerprint: chrome
-  name: '453,456,580|CA加拿大丨yoyapai.com #5'
-  network: ws
-  port: 8443
-  server: ad-013.pixel9xdmq.info
-  servername: ad-013.pixel9xdmq.info
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 304a1e62-eb26-4b44-994e-b96a70fff9b4
-  ws-opts:
-    headers:
-      Host: ad-013.pixel9xdmq.info
-    path: '%2F'
-- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #168'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.208
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #4'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.133
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- alterId: 0
-  cipher: auto
-  name: '453,456,475,480,494|🔥Join+Telegram:@Farah_VPN🟣 #9483'
-  network: ws
-  port: '443'
-  server: hk2.998998.best
-  servername: server15.9966338.xyz
-  skip-cert-verify: false
-  sni: server15.9966338.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
-  ws-opts:
-    headers:
-      Host: server15.9966338.xyz
-    path: /asivewritten
-- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #5'
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
-  tls: false
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: '%2Fxiron'
-- client-fingerprint: unsafe
-  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #13'
-  network: ws
-  port: 443
-  server: 172.64.149.88
-  servername: top-e4s.pages.dev
-  tls: true
-  type: vless
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-  ws-opts:
-    headers:
-      Host: top-e4s.pages.dev
-    path: '%2F'
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #14'
+  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #7'
   network: ws
   port: 443
   server: 104.17.147.208
@@ -1113,8 +1039,95 @@ proxies:
     headers:
       Host: b.rack.sxsc.dpdns.org
     path: '%2F%3Fed%3D2048'
+- name: '453,456|🇨🇦加拿大丨yoyapai.com #1'
+  network: httpupgrade
+  port: 2052
+  server: 104.21.88.174
+  tls: false
+  type: vless
+  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
+  ws-opts:
+    headers:
+      Host: nexo.xelviro.ir
+    path: '%2Fwss'
+- client-fingerprint: chrome
+  name: '453,456|CA加拿大丨yoyapai.com #1'
+  network: ws
+  port: 8443
+  server: ad-013.pixel9xdmq.info
+  servername: ad-013.pixel9xdmq.info
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 304a1e62-eb26-4b44-994e-b96a70fff9b4
+  ws-opts:
+    headers:
+      Host: ad-013.pixel9xdmq.info
+    path: '%2F'
+- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #4'
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.208
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: '%2Fassignment'
+- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #5'
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.133
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: '%2Fassignment'
+- alterId: 0
+  cipher: auto
+  name: '453,456,475,480|🇦CA加拿大 #1'
+  network: ws
+  port: 443
+  server: hk2.998998.best
+  servername: server15.9966338.xyz
+  skip-cert-verify: false
+  sni: server15.9966338.xyz
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
+  ws-opts:
+    headers:
+      Host: server15.9966338.xyz
+    path: /asivewritten
+- name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #20'
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: '%2Fxiron'
 - client-fingerprint: unsafe
-  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #15'
+  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #6'
+  network: ws
+  port: 443
+  server: 172.64.149.88
+  servername: top-e4s.pages.dev
+  tls: true
+  type: vless
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  ws-opts:
+    headers:
+      Host: top-e4s.pages.dev
+    path: '%2F'
+- client-fingerprint: unsafe
+  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #8'
   network: ws
   port: 443
   server: 172.64.152.19
@@ -1126,36 +1139,12 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: '%2Ftyxyws'
-- client-fingerprint: chrome
-  name: '453|CA加拿大(mibei77.com 米贝节点分享) #3'
-  network: ws
-  port: 443
-  server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  tls: true
-  type: vless
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  ws-opts:
-    path: '%2F'
-- client-fingerprint: qq
-  name: '453|CA加拿大(mibei77.com 米贝节点分享) #5'
-  network: ws
-  port: 2087
-  server: fu.baiproxy.us.ci
-  servername: fu.baiproxy.us.ci
-  tls: true
-  type: vless
-  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
-  ws-opts:
-    headers:
-      Host: fu.baiproxy.us.ci
-    path: '%2F%3Fed%3D2560'
 - alpn:
   - h3
   - h2
   - http/1.1
   client-fingerprint: ios
-  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #16'
+  name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #9'
   network: ws
   port: 443
   server: 172.67.67.89
@@ -1167,7 +1156,35 @@ proxies:
     headers:
       Host: 1.proxy2.us.ci.
     path: '%2F%3Fed%3D2560'
-- name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #17'
+- name: 453,456|🇫🇷FR_103|1.0MB/s|A001-260618 [...
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    path: '%2F'
+- alterId: 0
+  cipher: auto
+  name: '453,456,508,509|美国 260 #1'
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: chrome
+  name: 453,456|🇺🇸US_632|720KB/s|S004-260618 [...
+  network: tcp
+  port: 443
+  server: kuruish.org
+  servername: kuruish.org
+  tls: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #10'
   network: ws
   port: 8443
   server: 104.26.7.96
@@ -1178,18 +1195,7 @@ proxies:
     headers:
       Host: edgetunnel-pages-di9.pages.dev
     path: '%2F'
-- name: '453|CA加拿大(mibei77.com 米贝节点分享) #8'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 104.17.187.57
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: '%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw'
-- name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #18'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #11'
   network: ws
   port: 443
   server: 172.66.47.202
@@ -1200,18 +1206,7 @@ proxies:
     headers:
       Host: edgetunnel-pages-di9.pages.dev
     path: '%2F'
-- name: '453|CA加拿大(mibei77.com 米贝节点分享) #10'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 104.17.22.231
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: '%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw'
-- name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #19'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #12'
   network: ws
   port: 443
   server: 188.114.96.172
@@ -1223,7 +1218,7 @@ proxies:
     headers:
       Host: EDGETUNNEL-PAGES-DI9.PAGES.DEV
     path: '%2Fws%2Fproxyip%3Dproxyip.us.cmliussss.net%3A443%2Cproxyip.nl.cmliussss.net%3A443%2Cproxyip.tp1.090227.xyz%3A443%2Cproxyip.fr.cmliussss.net%3A443%2Cproxyip.kr.cmliussss.net%3A443'
-- name: '453,456|CA加拿大(mibei77.com 米贝节点分享) #20'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #13'
   network: ws
   port: 2087
   server: 188.114.97.26
@@ -1235,100 +1230,7 @@ proxies:
     headers:
       Host: EDGETUNNEL-PAGES-DI9.PAGES.DEV
     path: '%2Fws%2Fproxyip%3Dproxyip.us.cmliussss.net%3A443%2Cproxyip.nl.cmliussss.net%3A443%2Cproxyip.tp1.090227.xyz%3A443%2Cproxyip.fr.cmliussss.net%3A443%2Cproxyip.kr.cmliussss.net%3A443'
-- client-fingerprint: chrome
-  name: '453,456,494,508,509|美国 809 #1'
-  network: tcp
-  port: 443
-  server: 66.163.113.9
-  servername: kuruish.org
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: kuruish.org
-- alterId: 0
-  cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #7269'
-  network: tcp
-  port: 1270
-  server: 134.195.196.154
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '453,456|🇨🇦CA_37|83KB/s|M003-260806 [2d... #1'
-  network: tcp
-  port: 2093
-  reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: 8a9725533854a7e8
-  server: 185.71.216.94
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '453,456|🇨🇦CA_38|337KB/s|B007-260618 [5... #1'
-  network: tcp
-  port: 2093
-  reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: 8a9725533854a7e8
-  server: 185.71.216.95
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '453,456|🇨🇦CA_36|343KB/s|M003-260806 [6... #1'
-  network: tcp
-  port: 2093
-  reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: 8a9725533854a7e8
-  server: 185.71.216.177
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
-- alterId: 0
-  cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #7445'
-  network: tcp
-  port: 1270
-  server: 158.51.121.246
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #8178'
-  network: raw
-  port: '18000'
-  server: 23.162.200.198
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- name: '456|CA加拿大(mibei77.com 米贝节点分享) #21'
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  sni: jiangjc.pages.dev
-  type: trojan
-  ws-opts:
-    path: '%2F'
-- name: '456|CA加拿大(mibei77.com 米贝节点分享) #22'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #15'
   network: ws
   port: 443
   server: 134.199.213.162
@@ -1338,7 +1240,7 @@ proxies:
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   ws-opts:
     path: '%2F'
-- name: '456|CA加拿大(mibei77.com 米贝节点分享) #23'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #16'
   network: ws
   port: 443
   server: 195.133.76.254
@@ -1348,9 +1250,23 @@ proxies:
   uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
   ws-opts:
     path: '%2F'
+- alterId: 64
+  cipher: auto
+  name: 456|🇺🇸US_601|371KB/s|F003-260618 [...
+  network: ws
+  port: 30004
+  server: 38.11.69.48
+  servername: www.83761815.xyz
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.83761815.xyz
+    path: /path/1698843555400
 - alterId: 0
   cipher: auto
-  name: '456,494|🔥Join+Telegram:@Farah_VPN🟣 #7746'
+  name: 456|🇺🇸US_716|559KB/s|S004-260618 [...
   network: ws
   port: 80
   server: 172.67.187.145
@@ -1362,6 +1278,82 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws?ed=2048
+- name: 456|🇨🇦CA_19|1.1MB/s|A004-260618 [5...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.48
+  sni: courses.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: 456|🇨🇦CA_23|881KB/s|T001-260618 [0...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.152
+  sni: learn.connectingpeoplewithgreatjobs.com
+  type: trojan
+- client-fingerprint: chrome
+  name: 456|🇨🇦CA_51|785KB/s|M003-260806 [0...
+  network: tcp
+  port: 443
+  server: 66.163.113.9
+  servername: kuruish.org
+  tls: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 456|🇨🇦CA_53|1.3MB/s|M003-260806 [1...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: leviko-ca4436.shopingggg.ir
+  sni: blog.connectingpeoplewithgreatjobs.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 456|🇨🇦CA_3|1.2MB/s|C002-260622 [1d...
+  network: raw
+  port: 18000
+  server: 134.195.196.211
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- name: 456|🇨🇦CA_22|1.1MB/s|T001-260618 [2...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.74
+  sni: api.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: 456|🇨🇦CA_18|1.4MB/s|M003-260806 [8...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.201
+  sni: resources.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: 456|🇨🇦CA_21|963KB/s|M003-260806 [d...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.85
+  sni: cdn.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: 456|🇨🇦CA_14|1.3MB/s|A004-260618 [f...
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.89
+  sni: www.connectingpeoplewithgreatjobs.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 456|🇨🇦CA_31|1.6MB/s|C002-260622 [f...
+  network: raw
+  port: 18000
+  server: 23.162.200.198
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - name: 460|加拿大_多伦多
   network: ws
   port: 443
@@ -2974,7 +2966,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5493'
+  name: '461|加拿大_多伦多 #204'
   network: ws
   port: 2086
   server: 104.19.47.22
@@ -2994,7 +2986,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #6206'
+  name: '461|加拿大_多伦多 #206'
   network: ws
   port: 2086
   server: www.visa.com
@@ -3014,7 +3006,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5048'
+  name: '461|加拿大_多伦多 #208'
   network: ws
   port: 2086
   server: 162.159.140.19
@@ -3256,7 +3248,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5404'
+  name: '461|加拿大_多伦多 #232'
   network: ws
   port: 2086
   server: 104.18.15.19
@@ -3296,7 +3288,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #6735'
+  name: '461|加拿大_多伦多 #236'
   network: ws
   port: 2086
   server: russia.com
@@ -3410,7 +3402,7 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5595'
+  name: '461|加拿大_多伦多 #242'
   network: ws
   port: 2086
   server: 104.26.13.31
@@ -3475,11 +3467,10 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #8964'
+  name: '461|加拿大_多伦多 #248'
   network: ws
-  port: '443'
+  port: 443
   server: capellare.com
-  servername: capellare.com
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -3737,9 +3728,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5527'
+  name: '461|加拿大_多伦多 #275'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.20.17.186
   tls: false
   type: vmess
@@ -3802,11 +3793,10 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9729'
+  name: '461|加拿大_多伦多 #281'
   network: ws
-  port: '443'
+  port: 443
   server: sareikela.com
-  servername: sareikela.com
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -4089,7 +4079,7 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5823'
+  name: '461|加拿大_多伦多 #303'
   network: ws
   port: 443
   server: 172.67.170.13
@@ -4102,11 +4092,10 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5053'
+  name: '461|加拿大_多伦多 #304'
   network: ws
-  port: '443'
+  port: 443
   server: 172.67.170.11
-  servername: linde06.indiavideo.sbs
   tls: true
   type: vmess
   uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
@@ -4155,7 +4144,7 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461,508,509|其他 077 #1'
+  name: '461,508,509|其他 069 #1'
   network: ws
   port: 443
   server: linde06.indiavideo.sbs
@@ -4260,11 +4249,10 @@ proxies:
     path: /link
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #8986'
+  name: '461|加拿大_多伦多 #315'
   network: ws
-  port: '443'
+  port: 443
   server: cdnjs.com
-  servername: hdfy1c3.iraniancpi.uk
   tls: true
   type: vmess
   uuid: 6b880b07-e952-4c0b-b4a3-6c9ac4cf9d3f
@@ -4313,11 +4301,10 @@ proxies:
     path: /afrhms16v.bestxray.buzz/linkws
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5055'
+  name: '461|加拿大_多伦多 #319'
   network: ws
-  port: '443'
+  port: 443
   server: 173.245.59.8
-  servername: 77h2quiet-dream-5c34.foratay741.workers.dev
   tls: true
   type: vmess
   uuid: 1052f24e-7b09-45eb-b0c5-d858eb124192
@@ -4431,11 +4418,10 @@ proxies:
     path: /LINKWS
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9470'
+  name: '461|加拿大_多伦多 #328'
   network: ws
-  port: '443'
+  port: 443
   server: hms19.best-tizi.top
-  servername: hms19.best-tizi.top
   tls: true
   type: vmess
   uuid: 62aa5f80-0328-4004-a375-7f5a59df4022
@@ -4445,11 +4431,10 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9017'
+  name: '461|加拿大_多伦多 #329'
   network: ws
-  port: '443'
+  port: 443
   server: a.baradiha.com
-  servername: a.baradiha.com
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -4524,11 +4509,10 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #7096'
+  name: '461|加拿大_多伦多 #335'
   network: ws
-  port: '443'
+  port: 443
   server: 104.21.83.208
-  servername: afrhms16v.bestxray.buzz
   tls: true
   type: vmess
   uuid: f584de15-2034-4170-a723-f48c2bae5e0f
@@ -4552,9 +4536,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5408'
+  name: '461|加拿大_多伦多 #337'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.18.57.111
   tls: false
   type: vmess
@@ -4678,9 +4662,9 @@ proxies:
     path: /api/v3/download.getFile
 - alterId: 0
   cipher: auto
-  name: '462,494|🔥Join+Telegram:@Farah_VPN🟣 #5067'
+  name: '462|加拿大_多伦多 #346'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.38.62
   servername: ''
   tls: false
@@ -4795,9 +4779,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5994'
+  name: '463|加拿大_渥太華 #12'
   network: ws
-  port: '2086'
+  port: 2086
   server: 23.227.38.6
   tls: false
   type: vmess
@@ -4808,9 +4792,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5463'
+  name: '463|加拿大_多伦多 #360'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.46.233
   tls: false
   type: vmess
@@ -4847,9 +4831,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5438'
+  name: '463|加拿大_多伦多 #365'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.45.13
   tls: false
   type: vmess
@@ -4860,7 +4844,7 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5064'
+  name: '463|加拿大_多伦多 #367'
   network: ws
   port: 2086
   server: 104.19.47.36
@@ -4873,9 +4857,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5507'
+  name: '463|加拿大_多伦多 #368'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.47.77
   tls: false
   type: vmess
@@ -4912,9 +4896,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5506'
+  name: '463|加拿大_多伦多 #373'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.47.77
   tls: false
   type: vmess
@@ -4964,9 +4948,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5425'
+  name: '463|加拿大_多伦多 #377'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.32.216
   tls: false
   type: vmess
@@ -5029,9 +5013,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5524'
+  name: '463|加拿大_多伦多 #386'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.59.89
   tls: false
   type: vmess
@@ -5081,9 +5065,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5519'
+  name: '463|加拿大_多伦多 #394'
   network: ws
-  port: '2052'
+  port: 2052
   server: 104.19.57.24
   tls: false
   type: vmess
@@ -5159,9 +5143,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5504'
+  name: '463|加拿大_多伦多 #401'
   network: ws
-  port: '2052'
+  port: 2052
   server: 104.19.47.75
   tls: false
   type: vmess
@@ -5172,9 +5156,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5426'
+  name: '463|加拿大_多伦多 #402'
   network: ws
-  port: '2052'
+  port: 2052
   server: 104.19.32.226
   tls: false
   type: vmess
@@ -5185,9 +5169,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5598'
+  name: '463|加拿大_多伦多 #403'
   network: ws
-  port: '2052'
+  port: 2052
   server: 104.26.7.152
   tls: false
   type: vmess
@@ -5366,9 +5350,9 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5443'
+  name: '463|加拿大_多伦多 #423'
   network: ws
-  port: '2095'
+  port: 2095
   server: 104.19.45.194
   tls: false
   type: vmess
@@ -5403,7 +5387,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '465,494|🔥Join+Telegram:@Farah_VPN🟣 #6205'
+  name: 465|14,16|加拿大 003
   network: ws
   port: 8080
   server: www.velvetmountain.shop
@@ -5417,7 +5401,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '465,508,509|加拿大 026 #1'
+  name: '465,508,509|加拿大 017 #1'
   network: tcp
   port: 22324
   server: 198.57.27.212
@@ -5591,35 +5575,6 @@ proxies:
   tls: false
   type: vmess
   uuid: db5afae4-ac23-41a6-8378-f307a9a47436
-- name: '475,480|CAyoyapai.com #1'
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
-  skip-cert-verify: false
-  sni: xstack.mahanfixe.workers.dev
-  tls: false
-  type: vless
-  udp: true
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
-- name: '475,480|🇨🇦加拿大丨yoyapai.com #3'
-  network: ws
-  port: 2052
-  server: 104.21.88.174
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
-  ws-opts:
-    headers:
-      Host: nexo.xelviro.ir
-    path: /wss
-    v2ray-http-upgrade: true
 - client-fingerprint: chrome
   name: '475,480|CA加拿大丨yoyapai.com #3'
   network: ws
@@ -5637,7 +5592,7 @@ proxies:
       Host: ad-013.pixel9xdmq.info
     path: /
 - client-fingerprint: chrome
-  name: 475,480,536,580|🇫🇷FR_106|745KB/s|B007-260618 0...
+  name: 475,480,536|🏁RELAY-104.18.152.208-1105
   network: ws
   password: humanity
   port: 443
@@ -5651,7 +5606,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 475,480,536,580|🇫🇷FR_385|1.1MB/s|B007-260618 0...
+  name: 475,480,536|🏁RELAY-104.18.152.133-0963
   network: ws
   password: humanity
   port: 443
@@ -5664,6 +5619,39 @@ proxies:
   udp: true
   ws-opts:
     path: /assignment
+- name: '475,476,480,481|CA加拿大(mibei77.com 米贝节点分享) (5) #1'
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  sni: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  udp: true
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: '475,476,480,481|CA加拿大(mibei77.com 米贝节点分享) (2) #1'
+  network: ws
+  port: 443
+  server: 104.17.147.208
+  servername: b.rack.sxsc.dpdns.org
+  skip-cert-verify: false
+  sni: b.rack.sxsc.dpdns.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
+  ws-opts:
+    headers:
+      Host: b.rack.sxsc.dpdns.org
+    path: /?ed=2048
 - client-fingerprint: unsafe
   name: '476,481|CA(mibei77.com 米贝节点分享) #1'
   network: ws
@@ -5682,80 +5670,97 @@ proxies:
     path: /
 - alpn:
   - h3
-  client-fingerprint: chrome
-  name: '476,481|CA加拿大(mibei77.com 米贝节点分享) (2) #1'
-  network: ws
-  port: 443
-  server: 104.17.147.208
-  servername: b.rack.sxsc.dpdns.org
-  skip-cert-verify: false
-  sni: b.rack.sxsc.dpdns.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 258ca28a-d982-4a40-b620-7c1c81108060
-  ws-opts:
-    headers:
-      Host: b.rack.sxsc.dpdns.org
-    path: /?ed=2048
-- client-fingerprint: unsafe
+  - h2
+  - http/1.1
+  client-fingerprint: ios
   name: '476,481|CA加拿大(mibei77.com 米贝节点分享) (3) #1'
   network: ws
   port: 443
-  server: 172.64.152.19
-  servername: jp3.yohototo.top
+  server: 172.67.67.89
+  servername: 1.proxy2.us.ci.
   skip-cert-verify: false
-  sni: jp3.yohototo.top
+  sni: 1.proxy2.us.ci.
   tls: true
   type: vless
   udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
   ws-opts:
     headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- cipher: chacha20-ietf-poly1305
-  name: '477,482|🇦CA_9|1010KB/s|M003-260806 [43... #1'
-  password: 575hiopq2h28yao6
-  port: 8080
-  server: leviko-ca8416.shopingggg.ir
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '477,482|🇦CA_7|278KB/s|C001-260618 [713... #1'
-  password: kxhnt5jtykd328cg
-  port: 8080
-  server: 15.235.57.6
-  sub_tag: C001-260618
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '477,482|🇦CA_8|70KB/s|S004-260618 [7235... #1'
-  password: 2cvhpvdg4x7mvbps
-  port: 8080
-  server: 54.39.96.233
-  sub_tag: S004-260618
-  type: ss
-  udp: true
-- name: '477,482|🇦CA_2|268KB/s|K001-260618 [8f7... #1'
-  password: None
-  port: 9443
-  server: 23.169.224.34
-  skip-cert-verify: true
-  sub_tag: K001-260618
+      Host: 1.proxy2.us.ci.
+    path: /?ed=2560
+- client-fingerprint: chrome
+  name: '476,481|CA加拿大(mibei77.com 米贝节点分享) (4) #1'
+  network: ws
+  port: 2087
+  server: 104.17.136.102
+  servername: rezanoori4295.pages.dev
+  skip-cert-verify: false
+  sni: rezanoori4295.pages.dev
   tls: true
-  type: http
+  type: vless
   udp: true
-  username: ''
-- name: '477,482|🇨🇦CA_5|314KB/s|R002-260618 [e0... #1'
-  port: 443
-  server: 206.223.183.16
-  skip-cert-verify: true
-  sub_tag: R002-260618
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: rezanoori4295.pages.dev
+    path: /
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '502,519,536,717|CA【高速节点：https://vip.a3f.xyz】36 #1'
+  network: ws
+  port: '443'
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
   tls: true
-  type: http
-  udp: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- alterId: 0
+  cipher: auto
+  name: '502,519,536,717|CA【高速节点：https://vip.a3f.xyz】37 #1'
+  network: ws
+  port: '443'
+  server: 172.64.145.93
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  tls: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '502,519,536,717|CA【高速节点：https://vip.a3f.xyz】38 #1'
+  network: ws
+  port: '443'
+  server: 104.18.42.163
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  tls: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- alterId: 0
+  cipher: auto
+  client-fingerprint: ''
+  name: '508,509|加拿大 006 #1'
+  network: tcp
+  port: 35034
+  server: 165.154.195.38
+  tls: false
+  type: vmess
+  uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
 - name: '508,509|加拿大 007 #1'
   network: ws
   packet-encoding: xudp
@@ -5771,16 +5776,35 @@ proxies:
     headers:
       Host: hhvl.hhapp.kdns.fr
     path: /l9vgjc
-- name: '508,509|加拿大 024 #1'
+- client-fingerprint: chrome
+  name: '508,509|加拿大 018 #1'
   network: tcp
-  port: 1003
-  server: 142.132.140.143
+  port: 443
+  server: 142.132.161.197
+  servername: followme.amin-1.ir
   skip-cert-verify: false
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 0e6cd6ca-fba2-4b86-923c-f0a021f7ad15
+  uuid: 2f5e1739-8007-4f66-9ea6-577f0e574976
+- client-fingerprint: chrome
+  flow: ''
+  name: '508,509|加拿大 019 #1'
+  network: ws
+  port: 15801
+  server: 142.171.156.182
+  servername: kejiland.freewarp.eu.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b65f4df7-f6af-42b2-877a-cef33f21675e
+  ws-opts:
+    headers:
+      Host: kejiland.freewarp.eu.org
+    path: /snippets/ip=proxyip.fxxk.dedyn.io:443?ed=2560
 - cipher: aes-256-cfb
   client-fingerprint: chrome
   name: 513|15|🇨🇦 加拿大|@ripaojiedian
@@ -5789,17 +5813,19 @@ proxies:
   server: 95.217.158.231
   tfo: false
   type: ss
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: neurex
-  name: 514|🇨🇦 加拿大 | CAN
-  network: grpc
-  port: 443
-  server: 79.141.166.81
-  servername: hazelforge.xyz
+- client-fingerprint: chrome
+  name: '519|🇨🇦[www.v2nodes.com] vless-CA-1... #3'
+  network: ws
+  port: 2083
+  server: www.visa.com
+  servername: v4-77j.pages.dev
   tls: true
   type: vless
-  uuid: ba373a70-295f-482d-a471-8bc17b54e23b
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+    path: /
 - name: '523,524|🇨🇦_加拿大 (4) #1'
   network: ws
   port: 443
@@ -6033,6 +6059,35 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
+  h2-opts: {}
+  http-opts: {}
+  name: 575|VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGP...
+  network: ws
+  port: 80
+  server: 15.235.41.200
+  skip-cert-verify: true
+  type: vmess
+  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  ws-opts:
+    path: /IOebhLMhl1CTbFHbL95myfRX2
+- alterId: 0
+  cipher: auto
+  h2-opts: {}
+  http-opts: {}
+  name: '575|VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGP... #1'
+  network: ws
+  port: 80
+  server: 51.79.102.253
+  servername: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+  skip-cert-verify: true
+  type: vmess
+  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  ws-opts:
+    headers:
+      HOST: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+    path: /IOebhLMhl1CTbFHbL95myfRX2
+- alterId: 0
+  cipher: auto
   name: '577|加拿大1 #4'
   network: tcp
   port: '45064'
@@ -6049,324 +6104,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 070f662b-3c75-4e7f-8381-287d6d8f45b2
-- name: '580|US美国(mibei77.com 米贝节点分享) #220'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.16.174.44
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #8'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.225
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #9'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.140
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #10'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.16.174.117
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- name: '580|US美国(mibei77.com 米贝节点分享) #229'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.219
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- name: '580|US美国(mibei77.com 米贝节点分享) #120'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.187
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #13'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.16.174.37
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #14'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.77
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- client-fingerprint: chrome
-  name: '580|CA加拿大丨yoyapai.com #4'
-  network: ws
-  port: 443
-  server: 162.159.8.42
-  servername: t1s1.rittbo.kdns.fr
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  ws-opts:
-    headers:
-      Host: t1s1.rittbo.kdns.fr
-    path: '%2F'
-- client-fingerprint: chrome
-  name: '580|🇨🇦CA加拿大丨yoyapai.com #15'
-  network: ws
-  port: 443
-  server: 104.26.2.173
-  servername: support.zoom.us.yxls.eu.cc
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 4d10c997-4781-4cd9-82c3-15453523e12c
-  ws-opts:
-    headers:
-      Host: support.zoom.us.yxls.eu.cc
-    path: '%2Fsg-melbi'
-- name: '580|🇨🇦加拿大丨yoyapai.com #4'
-  network: httpupgrade
-  port: 8080
-  server: www.speedtest.net
-  tls: false
-  type: vless
-  uuid: 443779ba-7694-44ce-95c1-2f10682de4fa
-  ws-opts:
-    headers:
-      Host: konkortur.sanjeshvipspeed.ir
-    path: '%2F'
-- name: '580|🇨🇦加拿大丨yoyapai.com #5'
-  network: httpupgrade
-  port: 8880
-  server: 104.17.121.110
-  tls: false
-  type: vless
-  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
-  ws-opts:
-    headers:
-      Host: svn-panel-team.lorqino.ir
-    path: '%2Fmmd'
-- name: '580|🇨🇦加拿大丨yoyapai.com #7'
-  network: httpupgrade
-  port: 8880
-  server: 104.17.121.110
-  tls: false
-  type: vless
-  uuid: c0a7e427-1034-485a-b5c7-4449bd04b28d
-  ws-opts:
-    headers:
-      Host: svn-panel-team.lorqino.ir
-    path: '%2Fmmd'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #16'
-  network: ws
-  port: 8880
-  server: 155.46.167.30
-  tls: false
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime50.workers.dev
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #17'
-  network: ws
-  port: 8880
-  server: 104.21.23.72
-  tls: false
-  type: vless
-  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
-  ws-opts:
-    headers:
-      Host: calm-haze-d105.21-7cd.workers.dev
-    path: '%2Fpyip%3DProxyIP.SG.CMLiussss.net'
-- name: '580|🇨🇦CA加拿大丨yoyapai.com #18'
-  network: ws
-  port: 8880
-  server: 104.21.23.72
-  tls: false
-  type: vless
-  uuid: 30a88c40-581e-4952-aa4c-8af95686ede0
-  ws-opts:
-    headers:
-      Host: rapid-lab-95ef.173-74c.workers.dev
-    path: '%2F'
-- name: '580|CA加拿大(mibei77.com 米贝节点分享) #28'
-  network: ws
-  password: humanity
-  port: 443
-  server: www.speedtest.net
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- name: '580|CA加拿大(mibei77.com 米贝节点分享) #29'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.17.111.8
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: '%2Fassignment'
-- name: '580|CA加拿大(mibei77.com 米贝节点分享) #32'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.16.174.71
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: '%2Fassignment'
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 580|🇨🇦CA_9|1.4MB/s|M002-260618 01
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: wo417FrFdjy7ZhccQ-VWGZEKcoCHSEfyWcJT1pIVc1Y
-    short-id: 3d3c1e645f763ee3
-  server: 158.69.112.254
-  servername: www.speedtest.net
-  tls: false
-  type: vless
-  uuid: 661f395d-b153-4199-a04b-693f5fe7f261
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 580|🇨🇦CA_14|575KB/s|A004-260618 01
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: kjiuPmjM4IutdZudHfcPZHEwcrBEFY4qBLlvfC6A_Ss
-    short-id: b9f8d3f8
-  server: 216.152.147.28
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: d9e4721d-cdac-44c7-bc91-117367eac194
-- name: 580|🇨🇦CA_27|1.2MB/s|A004-260618 01
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-ca-001.fastervpn.world
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 580|🇨🇦CA_28|1.3MB/s|A004-260618 01
-  network: raw
-  port: 41373
-  reality-opts:
-    public-key: m0GsZOAwvAJEaqh9aH6qfOmBKo0KW0jY_tJEC6KaDEU
-    short-id: 0e
-  server: 130.107.73.148
-  servername: google.com
-  tls: false
-  type: vless
-  uuid: a71c8954-66a8-4321-bedb-2336230d81ce
-- name: 580|🇨🇦CA_29|1.2MB/s|A004-260618 01
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 15.223.122.197
-  skip-cert-verify: true
-  sni: 15.223.122.197
-  tls: false
-  type: hysteria2
-- name: 580|🇨🇦CA_26|1.2MB/s|A004-260618 01
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 15.223.122.197
-  skip-cert-verify: true
-  sni: t.me
-  tls: false
-  type: hysteria2
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 580|🇨🇦CA_33|1.1MB/s|A004-260618 01
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: feWlxnxySxB9B9HiuC4NwoTe_6slRqaW-EULPN0yxjY
-    short-id: af7e79b5
-  server: 66.70.179.124
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: c8f9e08d-7d07-4059-9f71-0b014b9e0ec7
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 580|🇨🇦CA_34|802KB/s|A004-260618 01
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: feWlxnxySxB9B9HiuC4NwoTe_6slRqaW-EULPN0yxjY
-    short-id: af7e79b5
-  server: 66.70.179.124
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: c8f9e08d-7d07-4059-9f71-0b014b9e0ec7
-- client-fingerprint: firefox
-  name: 580|🇨🇦CA_38|1.5MB/s|A004-260618 01
-  network: raw
-  port: 2053
-  reality-opts:
-    public-key: k4l6TxwkBbx9DhZAFpByq5rfCWFSgyOex3f_eFe9CWU
-    short-id: 83f8317a948bb769
-  server: 66.70.179.198
-  servername: www.cloudflare.com
-  tls: false
-  type: vless
-  uuid: dc620cd6-a9d8-4a0f-8f18-006b895db77e
 - name: '727,728,729|🇨🇦 加拿大1 #2'
   password: 升级订阅解锁全部节点
   port: 443
