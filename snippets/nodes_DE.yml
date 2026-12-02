@@ -1,23 +1,4 @@
 proxies:
-- cipher: aes-256-gcm
-  name: '306,378,477,482,519,537|🇪DE-213.202.208.199-0471 #1'
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: '306,340,378,477,482,502,514,519,536,537,551|🇩🇪[www.v2nodes.com] trojan-DE-...
-    #4'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 356|🇩🇪1 |  1.6MB/s
   password: oXGp1+ihlfKg826H
@@ -422,9 +403,9 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇺🇸 美国 029
+  name: '378,508,509,536,537|🇪DE-64.190.63.111-0293 #1'
   network: ws
-  port: '8080'
+  port: 8080
   server: gg1.tanglu.xyz
   servername: ''
   skip-cert-verify: false
@@ -487,6 +468,39 @@ proxies:
   uuid: dab6ce8a-8059-4357-9083-c5283e1908b2
   ws-opts:
     path: /
+- cipher: aes-256-gcm
+  name: '378,477,482,537|🇪DE-213.202.208.199-0471 #1'
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 213.202.208.199
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '378,477,482,536,537|🇪DE-193.108.119.78-0528 #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '378,438,508,509,536,537|🇪DE-216.106.187.137-0539 #1'
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
 - name: '378,537|🇪DE-195.137.226.81-0576 #1'
   network: ws
   password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
@@ -501,9 +515,9 @@ proxies:
     path: /wss
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇩🇪 德国 075
+  name: '378,508,509,536,537|🇩🇪DE-91.195.240.12-0603 #2'
   network: ws
-  port: '443'
+  port: 443
   server: sgp.kapok.buzz
   servername: ''
   skip-cert-verify: false
@@ -542,9 +556,9 @@ proxies:
     path: /4ba99a39b90faa/
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 001
+  name: '378,508,509,536,537|🇩🇪DE-57.129.25.20-0728 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.25.20
   servername: ''
   skip-cert-verify: false
@@ -557,9 +571,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 002
+  name: '378,508,509,536,537|🇩🇪DE-57.129.24.142-0753 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.24.142
   servername: ''
   skip-cert-verify: false
@@ -572,9 +586,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇷🇺 俄罗斯 002
+  name: '378,508,509,536,537|🇩🇪DE-89.169.55.152-0763 #2'
   network: ws
-  port: '33026'
+  port: 33026
   server: socks5tobefree.ydns.eu
   servername: ''
   skip-cert-verify: false
@@ -585,16 +599,16 @@ proxies:
     headers:
       Host: socks5tobefree.ydns.eu
     path: /dangerzone
-- name: 378,508,509,536,537,636|🇺🇸 美国 088
+- name: '378,508,509,536,537|🇩🇪DE-64.190.63.222-0764 #2'
   network: tcp
   password: f181b265-5fd4-456e-ad2d-c9b0446e0d51
   port: 27001
   server: aafrtpfxr.jpl01i9zjfegelp.5xfsur8v62.gosdk.xyz
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: q08m.vgraxiw73s.hasyaf.cn
   type: trojan
   udp: true
-- name: 378,508,509,536,537,636|🇬🇧 英国 004
+- name: '378,508,509,536,537|DE-185.137.157.154-0904 #1'
   network: tcp
   password: n-S5Kuz58YgwljisuLEJltip2OWf1ourWz
   port: 443
@@ -603,7 +617,7 @@ proxies:
   sni: fra154.clientfirewall.click
   type: trojan
 - client-fingerprint: chrome
-  name: 378,508,509,536,537,636|🇩🇪 德国 008
+  name: '378,508,509,536,537|🇪DE-94.103.173.70-0951 #1'
   network: tcp
   password: LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu
   port: 9443
@@ -612,98 +626,98 @@ proxies:
   sni: de-1.hysteria.ltd
   type: trojan
 - client-fingerprint: chrome
-  name: 378,508,509,536,537,636|🇬🇧 英国 007
+  name: '378,508,509,536,537|🇪DE-185.137.157.59-0952 #1'
   network: tcp
   password: fFj7MAGy1VlAWmB_gMBG_27oPYTSHvV6MX
   port: 443
   server: 185.137.157.59
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: www.lateralio.click
   type: trojan
 - client-fingerprint: chrome
-  name: 378,508,509,536,537,636|🇬🇧 英国 008
+  name: '378,508,509,536,537|🇪DE-185.137.157.250-0953 #1'
   network: tcp
   password: n-S5Kuz58YgwljisuLEJltip2OWf1ourWz
   port: 443
   server: 185.137.157.250
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: fra250.clientfirewall.click
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 011
+- name: '378,508,509,536,537|🇩🇪DE-185.137.157.140-0986 #2'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.140
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 012
+- name: '378,508,509,536,537|🇪DE-185.137.157.84-0996 #1'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.84
-  skip-cert-verify: true
+  skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 013
+- name: '378,508,509,536,537|🇪DE-185.137.157.145-1014 #1'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.145
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 014
+- name: '378,508,509,536,537|🇪DE-185.137.157.138-1015 #1'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.138
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 015
+- name: '378,508,509,536,537|🇩🇪DE-185.137.157.142-1016 #2'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.142
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 016
+- name: '378,508,509,536,537|🇪DE-185.137.157.151-1027 #1'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.151
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 017
+- name: '378,508,509,536,537|🇩🇪DE-185.137.157.135-1044 #2'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.135
-  skip-cert-verify: true
+  skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 018
+- name: '378,508,509,536,537|🇩🇪DE-185.137.157.156-1045 #2'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.156
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 019
+- name: '378,508,509,536,537|🇩🇪DE-185.137.157.149-1058 #2'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.149
   skip-cert-verify: false
   type: trojan
-- name: 378,508,509,536,537,636|🇬🇧 英国 020
+- name: '378,508,509,536,537|🇪DE-185.137.157.128-1059 #1'
   network: tcp
   password: dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q
   port: 443
   server: 185.137.157.128
-  skip-cert-verify: true
+  skip-cert-verify: false
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇩🇪 德国 016
+  name: '378,508,509,536,537|🇪DE-8.209.69.168-1082 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 8.209.69.168
   servername: ''
   skip-cert-verify: false
@@ -716,9 +730,9 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇩🇪 德国 017
+  name: '378,508,509,536,537|🇪DE-8.209.71.58-1083 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 8.209.71.58
   servername: ''
   skip-cert-verify: false
@@ -731,9 +745,9 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇩🇪 德国 018
+  name: '378,508,509,536,537|🇩DE-8.209.83.209-1084 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 8.209.83.209
   servername: ''
   skip-cert-verify: false
@@ -746,9 +760,9 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇩🇪 德国 019
+  name: '378,508,509,536,537|🇩DE-8.209.104.230-1085 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 8.209.104.230
   servername: ''
   skip-cert-verify: false
@@ -761,9 +775,9 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 013
+  name: '378,508,509,536,537|🇩🇪DE-57.129.25.24-1131 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.25.24
   servername: ''
   skip-cert-verify: false
@@ -776,9 +790,9 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇸🇪 瑞典 010
+  name: '378,508,509,536,537|🇩🇪DE-5.249.160.226-1142 #2'
   network: ws
-  port: '80'
+  port: 80
   server: 5.249.160.226
   servername: ''
   skip-cert-verify: false
@@ -791,9 +805,9 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇬🇧 英国 066
+  name: '378,508,509,536,537|🇩🇪DE-158.180.48.19-1146 #2'
   network: ws
-  port: '23451'
+  port: 23451
   server: frankfurt.faforex.eu.org
   servername: ''
   skip-cert-verify: false
@@ -806,9 +820,9 @@ proxies:
     path: /itdog?ed=2560
 - alterId: 1
   cipher: auto
-  name: 378,508,509,536,537,636|🇮🇷 伊朗 086
+  name: '378,508,509,536,537|DE-91.98.101.145-1249 #1'
   network: ws
-  port: '443'
+  port: 443
   server: ophelia.mom
   servername: ''
   skip-cert-verify: false
@@ -821,9 +835,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 014
+  name: '378,508,509,536,537|🇪DE-57.129.25.25-1268 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.25.25
   servername: ''
   skip-cert-verify: false
@@ -836,9 +850,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 016
+  name: '378,508,509,536,537|🇪DE-57.129.24.130-1299 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.24.130
   servername: ''
   skip-cert-verify: false
@@ -851,9 +865,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 017
+  name: '378,508,509,536,537|🇪DE-57.129.24.131-1300 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.24.131
   servername: ''
   skip-cert-verify: false
@@ -866,9 +880,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 018
+  name: '378,508,509,536,537|🇩🇪DE-57.129.25.22-1301 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.25.22
   servername: ''
   skip-cert-verify: false
@@ -881,9 +895,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 019
+  name: '378,508,509,536,537|🇪DE-57.129.25.23-1302 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.25.23
   servername: ''
   skip-cert-verify: false
@@ -896,9 +910,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 020
+  name: '378,508,509,536,537|🇩🇪DE-57.129.25.26-1303 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.25.26
   servername: ''
   skip-cert-verify: false
@@ -911,9 +925,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 021
+  name: '378,508,509,536,537|🇩🇪DE-57.129.28.214-1304 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.28.214
   servername: ''
   skip-cert-verify: false
@@ -926,9 +940,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 022
+  name: '378,508,509,536,537|🇩🇪DE-57.129.28.216-1305 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.28.216
   servername: ''
   skip-cert-verify: false
@@ -941,9 +955,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 023
+  name: '378,508,509,536,537|🇩🇪DE-57.129.28.213-1306 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.28.213
   servername: ''
   skip-cert-verify: false
@@ -956,9 +970,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇧🇪 比利时 024
+  name: '378,508,509,536,537|🇩🇪DE-57.129.28.63-1307 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.28.63
   servername: ''
   skip-cert-verify: false
@@ -971,9 +985,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇧🇪 比利时 025
+  name: '378,508,509,536,537|🇩🇪DE-57.129.28.64-1308 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.28.64
   servername: ''
   skip-cert-verify: false
@@ -986,9 +1000,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 026
+  name: '378,508,509,536,537|🇩🇪DE-57.129.59.195-1309 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.59.195
   servername: ''
   skip-cert-verify: false
@@ -1001,9 +1015,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 027
+  name: '378,508,509,536,537|🇩🇪DE-57.129.59.199-1310 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.59.199
   servername: ''
   skip-cert-verify: false
@@ -1016,9 +1030,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 028
+  name: '378,508,509,536,537|🇩DE-57.129.59.193-1311 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.59.193
   servername: ''
   skip-cert-verify: false
@@ -1031,9 +1045,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 029
+  name: '378,508,509,536,537|🇩🇪DE-57.129.59.200-1312 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.59.200
   servername: ''
   skip-cert-verify: false
@@ -1046,9 +1060,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 030
+  name: '378,508,509,536,537|🇩DE-57.129.59.201-1313 #1'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.59.201
   servername: ''
   skip-cert-verify: false
@@ -1061,9 +1075,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 031
+  name: '378,508,509,536,537|🇩🇪DE-57.129.59.202-1314 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.59.202
   servername: ''
   skip-cert-verify: false
@@ -1076,9 +1090,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 032
+  name: '378,508,509,536,537|🇩🇪DE-57.129.64.157-1315 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.64.157
   servername: ''
   skip-cert-verify: false
@@ -1091,9 +1105,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇧🇪 比利时 033
+  name: '378,508,509,536,537|🇩🇪DE-57.129.64.199-1316 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.64.199
   servername: ''
   skip-cert-verify: false
@@ -1106,9 +1120,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: 378,494,508,509,536,537,636|🇧🇪 比利时 034
+  name: '378,508,509,536,537|🇩🇪DE-57.129.64.238-1317 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 57.129.64.238
   servername: ''
   skip-cert-verify: false
@@ -1121,9 +1135,9 @@ proxies:
     path: /linkvws
 - alterId: 64
   cipher: auto
-  name: 378,508,509,536,537,636|🇩🇪 德国 081
+  name: '378,508,509,536,537|🇪DE-89.163.247.25-1363 #1'
   network: ws
-  port: '30001'
+  port: 30001
   server: 89.163.247.25
   servername: ''
   skip-cert-verify: false
@@ -1136,9 +1150,9 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇺🇸 美国 966
+  name: '378,508,509,536,537|🇩🇪DE-64.190.63.222-1457 #2'
   network: ws
-  port: '443'
+  port: 443
   server: cvywfavasdc.cymlr.xyz
   servername: ''
   skip-cert-verify: false
@@ -1151,9 +1165,9 @@ proxies:
     path: /ksebupo
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇺🇸 美国 997
+  name: '378,508,509,536,537|🇪DE-64.190.63.222-1507 #1'
   network: ws
-  port: '443'
+  port: 443
   server: khvwycch.cymlr.xyz
   servername: ''
   skip-cert-verify: false
@@ -1166,9 +1180,9 @@ proxies:
     path: /videnset
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇩🇪 德国 083
+  name: '378,508,509,536,537|🇩🇪DE-138.68.90.231-1601 #2'
   network: ws
-  port: '8080'
+  port: 8080
   server: 138.68.90.231
   servername: ''
   skip-cert-verify: false
@@ -1185,9 +1199,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇩🇪 德国 086
+  name: '378,508,509,536,537|🇩🇪DE-157.90.20.18-1630 #2'
   network: http
-  port: '443'
+  port: 443
   server: 157.90.20.18
   servername: ''
   skip-cert-verify: false
@@ -1200,9 +1214,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇩🇪 德国 087
+  name: '378,508,509,536,537|🇪DE-5.75.168.155-1631 #1'
   network: http
-  port: '443'
+  port: 443
   server: 5.75.168.155
   servername: ''
   skip-cert-verify: false
@@ -1215,9 +1229,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇩🇪 德国 088
+  name: '378,508,509,536,537|🇩🇪DE-94.130.25.155-1632 #2'
   network: http
-  port: '443'
+  port: 443
   server: 94.130.25.155
   servername: ''
   skip-cert-verify: false
@@ -1230,9 +1244,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇩🇪 德国 089
+  name: '378,508,509,536,537|🇩🇪DE-167.235.136.155-1633 #2'
   network: http
-  port: '443'
+  port: 443
   server: 167.235.136.155
   servername: ''
   skip-cert-verify: false
@@ -1245,9 +1259,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇩🇪 德国 091
+  name: '378,508,509,536,537|🇩🇪DE-5.75.247.192-1639 #2'
   network: http
-  port: '443'
+  port: 443
   server: 5.75.247.192
   servername: ''
   skip-cert-verify: false
@@ -1260,9 +1274,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇩🇪 德国 092
+  name: '378,508,509,536,537|🇪DE-88.198.104.211-1640 #1'
   network: http
-  port: '443'
+  port: 443
   server: 88.198.104.211
   servername: ''
   skip-cert-verify: false
@@ -1271,9 +1285,9 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇺🇸 美国 1090
+  name: '378,508,509,536,537|🇪DE-64.190.63.111-1670 #1'
   network: ws
-  port: '80'
+  port: 80
   server: gg1.tanglu.xyz
   servername: ''
   skip-cert-verify: false
@@ -1286,9 +1300,9 @@ proxies:
     path: /api/v3/download.getFile
 - alterId: 4
   cipher: auto
-  name: 378,508,509,536,537,636|🇩🇪 德国 093
+  name: '378,508,509,536,537|🇩🇪DE-146.0.42.87-1687 #2'
   network: ws
-  port: '443'
+  port: 443
   server: 146.0.42.87
   servername: ''
   skip-cert-verify: false
@@ -1301,9 +1315,9 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇩🇪 德国 094
+  name: '378,508,509,536,537|🇪DE-94.130.237.57-1745 #1'
   network: ws
-  port: '27154'
+  port: 27154
   server: 94.130.237.57
   servername: ''
   skip-cert-verify: false
@@ -2088,7 +2102,16 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #8668'
+  name: '438|🇩🇪DE_42|1.2MB/s | 更多节点: https:...'
+  network: tcp
+  port: '4443'
+  server: 178.105.180.142
+  tls: false
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+- alterId: 0
+  cipher: auto
+  name: '453,456|🇩🇪DE德国 #1'
   network: tcp
   port: '52080'
   server: 23.165.200.150
@@ -2096,159 +2119,13 @@ proxies:
   tls: false
   type: vmess
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
-- client-fingerprint: chrome
-  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #21'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.15
-  skip-cert-verify: false
-  sni: courses.iloverussia2026.com
-  sub_tag: S004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '456,477,482|🇩🇪DE_38|3.6MB/s|B007-260618 [1... #1'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  skip-cert-verify: true
-  sni: 193.108.119.78
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '456,477,482|🇩🇪DE_128|4.4MB/s|M003-260806 [... #2'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: leviko-de5094.shopingggg.ir
-  skip-cert-verify: false
-  sni: courses.iloverussia2026.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8254'
+  name: '456,477,482,508,509|德国 024 #1'
   network: tcp
   packet-encoding: xudp
   port: 1270
-  server: 185.177.229.95
-  servername: ''
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7295'
-  network: ws
-  port: 27154
-  server: 94.130.237.57
-  servername: null
-  skip-cert-verify: false
-  sub_tag: M001-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
-  ws-opts:
-    headers:
-      Host: 94.130.237.57
-    path: /Telegram=@AmyraxVPN
-- client-fingerprint: chrome
-  name: '456,477,482|🇪DE_29|3.9MB/s|A004-260618 [e0... #1'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.29
-  skip-cert-verify: false
-  sni: blog.iloverussia2026.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #19'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.134
-  skip-cert-verify: false
-  sni: api.iloverussia2026.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 456,477,482,494,508,509,636|🇩🇪 德国 025
-  network: tcp
-  packet-encoding: xudp
-  port: '1270'
-  server: 193.108.119.87
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- client-fingerprint: chrome
-  name: '456,477,482|🇩🇪DE_75|3.6MB/s|C002-260622 [6... #1'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.96
-  skip-cert-verify: true
-  sni: 193.108.119.96
-  sub_tag: C002-260622
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '456,477,482|🇩🇪DE_32|4.2MB/s|S004-260618 [c... #1'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  skip-cert-verify: false
-  sni: www.iloverussia2026.com
-  sub_tag: S004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #22'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.193
-  skip-cert-verify: false
-  sni: resources.iloverussia2026.com
-  sub_tag: S004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '456,477,482|🇪DE_48|3.0MB/s|M003-260806 [d5... #1'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.34
-  skip-cert-verify: false
-  sni: cdn.iloverussia2026.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 456,477,482,494,508,509,636|🇩🇪 德国 024
-  network: tcp
-  packet-encoding: xudp
-  port: '1270'
   server: 193.108.117.61
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -2258,17 +2135,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- client-fingerprint: chrome
-  name: '456,477,482|🇩🇪DE_31|436KB/s|S004-260618 [e... #1'
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.96
-  skip-cert-verify: false
-  sni: learn.iloverussia2026.com
-  sub_tag: S004-260618
-  type: trojan
-  udp: true
 - name: '460|德国_Frankfurt am Main #3'
   network: ws
   password: NISHIKUITAN222
@@ -2517,12 +2383,124 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '477,482|🇪DE_39|4.7MB/s|B007-260618 [11... #1'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 185.177.229.95
+  servername: xmfhlpy.com
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: '477,482|🇩🇪DE_38|3.6MB/s|B007-260618 [1... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
+  skip-cert-verify: true
+  sni: 193.108.119.78
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇩🇪DE_128|4.4MB/s|M003-260806 [... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: leviko-de5094.shopingggg.ir
+  skip-cert-verify: false
+  sni: courses.iloverussia2026.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '477,482,508,509|德国 025 #1'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 193.108.119.87
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: '477,482|🇪DE_48|3.0MB/s|M003-260806 [d5... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.34
+  skip-cert-verify: false
+  sni: cdn.iloverussia2026.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
 - cipher: aes-256-gcm
   name: '477,482|🇪DE_1|3.4MB/s [2fcb59fe7abc] #1'
   password: XKFKl2rULjIp74
   port: 8008
   server: 185.226.172.8
   type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇩🇪DE_32|4.2MB/s|S004-260618 [c... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
+  skip-cert-verify: false
+  sni: www.iloverussia2026.com
+  sub_tag: S004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇪DE_47|4.2MB/s|M003-260806 [be... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.134
+  skip-cert-verify: false
+  sni: api.iloverussia2026.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '477,482|🇪DE_135|207KB/s|M001-260618 [3... #1'
+  network: ws
+  port: 27154
+  server: 94.130.237.57
+  skip-cert-verify: false
+  sub_tag: M001-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
+  ws-opts:
+    headers:
+      Host: 94.130.237.57
+    path: /Telegram=@AmyraxVPN
+- client-fingerprint: chrome
+  name: '477,482|🇩🇪DE_31|436KB/s|S004-260618 [e... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.96
+  skip-cert-verify: false
+  sni: learn.iloverussia2026.com
+  sub_tag: S004-260618
+  type: trojan
   udp: true
 - cipher: aes-256-gcm
   name: '477,482|🇪DE_6|3.6MB/s|M003-260806 [491... #1'
@@ -2532,6 +2510,28 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇪DE_4|3.5MB/s|S004-260618 [75c... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.193
+  skip-cert-verify: false
+  sni: resources.iloverussia2026.com
+  sub_tag: S004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇪DE_29|3.9MB/s|A004-260618 [e0... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.29
+  skip-cert-verify: false
+  sni: blog.iloverussia2026.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
 - cipher: aes-256-gcm
   name: '477,482|🇪DE_37|4.5MB/s|M003-260806 [68... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2539,6 +2539,28 @@ proxies:
   server: 57.129.76.233
   sub_tag: M003-260806
   type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇪DE_33|4.2MB/s|S004-260618 [97... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.15
+  skip-cert-verify: false
+  sni: courses.iloverussia2026.com
+  sub_tag: S004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '477,482|🇩🇪DE_75|3.6MB/s|C002-260622 [6... #1'
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.96
+  skip-cert-verify: true
+  sni: 193.108.119.96
+  sub_tag: C002-260622
+  type: trojan
   udp: true
 - client-fingerprint: chrome
   name: '477,482|🇪DE_71|3.9MB/s|S004-260618 [74... #1'
@@ -2575,6 +2597,83 @@ proxies:
   type: ss
   udp: true
 - alterId: 0
+  cipher: aes-128-gcm
+  client-fingerprint: chrome
+  name: '508,509|德国 010 #1'
+  network: tcp
+  port: 1234
+  server: 141.95.65.9
+  servername: supervpn.super.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '508,509|德国 013 #1'
+  network: tcp
+  port: 2053
+  server: 178.63.237.158
+  skip-cert-verify: true
+  type: vmess
+  uuid: 2d4dd672-180f-415c-9035-e2fc461dd95a
+- alterId: 64
+  cipher: auto
+  name: '508,509|德国 014 #1'
+  network: tcp
+  port: 31484
+  server: 168.119.107.162
+  skip-cert-verify: true
+  type: vmess
+  uuid: 943961b8-4e27-4bdf-a048-c2f724f542fb
+- alterId: 0
+  cipher: aes-128-gcm
+  name: '508,509|德国 015 #1'
+  network: tcp
+  port: 443
+  server: 46.183.187.73
+  skip-cert-verify: true
+  type: vmess
+  uuid: 92a048ec-a160-497e-8069-c2e902626d7a
+- alterId: 0
+  cipher: auto
+  name: '508,509|德国 020 #1'
+  network: tcp
+  port: 2083
+  server: 91.107.149.64
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 90a8b839-feea-43a9-9554-9b4ad5ead3e2
+- alterId: 0
+  cipher: auto
+  name: '508,509|德国 021 #1'
+  network: tcp
+  port: 80
+  server: 128.140.109.232
+  skip-cert-verify: true
+  type: vmess
+  uuid: 05a178f9-e6ba-4006-93d7-3d980cdc3a76
+- alterId: 0
+  cipher: auto
+  name: '508,509|德国 022 #1'
+  network: tcp
+  port: 11674
+  server: 176.65.151.175
+  skip-cert-verify: true
+  type: vmess
+  uuid: a98a98cb-ae86-43ae-b695-cf0dbcad3fc2
+- alterId: 0
+  cipher: auto
+  name: '508,509|德国 023 #1'
+  network: tcp
+  port: 34029
+  server: 185.19.33.123
+  skip-cert-verify: true
+  type: vmess
+  uuid: 577c13ab-311a-432f-83e6-336f0e445fa7
+- alterId: 0
   cipher: auto
   name: '513,517|2|🇩🇪_DE_德国 #1'
   network: ws
@@ -2592,6 +2691,19 @@ proxies:
   server: 91.107.219.5
   tfo: false
   type: ss
+- alterId: 0
+  cipher: auto
+  name: '523,524|德国 (10) #1'
+  network: ws
+  port: 443
+  server: avgobeat.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    path: /linkvws
 - name: '523,524|德国 (53) #1'
   network: ws
   password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
@@ -2683,7 +2795,7 @@ proxies:
   server: free.2weradf.xyz
   type: ss
   udp: true
-- name: '580|DE德国(mibei77.com 米贝节点分享) #20'
+- name: '580|DE德国(mibei77.com 米贝节点分享) #15'
   network: ws
   password: humanity
   port: 443
@@ -2710,6 +2822,20 @@ proxies:
   type: trojan
   ws-opts:
     path: /chatbot
+- alterId: 0
+  cipher: auto
+  name: 580|DE VMESS-1391 | free-nodes
+  network: ws
+  port: '80'
+  server: fr3.niekotin.de
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
+  ws-opts:
+    headers:
+      Host: fr3.niekotin.de
+    path: /vmess
 - name: '727,728,729|🇩🇪 德国4 #1'
   password: 升级订阅解锁全部节点
   port: 443
