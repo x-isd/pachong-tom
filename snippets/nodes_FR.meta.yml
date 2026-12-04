@@ -39,27 +39,14 @@ proxies:
   type: vmess
   udp: true
   uuid: 21629fa5-8a06-4c2c-bdaa-85a6fe5222d5
-- encryption: none
-  name: '340,482,502,508,509,514,519,551|🇫🇷[www.v2nodes.com] vless-FR-1... #15'
-  network: ws
-  packet-encoding: xudp
-  port: 14430
-  server: 138.124.70.41
-  servername: 138.124.70.41
-  sub_tag: A004-260618
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  ws-opts:
-    headers:
-      Host: 138.124.70.41
-    path: /vless
-  xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #16'
+  name: '340,494,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #10'
+  network: tcp
   port: 443
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
   server: ww3.levikogjgfdd.ir
   servername: passport.yandex.ru
   tls: true
@@ -67,7 +54,7 @@ proxies:
   uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,438,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #17'
+  name: '340,438,456,494,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #11'
   network: tcp
   port: 23576
   reality-opts:
@@ -78,7 +65,10 @@ proxies:
   tls: true
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: '340,502,508,509,514,519,551|🇫🇷[www.v2nodes.com] vless-FR-1... #18'
+  ws-opts:
+    headers:
+      Host: /?Telegram---V2ray_confiig---V2ray_confiig---V2ray_confiig---V2ray_confiig
+- name: '340,494,502,508,509,514,519,551|🇫🇷[www.v2nodes.com] vless-FR-1... #12'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -90,17 +80,26 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '340,514|🇫🇷FR_1|2.9MB/s #1'
-  port: 8888
-  server: foryou.in.ir.bhbh.net
-  servername: c.s-microsoft.com
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '340,502,514,519,551|🇫🇷 法国 | FRA #1 #4'
+  network: xhttp
+  port: 443
+  server: 45.67.215.59
+  servername: mama147.baklajann.ru
   tls: true
   type: vless
-  uuid: 1b9a5411-029c-47f4-9e8e-8f3ba49c7ec7
+  udp: true
+  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
+  xhttp-opts:
+    host: mama147.baklajann.ru
+    mode: auto
+    path: /
 - cipher: aes-256-cfb
-  name: '356,378,537|🇳🇱NL-51.15.27.48-7874 #2'
+  name: '356,378,537|🇳🇱NL-51.15.27.48-7817 #2'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 51.15.27.48
@@ -112,7 +111,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6125 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6068 #1'
   password: KixLvKzwjekG00rm
   port: 5500
   server: 149.202.82.172
@@ -130,7 +129,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6132 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6075 #1'
   password: XKFKl2rULjIp74
   port: 8009
   server: 149.202.82.172
@@ -142,7 +141,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6116 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6059 #1'
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 149.202.82.172
@@ -160,13 +159,13 @@ proxies:
   ws-opts:
     path: /
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6131 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6074 #1'
   password: Y6R9pAtvxxzmGC
   port: 3389
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6123 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6066 #1'
   password: Y6R9pAtvxxzmGC
   port: 3306
   server: 149.202.82.172
@@ -184,7 +183,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6139 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6082 #1'
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 149.202.82.172
@@ -196,7 +195,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-cfb
-  name: '356,378,537|🇷FR-195.154.169.198-8147 #1'
+  name: '356,378,537|🇷FR-195.154.169.198-8090 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 195.154.169.198
@@ -208,19 +207,19 @@ proxies:
   server: 195.154.185.174
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-2750 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-2703 #1'
   password: Y6R9pAtvxxzmGC
   port: 5600
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6127 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6070 #1'
   password: kDWvXYZoTBcGkC4
   port: 8881
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6146 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6089 #1'
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 149.202.82.172
@@ -250,13 +249,13 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6130 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6073 #1'
   password: Y6R9pAtvxxzmGC
   port: 5001
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6122 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6065 #1'
   password: cdBIDV42DCwnfIN
   port: 8119
   server: 149.202.82.172
@@ -298,7 +297,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇫🇷FR-149.202.82.172-6129 #2'
+  name: '356,378,537|🇫🇷FR-149.202.82.172-6072 #2'
   password: PCnnH6SQSnfoS27
   port: 8091
   server: 149.202.82.172
@@ -310,7 +309,7 @@ proxies:
   server: 149.202.82.172
   type: ss
 - cipher: aes-256-gcm
-  name: '356,378,537|🇷FR-149.202.82.172-6128 #1'
+  name: '356,378,537|🇷FR-149.202.82.172-6071 #1'
   password: XKFKl2rULjIp74
   port: 8008
   server: 149.202.82.172
@@ -406,54 +405,6 @@ proxies:
   udp: true
   uuid: 52704bc6-015d-4c36-bead-87053a8a9641
 - cipher: aes-256-gcm
-  name: 378,482,519,537,538|🇫🇷FR-167.17.64.22-0230 | 48.60...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 378,482,519,537,538|🇫🇷FR-172.99.189.142-0235 | 58....
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 378,482,519,537,538|🇫🇷FR-23.162.152.22-0238 | 37.3...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 378,482,519,537,538|🇫🇷FR-38.109.228.110-0244 | 41....
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 378,482,519,537,538|🇫🇷FR-167.17.64.27-0269 | 9.713...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 378,482,519,537,538|🇫🇷FR-167.17.64.175-0271 | 4.72...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: '378,537|🇷FR-195.154.200.150-0380 #1'
   password: faBAoD54k87UJG7
   port: 2376
@@ -472,7 +423,7 @@ proxies:
   uuid: 5f6e42bb-2fd1-478b-8f0f-e52b2d6f7652
   ws-opts:
     path: /vmess
-- name: '378,482,519,537,585,586|FR_speednode_0007 #2'
+- name: '378,477,482,519,537,585,586|FR_speednode_0007 #2'
   port: 6103
   server: 87.98.174.157
   skip-cert-verify: true
@@ -482,7 +433,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-146.59.43.129-0692 #1'
+  name: '378,536,537|🇷FR-146.59.43.129-0647 #1'
   network: ws
   port: 443
   server: 146.59.43.129
@@ -499,7 +450,7 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇺🇸 美国 058
+  name: 378,494,508,509,536,537,636|🇺🇸 美国 058
   network: http
   port: '3389'
   server: 51.159.155.52
@@ -519,7 +470,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇺🇸 美国 394
+  name: 378,494,508,509,536,537,636|🇺🇸 美国 394
   network: ws
   port: '80'
   server: 54.37.131.126
@@ -534,7 +485,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇫🇷 法国 010
+  name: 378,494,508,509,536,537,636|🇫🇷 法国 010
   network: ws
   port: '80'
   server: 145.239.55.210
@@ -800,7 +751,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 11ae0edd-2f63-4495-8683-037abbda9986
-- name: '378,536,537|🇫🇷FR-176.31.83.90-1924 #2'
+- name: '378,536,537|🇫🇷FR-176.31.83.90-1877 #2'
   password: origin
   port: 443
   server: 176.31.83.90
@@ -813,7 +764,7 @@ proxies:
   port: 40368
   server: 193.243.147.128
   type: ss
-- name: '378,536,537|🇫FR-51.38.99.96-2422 #1'
+- name: '378,536,537|🇫FR-51.38.99.96-2375 #1'
   password: b8808043-6566-4923-9195-e66bfb553d57
   port: 443
   server: 51.38.99.96
@@ -822,7 +773,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇫FR-5.135.43.119-2543 #1'
+  name: '378,536,537|🇫FR-5.135.43.119-2496 #1'
   network: ws
   port: 58732
   server: 5.135.43.119
@@ -833,13 +784,13 @@ proxies:
   uuid: d159c5be-8291-45c4-bd21-51d024658a6d
   ws-opts:
     path: /
-- name: '378,536,537|🇷FR-141.95.61.209-3330 #1'
+- name: '378,536,537|🇷FR-141.95.61.209-3278 #1'
   password: 4f2c305b-9a03-4493-b3e4-2dff2f1af8c9
   port: 1145
   server: 141.95.61.209
   skip-cert-verify: false
   type: trojan
-- name: '378,536,537|🇷FR-141.94.76.177-3510 #1'
+- name: '378,536,537|🇷FR-141.94.76.177-3458 #1'
   password: 6e3b4240-38f9-4321-9b3c-bc669a34b848
   port: 443
   server: 141.94.76.177
@@ -847,7 +798,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-51.159.2.152-3511 #1'
+  name: '378,536,537|🇷FR-51.159.2.152-3459 #1'
   network: ws
   port: 80
   server: 51.159.2.152
@@ -858,7 +809,7 @@ proxies:
   uuid: 43587dc1-34f1-4254-ab90-56507e72d7a8
   ws-opts:
     path: /
-- name: '378,536,537|🇷FR-146.19.230.241-3547 #1'
+- name: '378,536,537|🇷FR-146.19.230.241-3495 #1'
   password: xxoo
   port: 443
   server: 146.19.230.241
@@ -866,7 +817,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇫🇷FR-51.159.2.152-3594 #2'
+  name: '378,536,537|🇫🇷FR-51.159.2.152-3542 #2'
   network: ws
   port: 8880
   server: 51.159.2.152
@@ -879,7 +830,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-146.59.92.219-3667 #1'
+  name: '378,536,537|🇷FR-146.59.92.219-3615 #1'
   network: ws
   port: 2096
   server: 146.59.92.219
@@ -892,7 +843,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-195.154.77.190-3789 #1'
+  name: '378,536,537|🇷FR-195.154.77.190-3737 #1'
   network: ws
   port: 2082
   server: 195.154.77.190
@@ -903,7 +854,7 @@ proxies:
   uuid: 36fa45db-2d4a-4295-a1fe-223836989878
   ws-opts:
     path: /pineapple
-- name: '378,536,537|🇷FR-62.210.254.72-3883 #1'
+- name: '378,536,537|🇷FR-62.210.254.72-3831 #1'
   password: 750a29bf-0a40-437f-b120-38de74ae7eaf
   port: 28443
   server: 62.210.254.72
@@ -911,7 +862,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-51.77.158.169-4810 #1'
+  name: '378,536,537|🇷FR-51.77.158.169-4758 #1'
   network: ws
   port: 2096
   server: 51.77.158.169
@@ -922,7 +873,7 @@ proxies:
   uuid: c92fd902-b5d3-4208-bb48-630b1c7babea
   ws-opts:
     path: /
-- name: '378,536,537|🇷FR-51.77.213.197-5051 #1'
+- name: '378,536,537|🇷FR-51.77.213.197-4999 #1'
   password: 973ed2e0-c4d8-4737-a093-71629148086d
   port: 443
   server: 51.77.213.197
@@ -931,7 +882,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-141.94.59.200-5055 #1'
+  name: '378,536,537|🇷FR-141.94.59.200-5003 #1'
   network: ws
   port: 8080
   server: 141.94.59.200
@@ -944,7 +895,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-57.128.45.161-5057 #1'
+  name: '378,536,537|🇷FR-57.128.45.161-5005 #1'
   network: ws
   port: 80
   server: 57.128.45.161
@@ -955,7 +906,7 @@ proxies:
   uuid: 35d25899-ed20-46d9-9c7c-99c0d414d5e4
   ws-opts:
     path: /user
-- name: '378,536,537|🇷FR-51.195.219.173-5330 #1'
+- name: '378,536,537|🇷FR-51.195.219.173-5278 #1'
   password: 0f5e6d9a-49af-4bc0-b04b-503102382144
   port: 443
   server: 51.195.219.173
@@ -963,44 +914,44 @@ proxies:
   sni: ukt1.sshocean.net
   type: trojan
 - cipher: aes-256-gcm
-  name: '378,537|FR-54.36.174.181-5951 #1'
+  name: '378,537|🇷FR-54.36.174.181-5894 #1'
   password: cdBIDV42DCwnfIN
   port: 8119
   server: 54.36.174.181
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇷FR-178.18.244.2-6113 #1'
+  name: '378,537|🇷FR-178.18.244.2-6056 #1'
   password: 97OnDEZYGja4
   port: 443
   server: 178.18.244.2
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇷FR-195.154.200.150-6134 #1'
+  name: '378,537|🇷FR-195.154.200.150-6077 #1'
   password: pKEW8JPByTVTLtM
   port: 443
   server: 195.154.200.150
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇷FR-161.97.68.139-6770 #1'
+  name: '378,537|🇷FR-161.97.68.139-6713 #1'
   password: 94dvoW0TdKRq
   port: 443
   server: 161.97.68.139
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|FR-135.125.244.103-7149 #1'
+  name: '378,537|FR-135.125.244.103-7092 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 135.125.244.103
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|FR-161.97.66.81-7442 #1'
+  name: '378,537|FR-161.97.66.81-7385 #1'
   password: E4gyHkKwJGyG
   port: 443
   server: 161.97.66.81
   type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-51.83.97.167-7514 #1'
+  name: '378,536,537|🇷FR-51.83.97.167-7457 #1'
   network: ws
   port: 80
   server: 51.83.97.167
@@ -1013,7 +964,7 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇫🇷FR-152.228.191.232-7576 #2'
+  name: '378,536,537|🇫🇷FR-152.228.191.232-7519 #2'
   network: ws
   port: 443
   server: 152.228.191.232
@@ -1024,7 +975,7 @@ proxies:
   uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
   ws-opts:
     path: /ray
-- name: '378,536,537|🇷FR-51.159.59.186-7729 #1'
+- name: '378,536,537|🇷FR-51.159.59.186-7672 #1'
   password: 9498f3a0-2992-11ee-a4c7-1239d0255272
   port: 443
   server: fr.test3.net
@@ -1033,7 +984,7 @@ proxies:
   type: trojan
 - grpc-opts:
     grpc-service-name: M9hnxw1wCQSfVHaiznU
-  name: '378,536,537|🇷FR-95.179.217.221-7804 #1'
+  name: '378,536,537|🇷FR-95.179.217.221-7747 #1'
   network: grpc
   password: 79770a32-9607-4919-9483-0f1794559390
   port: 443
@@ -1042,26 +993,26 @@ proxies:
   sni: nika2.hdfy2.foriran.trade
   type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇷FR-92.243.27.51-7816 #1'
+  name: '378,537|🇷FR-92.243.27.51-7759 #1'
   password: Kq3iQqtVlyPJBPcD6QpnGE
   port: 9802
   server: 92.243.27.51
   type: ss
-- name: '378,536,537|🇫🇷FR-51.91.11.29-7850 #2'
+- name: '378,536,537|🇫🇷FR-51.91.11.29-7793 #2'
   password: e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad
   port: 80
   server: 51.91.11.29
   skip-cert-verify: false
   sni: namayesh.com
   type: trojan
-- name: '378,536,537|🇷FR-51.91.11.29-7852 #1'
+- name: '378,536,537|🇷FR-51.91.11.29-7795 #1'
   password: e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad
   port: 80
   server: 51.91.11.29
   skip-cert-verify: false
   sni: asriran.com
   type: trojan
-- name: '378,536,537|🇫🇷FR-51.91.11.29-7856 #2'
+- name: '378,536,537|🇫🇷FR-51.91.11.29-7799 #2'
   password: e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad
   port: 80
   server: 51.91.11.29
@@ -1070,7 +1021,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-51.38.82.132-7868 #1'
+  name: '378,536,537|🇷FR-51.38.82.132-7811 #1'
   network: ws
   port: 80
   server: 51.38.82.132
@@ -1082,25 +1033,25 @@ proxies:
   ws-opts:
     path: /vmess
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇫🇷FR-51.178.87.37-7871 #2'
+  name: '378,537|🇫🇷FR-51.178.87.37-7814 #2'
   password: G!yBwPWH3Vao
   port: 804
   server: 51.178.87.37
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇷FR-51.178.87.37-7872 #1'
+  name: '378,537|🇷FR-51.178.87.37-7815 #1'
   password: G!yBwPWH3Vao
   port: 810
   server: 51.178.87.37
   type: ss
-- name: '378,536,537|🇫🇷FR-35.180.36.215-7981 #2'
+- name: '378,536,537|🇫🇷FR-35.180.36.215-7924 #2'
   password: telegram-id-privatevpns
   port: 22222
   server: 35.180.36.215
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇫🇷FR-35.180.202.29-7984 #2'
+- name: '378,536,537|🇫🇷FR-35.180.202.29-7927 #2'
   password: telegram-id-privatevpns
   port: 22222
   server: 35.180.202.29
@@ -1109,7 +1060,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-217.182.76.202-8087 #1'
+  name: '378,536,537|🇷FR-217.182.76.202-8030 #1'
   network: ws
   port: 443
   server: 217.182.76.202
@@ -1122,7 +1073,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|FR-172.232.44.160-8334 #1'
+  name: '378,536,537|FR-172.232.44.160-8277 #1'
   network: ws
   port: 443
   server: 172.232.44.160
@@ -1134,43 +1085,43 @@ proxies:
   ws-opts:
     path: /vmess
 - cipher: aes-256-cfb
-  name: '378,537|🇷FR-162.19.59.165-8338 #1'
+  name: '378,537|🇷FR-162.19.59.165-8281 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 162.19.59.165
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇷FR-162.19.59.163-8339 #1'
+  name: '378,537|🇷FR-162.19.59.163-8282 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 162.19.59.163
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇫🇷FR-162.19.59.162-8340 #2'
+  name: '378,537|🇫🇷FR-162.19.59.162-8283 #2'
   password: asdKkaskJKfnsa
   port: 443
   server: 162.19.59.162
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇫🇷FR-162.19.59.161-8341 #2'
+  name: '378,537|🇫🇷FR-162.19.59.161-8284 #2'
   password: asdKkaskJKfnsa
   port: 443
   server: 162.19.59.161
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇫🇷FR-162.19.59.160-8342 #2'
+  name: '378,537|🇫🇷FR-162.19.59.160-8285 #2'
   password: asdKkaskJKfnsa
   port: 443
   server: 162.19.59.160
   type: ss
-- name: '378,536,537|🇷FR-15.237.50.200-8450 #1'
+- name: '378,536,537|🇷FR-15.237.50.200-8393 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 15.237.50.200
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇫🇷FR-15.236.122.160-8456 #2'
+- name: '378,536,537|🇫🇷FR-15.236.122.160-8399 #2'
   password: telegram-id-privatevpns
   port: 22222
   server: 15.236.122.160
@@ -1179,7 +1130,7 @@ proxies:
   type: trojan
 - grpc-opts:
     grpc-service-name: 6vuNVgOFnqUEvj0rcXIcStL
-  name: '378,536,537|🇷FR-146.70.158.111-8468 #1'
+  name: '378,536,537|🇷FR-146.70.158.111-8411 #1'
   network: grpc
   password: db19fc68-c027-4641-a8eb-eed3e1065c8a
   port: 443
@@ -1187,7 +1138,7 @@ proxies:
   skip-cert-verify: false
   sni: amin.karkas1.ir
   type: trojan
-- name: '378,537|🇫🇷FR-146.70.158.111-8470 #2'
+- name: '378,537|🇫🇷FR-146.70.158.111-8413 #2'
   network: ws
   password: 11ae0edd-2f63-4495-8683-037abbda9986
   port: 443
@@ -1199,14 +1150,14 @@ proxies:
     headers:
       Host: amin.karkas1.ir
     path: /6vuNVgOFnqUEvj0sNkGkxxW7
-- name: '378,536,537|🇷FR-146.19.230.241-8473 #1'
+- name: '378,536,537|🇷FR-146.19.230.241-8416 #1'
   password: xxoo
   port: 443
   server: 146.19.230.241
   skip-cert-verify: false
   sni: loader.tapsell.ir
   type: trojan
-- name: '378,536,537|🇫🇷FR-146.19.230.241-8477 #2'
+- name: '378,536,537|🇫🇷FR-146.19.230.241-8420 #2'
   password: xxoo
   port: 443
   server: 146.19.230.241
@@ -1215,7 +1166,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-141.95.55.70-8483 #1'
+  name: '378,536,537|🇷FR-141.95.55.70-8426 #1'
   network: ws
   port: 80
   server: 141.95.55.70
@@ -1228,7 +1179,7 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-141.95.55.70-8484 #1'
+  name: '378,536,537|🇷FR-141.95.55.70-8427 #1'
   network: ws
   port: 443
   server: 141.95.55.70
@@ -1241,7 +1192,7 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇷FR-141.95.55.70-8485 #1'
+  name: '378,536,537|🇷FR-141.95.55.70-8428 #1'
   network: ws
   port: 80
   server: 141.95.55.70
@@ -1253,66 +1204,151 @@ proxies:
   ws-opts:
     path: /
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇷FR-141.95.160.152-8486 #1'
+  name: '378,537|🇷FR-141.95.160.152-8429 #1'
   password: N2Y5Y
   port: 8388
   server: 141.95.160.152
   type: ss
-- name: '378,536,537|🇷FR-13.39.112.204-8549 #1'
+- name: '378,536,537|🇷FR-13.39.112.204-8492 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 13.39.112.204
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- client-fingerprint: chrome
-  name: 426|FR_1|2.1MB/s|GPT⁺|0%
-  network: raw
-  port: 443
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc_common3
+  name: 438,494,580|🇫🇷FR_2548|1.8MB/s|A004-260618 ...
+  network: grpc
+  port: 51671
   reality-opts:
-    public-key: i4Mx_tDND0Xxac3WyA7HgT9rvXdZlXpm5m1EGiQF-Uk
-    short-id: b8aa
-  server: 194.226.169.36
-  servername: yahoo.com
+    public-key: -5PowNUY37Pi01YKO9fjRTrum1m_9n6XauaPDpmOJzU
+    short-id: 2fed44d8c59f7e71
+  server: 152.228.139.33
+  servername: www.sony.com
+  tls: false
+  type: vless
+  uuid: 75cc7568-abb0-46a8-88be-8137d3c647d4
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: grpc-common3
+  name: 438,494,580|🇫🇷FR_2541|706KB/s|V003-260618 ...
+  network: grpc
+  port: 35108
+  reality-opts:
+    public-key: X_lOw5Zz4SJBa1cRHV4dAq5msYE-ClY5-WNcBmBWRxg
+    short-id: 52add08b86a5ccea
+  server: 152.228.139.33
+  servername: www.nvidia.com
+  tls: false
+  type: vless
+  uuid: 81dc0b61-f9fe-4ad6-8b4e-b8c067b73712
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '438,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #4916'
+  network: tcp
+  packet-encoding: xudp
+  port: '1270'
+  server: 46.105.222.153
+  servername: xmfhlpy.com
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 438,477,482,494,508,509,636|🇫🇷 法国 007
+  network: tcp
+  packet-encoding: xudp
+  port: '1270'
+  server: 46.105.222.155
+  servername: ''
   skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: fae3277c-0541-4ae9-bbbb-8247453ea652
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 438,580|🇫🇷FR_616|2.3MB/s|T001-260618 0...
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '438,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #4918'
   network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 62.210.91.2
-  servername: fuck.rkn
-  tls: false
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: '438|🇫🇷FR_4|1.8MB/s | 网盘搜宝: https:/...'
+  packet-encoding: xudp
+  port: '1270'
+  server: 46.105.222.156
+  servername: xmfhlpy.com
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 438,477,482,494,508,509,636|🇫🇷 法国 008
   network: tcp
-  port: 20302
-  server: v2ray.x0netbot.net
-  tls: false
-  type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
-- name: '438|🇫🇷FR_5|1.8MB/s | 网盘搜宝: https:/...'
+  packet-encoding: xudp
+  port: '1270'
+  server: 46.105.222.157
+  servername: ''
+  skip-cert-verify: true
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '438,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8690'
   network: tcp
-  port: 20302
-  server: 83.136.209.155
-  tls: false
-  type: vless
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- name: '438|🇫🇷FR_7|1.9MB/s | 福利姬: https://...'
+  packet-encoding: xudp
+  port: 1270
+  server: 79.137.99.183
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '438,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8849'
   network: tcp
-  port: 20302
-  server: v2ray.x0netbot.net
-  servername: v2ray.x0netbot.net
-  tls: false
-  type: vless
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
+  packet-encoding: xudp
+  port: '1270'
+  server: 91.134.35.72
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '438,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7552'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 162.19.82.57
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - client-fingerprint: chrome
   name: '453,456,580|FR法國丨yoyapai.com #10'
   network: ws
@@ -1355,7 +1391,7 @@ proxies:
     headers:
       Host: ld.223350.xyz
     path: '%2F'
-- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #305'
+- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #274'
   network: ws
   password: humanity
   port: 443
@@ -1365,7 +1401,7 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fassignment'
-- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #306'
+- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #275'
   network: ws
   password: humanity
   port: 443
@@ -1445,9 +1481,9 @@ proxies:
   uuid: a3174fd7-cc06-4134-80ee-ebd585ca4739
   ws-opts:
     path: '%2F'
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '453,456|F法国(mibei77.com 米贝节点分享) #7'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4229'
   network: tcp
   port: 443
   reality-opts:
@@ -1542,7 +1578,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 453,456,482|🇷FR_82|1.6MB/s|B007-260618 [0c...
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8171'
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -1555,7 +1591,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - client-fingerprint: chrome
-  name: '453,456|🇫🇷FR_12|292KB/s|M003-260806 [9... #1'
+  name: 453,456|🇫🇷FR_9|257KB/s|M003-260806 [9e...
   network: ws
   port: 443
   server: 104.20.22.159
@@ -1581,7 +1617,7 @@ proxies:
       Host: worker3.tixid15058.workers.dev
     path: '%2F'
 - client-fingerprint: chrome
-  name: '453,456|🇫🇷FR_2|406KB/s|C002-260622 [b1... #1'
+  name: 453,456|🇫🇷FR_1|357KB/s|M003-260806 [b1...
   network: ws
   port: 2053
   server: 104.26.6.109
@@ -1646,6 +1682,365 @@ proxies:
     headers:
       Host: v2n1.11676767.xyz
     path: '%2Fstatic%2Fcart'
+- name: 456|🇫🇷FR_33|623KB/s|M003-260806 [0...
+  network: ws
+  port: 80
+  server: www.hcaptcha.com
+  tls: false
+  type: vless
+  uuid: d2a90ced-5cca-485a-8d25-f3ae38049151
+  ws-opts:
+    headers:
+      Host: worker3.xoxid22463.workers.dev
+    path: '%2FPRqCczzbfWhvkKK6'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_19|251KB/s|M003-260806 [0...
+  network: ws
+  port: 2053
+  server: 172.67.163.0
+  servername: edgetunnel-pages-di9.pages.dev
+  tls: true
+  type: vless
+  uuid: d8a2ffbb-1c44-4e83-8a62-5e5fe79cc42a
+  ws-opts:
+    headers:
+      Host: edgetunnel-pages-di9.pages.dev
+    path: '%2F'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 456|🇫🇷FR_13|842KB/s|M003-260806 [1...
+  network: ws
+  port: 2083
+  server: www.speedtest.net
+  servername: floral-grass-aa1e.dianawpewpek1.workers.dev
+  tls: true
+  type: vless
+  uuid: 9047219a-470f-4a3f-b319-1178ae1a3c87
+  ws-opts:
+    headers:
+      Host: floral-grass-aa1e.dianawpewpek1.workers.dev
+    path: '%2F%3Fed%3D2048'
+- client-fingerprint: random
+  name: 456|🇫🇷FR_21|552KB/s|M003-260806 [1...
+  network: ws
+  port: 2087
+  server: 104.16.148.244
+  servername: c7dabe95.proxy-978.pages.dev
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_28|903KB/s|M003-260806 [1...
+  network: ws
+  port: 443
+  server: 104.21.32.166
+  servername: pg.fm6dw.dpdns.org
+  tls: true
+  type: vless
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  ws-opts:
+    headers:
+      Host: pg.fm6dw.dpdns.org
+    path: '%2F%3Fed%3D2048'
+- client-fingerprint: firefox
+  name: 456|🇫🇷FR_12|514KB/s|M003-260806 [2...
+  network: ws
+  port: 443
+  server: 154.197.64.252
+  servername: worker3.xerogo7967.workers.dev
+  tls: true
+  type: vless
+  uuid: b54d0b75-0f78-4251-a9bf-1bd559531184
+  ws-opts:
+    headers:
+      Host: worker3.xerogo7967.workers.dev
+    path: '%2FJVfQVSkS4J96MY2Y'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_23|233KB/s|C002-260622 [2...
+  network: ws
+  port: 443
+  server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  tls: true
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  ws-opts:
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_16|213KB/s|B007-260618 [3...
+  network: ws
+  port: 443
+  server: 172.64.147.2
+  servername: vltj.qzz.io
+  tls: true
+  type: vless
+  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
+  ws-opts:
+    headers:
+      Host: vltj.qzz.io
+    path: '%2Fid-pusat'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_29|768KB/s|B007-260618 [4...
+  network: ws
+  port: 443
+  server: substack.com
+  servername: wallweb-4ez.pages.dev
+  tls: true
+  type: vless
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_6|351KB/s|R002-260618 [52...
+  network: ws
+  port: 2087
+  server: saas.sin.fan
+  servername: vp3.1145678.xyz
+  tls: true
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp3.1145678.xyz
+    path: '%2Fnew%2Fcomics'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_30|1.2MB/s|M003-260806 [5...
+  network: ws
+  port: 2053
+  server: 172.67.163.208
+  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_10|1.9MB/s|C002-260622 [5...
+  network: ws
+  port: 443
+  server: 104.18.47.161
+  servername: ahmad99hoseini.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: ahmad99hoseini.pages.dev
+    path: '%2F'
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: 456|🇫🇷FR_22|195KB/s|M003-260806 [5...
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  tls: true
+  type: vless
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  ws-opts:
+    headers:
+      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+    path: '%2F9BozNyvQ8VdRvsYX%3Fed%3D2560'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_8|436KB/s [5a306a8f6a00]
+  network: ws
+  port: 2053
+  server: 8.35.211.43
+  servername: go.iranfree.de5.net
+  tls: true
+  type: vless
+  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
+  ws-opts:
+    headers:
+      Host: go.iranfree.de5.net
+    path: '%2F'
+- name: 456|🇫🇷FR_3|660KB/s|M003-260806 [5b...
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: 51.15.19.206
+  skip-cert-verify: true
+  sni: vkvd127.mycdn.me
+  tls: false
+  type: hysteria2
+- client-fingerprint: random
+  name: 456|🇫🇷FR_20|337KB/s|M003-260806 [6...
+  network: ws
+  port: 443
+  server: time.is
+  servername: c7dabe95.proxy-978.pages.dev
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: '%2F%3Fed%3D2560'
+- client-fingerprint: random
+  name: 456|🇫🇷FR_25|274KB/s|M003-260806 [7...
+  network: ws
+  port: 8443
+  server: 172.64.146.66
+  servername: c7dabe95.proxy-978.pages.dev
+  tls: true
+  type: vless
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+    path: '%2F'
+- name: 456|🇫🇷FR_27|337KB/s|M003-260806 [9...
+  network: ws
+  port: 8080
+  server: 104.25.0.1
+  servername: nautica-cff.kloningstrife002.workers.dev
+  tls: false
+  type: vless
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+    path: '%2F138.2.74.219-28616'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_26|310KB/s|M003-260806 [9...
+  network: ws
+  port: 443
+  server: 172.67.67.178
+  servername: rayan-007.nastaran.dpdns.org
+  tls: true
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+  ws-opts:
+    headers:
+      Host: rayan-007.nastaran.dpdns.org
+    path: '%2F'
+- name: 456|🇫🇷FR_24|108KB/s|M003-260806 [a...
+  network: ws
+  port: 2086
+  server: 104.21.64.198
+  tls: false
+  type: vless
+  uuid: 73796e63-0000-4000-8000-000000000007
+  ws-opts:
+    headers:
+      Host: vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_17|296KB/s|M003-260806 [b...
+  network: ws
+  port: 443
+  server: 141.101.123.232
+  servername: cfnode-11ivy8.pages.dev
+  tls: true
+  type: vless
+  uuid: 2ea2719c-23e1-4cde-b192-c8652d55d9e5
+  ws-opts:
+    headers:
+      Host: cfnode-11ivy8.pages.dev
+    path: '%2Fws'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_15|358KB/s|M003-260806 [c...
+  network: ws
+  port: 443
+  server: web-tomcat.pages.dev
+  servername: web-tomcat.pages.dev
+  tls: true
+  type: vless
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  ws-opts:
+    headers:
+      Host: web-tomcat.pages.dev
+    path: '%2F'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 456|🇫🇷FR_32|296KB/s|M003-260806 [c...
+  network: ws
+  port: 8443
+  server: 104.17.147.22
+  servername: floral-grass-aa1e.dianawpewpek1.workers.dev
+  tls: true
+  type: vless
+  uuid: 9047219a-470f-4a3f-b319-1178ae1a3c87
+  ws-opts:
+    headers:
+      Host: floral-grass-aa1e.dianawpewpek1.workers.dev
+    path: '%2F%3Fed%3D2048'
+- client-fingerprint: chrome
+  name: 456,502|美国+CloudFlare节点
+  network: ws
+  port: 2087
+  server: saas.sin.fan
+  servername: vp2.1145678.xyz
+  tls: true
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp2.1145678.xyz
+    path: '%2Fout'
+- name: 456|🇫🇷FR_14|513KB/s|M003-260806 [d...
+  network: ws
+  port: 8080
+  server: 104.18.26.94
+  servername: www.gov.se
+  tls: false
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_11|996KB/s|C002-260622 [e...
+  network: ws
+  port: 2087
+  server: 172.64.153.205
+  servername: alphefedo7865.pages.dev
+  tls: true
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: alphefedo7865.pages.dev
+    path: '%2F'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_31|413KB/s|A001-260618 [f...
+  network: ws
+  port: 2083
+  server: 172.67.67.89
+  servername: edge.yzkvm.top
+  tls: true
+  type: vless
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: '%2Ffp%3Dchrome'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_18|816KB/s|M003-260806 [f...
+  network: ws
+  port: 2083
+  server: 104.17.167.185
+  servername: vp21.cc.cd
+  tls: true
+  type: vless
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp21.cc.cd
+    path: '%2Ffp%3Dchrome'
 - name: 460|法国_巴黎
   network: ws
   port: 443
@@ -1932,7 +2327,7 @@ proxies:
       Host: t1s1.rittbo.kdns.fr
     path: /
 - client-fingerprint: chrome
-  name: 482|🇷FR_118|1.7MB/s|A001-260618 [b...
+  name: '477,482|🇷FR_118|1.7MB/s|A001-260618 [b... #1'
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -1954,12 +2349,13 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 482|🇷FR_148|899KB/s|M003-260806 [0...
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #1778'
   network: ws
   packet-encoding: xudp
   port: 443
   server: 162.159.254.201
   servername: freeceshi6.frii.site
+  skip-cert-verify: false
   sub_tag: M003-260806
   tls: true
   type: vless
@@ -1968,13 +2364,10 @@ proxies:
   ws-opts:
     headers:
       Host: freeceshi6.frii.site
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; TRT-LX2 Build/HUAWEITRT-LX2; wv)
-        AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/59.0.3071.125 Mobile
-        Safari/537.36
     path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_71|1.2MB/s|M003-260806 [03...
+  name: '477,482|🇷FR_71|1.2MB/s|M003-260806 [03... #1'
   network: ws
   packet-encoding: xudp
   port: 2053
@@ -1993,7 +2386,7 @@ proxies:
     path: /items/downloads
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_122|886KB/s|M003-260806 [0...
+  name: '477,482|🇷FR_122|886KB/s|M003-260806 [0... #1'
   network: ws
   password: pH[]S[Bh:_:D6T4k
   port: 443
@@ -2008,7 +2401,7 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/67.0.3396.87 Safari/537.36
     path: /trsVu9Ualb1DOfGjpw
-- name: 482|🇫🇷FR_106|410KB/s|C001-260618 [...
+- name: '477,482|🇫🇷FR_106|410KB/s|C001-260618 [... #1'
   network: ws
   password: trojan
   port: 8443
@@ -2024,7 +2417,7 @@ proxies:
     path: /
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_86|3.5MB/s|M003-260806 [0...
+  name: '477,482|🇫🇷FR_86|3.5MB/s|M003-260806 [0... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2043,7 +2436,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_146|1.1MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_146|1.1MB/s|M003-260806 [... #1'
   network: ws
   password: GanNiNiangJiBai-Gun
   port: 443
@@ -2058,7 +2451,7 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/66.0.3359.117 Safari/537.36
     path: /
-- name: 482|🇫🇷FR_31|1.0MB/s|R002-260618 [0...
+- name: '477,482|🇫🇷FR_31|1.0MB/s|R002-260618 [0... #1'
   port: 8090
   server: 217.181.201.254
   skip-cert-verify: true
@@ -2067,7 +2460,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_147|1.0MB/s|M003-260806 [1...
+  name: '477,482|🇷FR_147|1.0MB/s|M003-260806 [1... #1'
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -2086,7 +2479,7 @@ proxies:
     path: /proxyip=ProxyIP.JP.CMLiussss.net
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_113|1.8MB/s|M003-260806 [1...
+  name: '477,482|🇷FR_113|1.8MB/s|M003-260806 [1... #1'
   network: ws
   packet-encoding: xudp
   port: 2096
@@ -2105,24 +2498,21 @@ proxies:
     path: /p
   xudp: true
 - encryption: none
-  name: 482|🇫🇷FR_142|1.6MB/s|B007-260618 [...
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #772'
   network: ws
   packet-encoding: xudp
   port: 2025
   server: 88.151.197.87
   sub_tag: B007-260618
+  tls: false
   type: vless
   udp: true
   uuid: 1697852e-cd5c-472d-b377-0def0f301d98
   ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/41.0.2272.76 Safari/537.36
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_63|1.1MB/s|R002-260618 [1...
+  name: '477,482|🇫🇷FR_63|1.1MB/s|R002-260618 [1... #1'
   network: ws
   password: pH[]S[Bh:_:D6T4k
   port: 443
@@ -2136,12 +2526,12 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/66.0.3359.181 Safari/537.36
     path: /trsVu9Ualb1DOfGjpw
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 482|🇷FR_137|3.1MB/s|K001-260618 [1...
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7750'
   network: tcp
   packet-encoding: xudp
-  port: 1270
+  port: '1270'
   server: 172.99.189.239
   servername: xmfhlpy.com
   skip-cert-verify: false
@@ -2152,7 +2542,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - client-fingerprint: chrome
-  name: 482,580|🇫🇷FR_1034|361KB/s|R002-260618 ...
+  name: 477,482,580|🇫🇷FR_1034|361KB/s|R002-260618 ...
   network: ws
   password: trojan
   port: 8443
@@ -2164,7 +2554,7 @@ proxies:
   ws-opts:
     path: /
 - cipher: aes-256-gcm
-  name: 482|🇷FR_8|4.5MB/s|M003-260806 [20b...
+  name: '477,482|🇷FR_8|4.5MB/s|M003-260806 [20b... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.137.99.183
@@ -2172,7 +2562,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_121|2.8MB/s|K001-260618 [...
+  name: '477,482|🇫🇷FR_121|2.8MB/s|K001-260618 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2191,7 +2581,7 @@ proxies:
     path: /static/cart
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_56|4.4MB/s|M003-260806 [9...
+  name: '477,482|🇫🇷FR_56|4.4MB/s|M003-260806 [9... #1'
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -2212,7 +2602,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: android
-  name: 482|🇫🇷FR_159|1.2MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_159|1.2MB/s|M003-260806 [... #1'
   network: tcp
   password: cWM5aWtWR9
   port: 8443
@@ -2223,7 +2613,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_120|2.8MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_120|2.8MB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 2087
@@ -2241,7 +2631,7 @@ proxies:
         like Gecko) Chrome/60.0.3112.90 Safari/537.36
     path: /fp=chrome
   xudp: true
-- name: 482|🇫🇷FR_6|1.2MB/s|R002-260618 [31...
+- name: '477,482|🇫🇷FR_6|1.2MB/s|R002-260618 [31... #1'
   port: 443
   server: 103.82.101.43
   skip-cert-verify: true
@@ -2252,7 +2642,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇷FR_55|3.4MB/s|S004-260618 [33...
+  name: '477,482|🇷FR_55|3.4MB/s|S004-260618 [33... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2270,24 +2660,9 @@ proxies:
         Gecko) Chrome/54.0.2840.71 Safari/537.36
     path: /
   xudp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 482|🇫🇷FR_144|2.3MB/s|B007-260618 [...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 46.105.222.156
-  servername: xmfhlpy.com
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - client-fingerprint: firefox
   encryption: none
-  name: 482|🇫🇷FR_79|2.7MB/s|M003-260806 [3...
+  name: '477,482|🇫🇷FR_79|2.7MB/s|M003-260806 [3... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2305,7 +2680,7 @@ proxies:
         like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /HGCmKaXbRNqpZqMv
   xudp: true
-- name: 482|🇫🇷FR_3|6.0MB/s|R002-260618 [39...
+- name: '477,482|🇫🇷FR_3|6.0MB/s|R002-260618 [39... #1'
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
@@ -2314,7 +2689,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_114|987KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_114|987KB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -2333,7 +2708,7 @@ proxies:
     path: /events/class
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇷FR_140|1.5MB/s|M003-260806 [3...
+  name: '477,482|🇷FR_140|1.5MB/s|M003-260806 [3... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2351,7 +2726,7 @@ proxies:
         Chrome/56.0.2924.87 Safari/537.36
     path: /JVfQVSkS4J96MY2Y
   xudp: true
-- name: 482|🇷FR_80|1.9MB/s|K001-260618 [44...
+- name: '477,482|🇷FR_80|1.9MB/s|K001-260618 [44... #1'
   password: Zn5mR7vA
   port: 42000
   server: 144.56.22.78
@@ -2361,7 +2736,7 @@ proxies:
   udp: true
   username: L8wP3kQx
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_135|3.6MB/s|C002-260622 [...
+  name: '477,482|🇫🇷FR_135|3.6MB/s|C002-260622 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2380,7 +2755,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_73|3.7MB/s|M003-260806 [4...
+  name: '477,482|🇫🇷FR_73|3.7MB/s|M003-260806 [4... #1'
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -2399,7 +2774,7 @@ proxies:
     path: /community/redirect.html
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_60|3.6MB/s|M003-260806 [4...
+  name: '477,482|🇫🇷FR_60|3.6MB/s|M003-260806 [4... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2418,7 +2793,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_104|508KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_104|508KB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2437,7 +2812,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_83|3.7MB/s|M003-260806 [8...
+  name: '477,482|🇫🇷FR_83|3.7MB/s|M003-260806 [8... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2456,7 +2831,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: '482,508,509|荷兰 022 #1'
+  name: '477,482,508,509|荷兰 022 #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2474,7 +2849,7 @@ proxies:
       Host: worker3.paneger955.workers.dev
     path: /
   xudp: true
-- name: 482|🇫🇷FR_53|1.0MB/s|P002-260618 [5...
+- name: '477,482|🇫🇷FR_53|1.0MB/s|P002-260618 [5... #1'
   password: None
   port: 443
   server: 149.102.245.65
@@ -2484,7 +2859,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_110|697KB/s|M003-260806 [6...
+  name: '477,482|🇷FR_110|697KB/s|M003-260806 [6... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2503,7 +2878,7 @@ proxies:
     path: /images/classify/dh
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_46|2.6MB/s|M003-260806 [f...
+  name: '477,482|🇫🇷FR_46|2.6MB/s|M003-260806 [f... #1'
   network: ws
   packet-encoding: xudp
   port: 2096
@@ -2522,30 +2897,15 @@ proxies:
     path: /
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: 482|🇫FR_154|3.6MB/s|M003-260806 [6...
+  name: '477,482|🇫FR_154|3.6MB/s|M003-260806 [6... #1'
   password: ySGkGhr2sKHV
   port: 443
   server: leviko-fr1459.shopingggg.ir
   sub_tag: M003-260806
   type: ss
   udp: true
-- alterId: '0'
-  cipher: auto
-  name: 482|🇷FR_38|4.4MB/s|M003-260806 [6a...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 162.19.82.57
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_66|3.2MB/s|M003-260806 [6c...
+  name: '477,482|🇷FR_66|3.2MB/s|M003-260806 [6c... #1'
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -2564,7 +2924,7 @@ proxies:
     path: /community/redirect.html
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_125|3.6MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_125|3.6MB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -2583,7 +2943,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_81|918KB/s|M003-260806 [7...
+  name: '477,482|🇫🇷FR_81|918KB/s|M003-260806 [7... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2602,7 +2962,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_68|1.6MB/s|A004-260618 [73...
+  name: '477,482|🇷FR_68|1.6MB/s|A004-260618 [73... #1'
   network: ws
   packet-encoding: xudp
   port: 2096
@@ -2621,7 +2981,7 @@ proxies:
     path: /index/content
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_136|1.9MB/s|C002-260622 [...
+  name: '477,482|🇫🇷FR_136|1.9MB/s|C002-260622 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2641,7 +3001,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇷FR_131|342KB/s|M003-260806 [7...
+  name: '477,482|🇷FR_131|342KB/s|M003-260806 [7... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2659,7 +3019,7 @@ proxies:
         (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
     path: /pulse
   xudp: true
-- name: 482|🇷FR_28|4.7MB/s|P002-260618 [88...
+- name: '477,482|🇷FR_28|4.7MB/s|P002-260618 [88... #1'
   password: None
   port: 6103
   server: 87.98.174.157
@@ -2670,7 +3030,7 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   encryption: none
-  name: 482|🇷FR_151|2.3MB/s|M003-260806 [8...
+  name: '477,482|🇷FR_151|2.3MB/s|M003-260806 [8... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2692,7 +3052,7 @@ proxies:
   - http/1.1
   client-fingerprint: unsafe
   encryption: none
-  name: 482|🇫FR_116|854KB/s|M003-260806 [8...
+  name: '477,482|🇫FR_116|854KB/s|M003-260806 [8... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2713,7 +3073,7 @@ proxies:
     path: /294dd38929bdec5b
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇷FR_134|1.9MB/s|M003-260806 [c...
+  name: '477,482|🇷FR_134|1.9MB/s|M003-260806 [c... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2732,7 +3092,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: firefox
-  name: 482|🇫🇷FR_123|1.5MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_123|1.5MB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2752,7 +3112,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_138|1.7MB/s|F003-260618 [...
+  name: '477,482|🇫🇷FR_138|1.7MB/s|F003-260618 [... #1'
   network: ws
   packet-encoding: xudp
   port: 2096
@@ -2771,7 +3131,7 @@ proxies:
     path: /p
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_69|655KB/s|A004-260618 [90...
+  name: '477,482|🇷FR_69|655KB/s|A004-260618 [90... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2789,22 +3149,7 @@ proxies:
         Gecko) Chrome/51.0.2704.63 Safari/537.36
     path: /torrent/documents/photos
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 482,508,509,636|🇫🇷 法国 008
-  network: tcp
-  packet-encoding: xudp
-  port: '1270'
-  server: 46.105.222.157
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: 482|🇷FR_5|2.8MB/s|K001-260618 [960...
+- name: '477,482|🇷FR_5|2.8MB/s|K001-260618 [960... #1'
   password: None
   port: 443
   server: 82.66.235.221
@@ -2817,7 +3162,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: 482|🇫🇷FR_111|329KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_111|329KB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2836,7 +3181,7 @@ proxies:
     path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_126|2.6MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_126|2.6MB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 2087
@@ -2857,7 +3202,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: unsafe
-  name: 482|🇫🇷FR_101|768KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_101|768KB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -2875,23 +3220,8 @@ proxies:
         like Gecko) Chrome/68.0.3440.106 Safari/537.36
     path: /proxyip=ProxyIP.JP.CMLiussss.net
   xudp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 482|🇷FR_143|2.4MB/s|B007-260618 [9...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 46.105.222.153
-  servername: xmfhlpy.com
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - encryption: none
-  name: 482|🇫FR_78|1.1MB/s|M003-260806 [a6...
+  name: '477,482|🇫FR_78|1.1MB/s|M003-260806 [a6... #1'
   network: ws
   packet-encoding: xudp
   port: 80
@@ -2908,7 +3238,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_74|2.8MB/s|M003-260806 [ac...
+  name: '477,482|🇷FR_74|2.8MB/s|M003-260806 [ac... #1'
   network: ws
   packet-encoding: xudp
   port: 2096
@@ -2926,7 +3256,7 @@ proxies:
         like Gecko) Chrome/67.0.3396.99 Safari/537.36
     path: /thread/list
   xudp: true
-- name: 482|🇷FR_4|1.8MB/s|K001-260618 [af4...
+- name: '477,482|🇷FR_4|1.8MB/s|K001-260618 [af4... #1'
   password: None
   port: 8081
   server: 31.32.19.111
@@ -2937,7 +3267,7 @@ proxies:
   udp: true
   username: ''
 - client-fingerprint: edge
-  name: 482|🇫🇷FR_130|301KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_130|301KB/s|M003-260806 [... #1'
   network: ws
   password: 70756c73-0000-4000-8000-650000000000
   port: 443
@@ -2952,7 +3282,7 @@ proxies:
       User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
         like Gecko) Chrome/63.0.3239.84 Safari/537.36
     path: /pulse
-- name: 482|🇷FR_30|7.1MB/s|R002-260618 [b2...
+- name: '477,482|🇷FR_30|7.1MB/s|R002-260618 [b2... #1'
   password: 'null'
   port: 6103
   server: 87.98.174.157
@@ -2963,7 +3293,7 @@ proxies:
   udp: true
   username: 'null'
 - encryption: none
-  name: 482|🇫🇷FR_141|174KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_141|174KB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 80
@@ -2979,7 +3309,7 @@ proxies:
         like Gecko) Chrome/66.0.3359.117 Safari/537.36
     path: /
   xudp: true
-- name: 482|🇫🇷FR_50|4.2MB/s|P002-260618 [b...
+- name: '477,482|🇫🇷FR_50|4.2MB/s|P002-260618 [b... #1'
   password: 'null'
   port: 443
   server: 82.66.235.221
@@ -2991,7 +3321,7 @@ proxies:
   username: 'null'
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_67|1.4MB/s|M003-260806 [c...
+  name: '477,482|🇫🇷FR_67|1.4MB/s|M003-260806 [c... #1'
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -3010,7 +3340,7 @@ proxies:
     path: /eyJqdW5rIjoiZTA0TGg3eENkIiwicHJvdG9jb2wiOiJ2bCIsIm1vZGUiOiJwcmVmaXgiLCJwYW5lbElQcyI6WyJbMmEwMjo4OTg6MTQ2OjY0OjpdIl19
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_107|2.3MB/s|A004-260618 [...
+  name: '477,482|🇫🇷FR_107|2.3MB/s|A004-260618 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3028,7 +3358,7 @@ proxies:
         (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
     path: /servicefp=chrome
   xudp: true
-- name: 482|🇫🇷FR_51|1.1MB/s|R002-260618 [d...
+- name: '477,482|🇫🇷FR_51|1.1MB/s|R002-260618 [d... #1'
   port: 443
   server: 141.94.16.4
   skip-cert-verify: true
@@ -3039,12 +3369,13 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_157|1.1MB/s|M003-260806 [...
+  name: '477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #1799'
   network: ws
   packet-encoding: xudp
   port: 8443
   server: leviko-us6278.shopingggg.ir
   servername: freeceshi6.frii.site
+  skip-cert-verify: false
   sub_tag: M003-260806
   tls: true
   type: vless
@@ -3053,11 +3384,9 @@ proxies:
   ws-opts:
     headers:
       Host: freeceshi6.frii.site
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
     path: /
   xudp: true
-- name: 482|🇫🇷FR_2|4.1MB/s|R002-260618 [bb...
+- name: '477,482|🇫🇷FR_2|4.1MB/s|R002-260618 [bb... #1'
   port: 443
   server: 82.66.235.221
   skip-cert-verify: true
@@ -3066,7 +3395,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_127|553KB/s|M003-260806 [b...
+  name: '477,482|🇷FR_127|553KB/s|M003-260806 [b... #1'
   network: ws
   packet-encoding: xudp
   port: 2053
@@ -3086,7 +3415,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_112|842KB/s|B007-260618 [...
+  name: '477,482|🇫🇷FR_112|842KB/s|B007-260618 [... #1'
   network: ws
   packet-encoding: xudp
   port: 2096
@@ -3104,7 +3433,7 @@ proxies:
         (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
     path: /p
   xudp: true
-- name: 482|🇫🇷FR_43|6.0MB/s|R002-260618 [b...
+- name: '477,482|🇫🇷FR_43|6.0MB/s|R002-260618 [b... #1'
   port: 443
   server: 84.235.228.156
   skip-cert-verify: true
@@ -3113,7 +3442,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_109|2.5MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_109|2.5MB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3131,7 +3460,7 @@ proxies:
         like Gecko) Chrome/70.0.3538.102 Safari/537.36
     path: /images
   xudp: true
-- name: 482|🇷FR_13|1.4MB/s|R002-260618 [bf...
+- name: '477,482|🇷FR_13|1.4MB/s|R002-260618 [bf... #1'
   port: 443
   server: 130.180.211.56
   skip-cert-verify: true
@@ -3140,7 +3469,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_62|1.3MB/s|M003-260806 [c...
+  name: '477,482|🇫🇷FR_62|1.3MB/s|M003-260806 [c... #1'
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -3159,7 +3488,7 @@ proxies:
     path: /comics/ads/thread
   xudp: true
 - cipher: chacha20-ietf-poly1305
-  name: '482,523,524|🇫🇷_法国 (3) #1'
+  name: '477,482,523,524|🇫🇷_法国 (3) #1'
   password: ySGkGhr2sKHV
   port: 443
   server: 23.162.152.245
@@ -3168,7 +3497,7 @@ proxies:
   tls: false
   type: ss
   udp: true
-- name: 482|🇫🇷FR_32|1.1MB/s|R002-260618 [c...
+- name: '477,482|🇫🇷FR_32|1.1MB/s|R002-260618 [c... #1'
   password: 'null'
   port: 8081
   server: 31.32.19.111
@@ -3178,23 +3507,8 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- alterId: '0'
-  cipher: auto
-  name: 482|🇷FR_76|4.9MB/s|M003-260806 [c6...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 91.134.35.72
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_117|2.8MB/s|R002-260618 [...
+  name: '477,482|🇫🇷FR_117|2.8MB/s|R002-260618 [... #1'
   network: ws
   port: 2087
   server: saas.sin.fan
@@ -3208,7 +3522,7 @@ proxies:
     headers:
       Host: vp3.1145678.xyz
     path: /new/comics
-- name: 482|🇫FR_129|910KB/s|M003-260806 [e...
+- name: '477,482|🇫FR_129|910KB/s|M003-260806 [e... #1'
   network: ws
   packet-encoding: xudp
   port: 80
@@ -3227,7 +3541,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_149|4.2MB/s|B007-260618 [...
+  name: '477,482|🇫🇷FR_149|4.2MB/s|B007-260618 [... #1'
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -3246,7 +3560,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_72|1007KB/s|M003-260806 [d...
+  name: '477,482|🇷FR_72|1007KB/s|M003-260806 [d... #1'
   network: ws
   packet-encoding: xudp
   port: 2087
@@ -3265,7 +3579,7 @@ proxies:
     path: /out
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_65|4.4MB/s|A001-260618 [d...
+  name: '477,482|🇫🇷FR_65|4.4MB/s|A001-260618 [d... #1'
   network: ws
   packet-encoding: xudp
   port: 8443
@@ -3284,7 +3598,7 @@ proxies:
     path: /class/toolfp=chrome
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_108|1.5MB/s|M003-260806 [d...
+  name: '477,482|🇷FR_108|1.5MB/s|M003-260806 [d... #1'
   network: ws
   packet-encoding: xudp
   port: 2053
@@ -3303,7 +3617,7 @@ proxies:
     path: /question/watch
   xudp: true
 - cipher: aes-256-gcm
-  name: 482|🇫🇷FR_155|3.7MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_155|3.7MB/s|M003-260806 [... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: leviko-fr5418.shopingggg.ir
@@ -3311,7 +3625,7 @@ proxies:
   type: ss
   udp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_75|1.1MB/s|S004-260618 [d...
+  name: '477,482|🇫🇷FR_75|1.1MB/s|S004-260618 [d... #1'
   network: ws
   password: auto
   port: 2096
@@ -3329,7 +3643,7 @@ proxies:
     max-early-data: 2560
     path: /azadnet-5o5.pages.dev/
 - client-fingerprint: chrome
-  name: '482,519|🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+  name: '477,482|🇷FR_85|939KB/s|S001-260618 [db... #1'
   network: ws
   port: 8443
   server: 172.64.154.113
@@ -3342,9 +3656,11 @@ proxies:
   ws-opts:
     headers:
       Host: freeceshi6.frii.site
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
     path: /proxyip=ProxyIP.JP.CMLiussss.net
 - client-fingerprint: chrome
-  name: 482|🇷FR_70|925KB/s|A004-260618 [dc...
+  name: '477,482|🇷FR_70|925KB/s|A004-260618 [dc... #1'
   network: ws
   packet-encoding: xudp
   port: 2053
@@ -3362,7 +3678,7 @@ proxies:
         like Gecko) Chrome/59.0.3071.115 Safari/537.36
     path: /videos/forum
   xudp: true
-- name: 482|🇫🇷FR_16|1.4MB/s|R002-260618 [d...
+- name: '477,482|🇫🇷FR_16|1.4MB/s|R002-260618 [d... #1'
   port: 443
   server: 103.82.101.44
   skip-cert-verify: true
@@ -3371,7 +3687,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 482|🇫🇷FR_42|1.0MB/s|R002-260618 [e...
+- name: '477,482|🇫🇷FR_42|1.0MB/s|R002-260618 [e... #1'
   port: 9443
   server: 138.199.47.247
   skip-cert-verify: true
@@ -3381,7 +3697,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   encryption: none
-  name: 482|🇷FR_45|4.0MB/s|S004-260618 [e7...
+  name: '477,482|🇷FR_45|4.0MB/s|S004-260618 [e7... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3403,7 +3719,7 @@ proxies:
   - http/1.1
   client-fingerprint: chrome
   encryption: none
-  name: 482|🇫🇷FR_156|648KB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_156|648KB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3421,7 +3737,7 @@ proxies:
         Gecko) Chrome/41.0.2272.76 Safari/537.36
     path: /proxyip
   xudp: true
-- name: 482|🇫🇷FR_93|2.5MB/s|R002-260618 [e...
+- name: '477,482|🇫🇷FR_93|2.5MB/s|R002-260618 [e... #1'
   port: 8090
   server: 80.124.109.22
   skip-cert-verify: true
@@ -3430,7 +3746,7 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: '482,536|🏁RELAY-104.18.41.190-0581 #1'
+  name: 477,482,536|🏁RELAY-172.64.146.66-0565
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -3442,23 +3758,8 @@ proxies:
   udp: true
   ws-opts:
     path: /
-- alterId: '0'
-  cipher: auto
-  name: 482|🇷FR_52|4.5MB/s|M003-260806 [ed...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 79.137.99.183
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_64|2.2MB/s|M003-260806 [f...
+  name: '477,482|🇫🇷FR_64|2.2MB/s|M003-260806 [f... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3477,7 +3778,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_132|188KB/s|M003-260806 [f...
+  name: '477,482|🇷FR_132|188KB/s|M003-260806 [f... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3496,7 +3797,7 @@ proxies:
     path: /
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇷FR_61|2.5MB/s|A004-260618 [f9...
+  name: '477,482|🇷FR_61|2.5MB/s|A004-260618 [f9... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3514,7 +3815,7 @@ proxies:
         Gecko) Chrome/47.0.2526.106 Safari/537.36
     path: /m/club/seasons
   xudp: true
-- name: 482|🇷FR_97|1.2MB/s|K001-260618 [fb...
+- name: '477,482|🇷FR_97|1.2MB/s|K001-260618 [fb... #1'
   password: None
   port: 9443
   server: 213.139.9.142
@@ -3525,7 +3826,7 @@ proxies:
   udp: true
   username: ''
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_145|916KB/s|K001-260618 [...
+  name: '477,482|🇫🇷FR_145|916KB/s|K001-260618 [... #1'
   network: ws
   packet-encoding: xudp
   port: 2083
@@ -3544,7 +3845,7 @@ proxies:
     path: /fp=chrome
   xudp: true
 - client-fingerprint: chrome
-  name: 482|🇫🇷FR_115|1.2MB/s|M003-260806 [...
+  name: '477,482|🇫🇷FR_115|1.2MB/s|M003-260806 [... #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -3561,21 +3862,6 @@ proxies:
       User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
         (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
     path: /images/classify/dh
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 482,508,509,636|🇫🇷 法国 007
-  network: tcp
-  packet-encoding: xudp
-  port: '1270'
-  server: 46.105.222.155
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - name: '508,509|法国 002 #1'
   network: ws
@@ -3627,21 +3913,6 @@ proxies:
       Host: sc-thenetherlands1.09vpn.com
     path: /vless/
 - encryption: none
-  name: '508,509|法国 005 #1'
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: sc-thenetherlands1.09vpn.com
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  ws-opts:
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-    path: /vless/
-- encryption: none
   name: '508,509|法国 006 #1'
   network: ws
   port: 80
@@ -3654,119 +3925,6 @@ proxies:
     headers:
       Host: SC-TheNetherlands1.09vpn.com
     path: /vless/
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇫🇷 法国 009
-  network: tcp
-  port: '8080'
-  server: 62.106.95.126
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 899ef5bb-f5e8-45d1-a5fd-5e35cf3f9a92
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇫🇷 法国 011
-  network: tcp
-  port: '26126'
-  server: 188.165.61.68
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: b09b111e-f41c-4145-83c9-029027a5a745
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '508,509|法国 012 #1'
-  network: tcp
-  port: 8443
-  server: 146.19.254.171
-  servername: 146.19.254.171
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 24fb9b5b-43b7-4058-a7e5-a0499ada1fda
-- name: '508,509|法国 013 #1'
-  network: tcp
-  port: 37710
-  server: 136.244.112.46
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4283865b-7145-44d3-9855-96298c47424d
-- name: '508,509|法国 014 #1'
-  network: tcp
-  port: 39244
-  server: 192.248.182.183
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5fc7563b-552d-417f-9409-08ef92284599
-- name: '508,509|法国 015 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.164.134
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 016 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.164.43
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 017 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.165.172
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 018 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.166.68
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 019 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.167.188
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 020 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.167.190
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
 - client-fingerprint: chrome
   name: '508,509|法国 021 #1'
   network: grpc
@@ -3779,81 +3937,6 @@ proxies:
   type: vless
   udp: true
   uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
-- name: '508,509|法国 022 #1'
-  network: ws
-  port: 2087
-  server: 94.140.0.74
-  servername: aza002.vaslbash.site
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: dca945d2-6d9b-434f-8754-3626a6a75e21
-  ws-opts:
-    headers:
-      Host: aza002.vaslbash.site
-    path: /
-- name: '508,509|法国 023 #1'
-  network: tcp
-  port: 22222
-  server: 15.188.137.70
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 024 #1'
-  network: tcp
-  port: 22222
-  server: 15.188.166.102
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 025 #1'
-  network: tcp
-  port: 22222
-  server: 15.236.98.9
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 026 #1'
-  network: tcp
-  port: 22223
-  server: 15.236.98.9
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 027 #1'
-  network: tcp
-  port: 22224
-  server: 15.236.98.9
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 028 #1'
-  network: tcp
-  port: 22223
-  server: 15.237.102.10
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
 - name: '508,509|法国 029 #1'
   network: tcp
   port: 22222
@@ -3864,121 +3947,212 @@ proxies:
   type: vless
   udp: true
   uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 519|🇫🇷_FR_法国_IPV4
-  password: dongtaiwang.com
-  port: 24667
-  server: 62.210.124.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '519|🇫🇷[www.v2nodes.com] vless-FR-1... #12'
-  network: ws
-  port: 443
-  server: 108.158.198.2
-  servername: dkfsoyk9ju2as.cloudfront.net
-  tls: true
-  type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  ws-opts:
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-    path: /
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '519,566|🇫🇷 法国 | FRA #1'
-  network: xhttp
-  port: 443
-  server: 45.67.215.59
-  servername: mama147.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: c00e621e-4292-4800-a9e4-a0e6c3e32534
-  xhttp-opts:
-    host: mama147.baklajann.ru
-    mode: auto
-    path: /
-- name: '523,524|🇫🇷_法国 (4) #1'
+- name: '523,524|🇫🇷_法国 (2) #1'
   network: ws
   port: 80
-  server: 152.228.162.19
+  server: ov-france1.09vpn.com
+  servername: ov-france1.09vpn.com
   skip-cert-verify: false
+  sni: ov-france1.09vpn.com
   tls: false
   type: vless
   udp: true
   uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   ws-opts:
     path: /vless/
-- name: '523,524|🇫🇷_法国 (5) #1'
-  network: ws
-  port: 80
-  server: ov-france1.09vpn.com
-  skip-cert-verify: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  ws-opts:
-    path: /vless/
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇫🇷_法国 (2) #1'
-  port: 443
-  reality-opts:
-    public-key: k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA
-    short-id: 144fe914a10b2e
-  server: 83.136.209.155
-  servername: weather.com
-  skip-cert-verify: false
-  sni: weather.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: ae1c12b0-df98-5f76-9adc-bd3380a3dbbd
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '523,524|🇫🇷_法国 (6) #1'
-  port: 443
-  reality-opts:
-    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
-    short-id: a44ff7d2e80213c2
-  server: 145.223.68.58
-  servername: www.cloudflare.com
+  network: ws
+  port: 8443
+  server: 31.56.228.210
+  servername: senflarelink-node-wj1gsa.pages.dev
   skip-cert-verify: false
-  sni: www.cloudflare.com
+  sni: senflarelink-node-wj1gsa.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇫🇷_法国 (8) #1'
-  port: 443
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  server: 161.97.160.224
-  servername: passport.yandex.ru
+  name: '523,524|🇫🇷_法国 (7) #1'
+  network: ws
+  port: 8443
+  server: 57.128.183.82
+  servername: senflarelink-node-wj1gsa.pages.dev
   skip-cert-verify: false
-  sni: passport.yandex.ru
+  sni: senflarelink-node-wj1gsa.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-- name: '536|🇫🇷FR-146.70.158.111-8470 #1'
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (8) #1'
+  network: ws
+  port: 8443
+  server: 193.42.62.240
+  servername: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (9) #1'
+  network: ws
+  port: 8443
+  server: 51.75.27.43
+  servername: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-wj1gsa.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+    path: /flow=fp=chrome
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (10) #1'
+  network: ws
+  port: 443
+  server: 95.182.96.146
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (11) #1'
+  network: ws
+  port: 443
+  server: 92.118.168.112
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (12) #1'
+  network: ws
+  port: 443
+  server: 90.127.143.135
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (13) #1'
+  network: ws
+  port: 443
+  server: 193.42.62.63
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (14) #1'
+  network: ws
+  port: 443
+  server: 132.243.204.84
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (15) #1'
+  network: ws
+  port: 443
+  server: 51.38.44.17
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (16) #1'
+  network: ws
+  port: 443
+  server: 217.60.252.49
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- client-fingerprint: chrome
+  name: '523,524|🇫🇷_法国 (17) #1'
+  network: ws
+  port: 443
+  server: 31.59.103.137
+  servername: xzf.wzs.cs.do
+  skip-cert-verify: false
+  sni: xzf.wzs.cs.do
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8fcbb453-717d-4b29-8645-7e195c8daa26
+  ws-opts:
+    headers:
+      Host: xzf.wzs.cs.do
+    path: /
+- name: '536|🇫🇷FR-146.70.158.111-8413 #1'
   network: ws
   password: 11ae0edd-2f63-4495-8683-037abbda9986
   port: 443
@@ -4098,7 +4272,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '580|❓未知丨yoyapai.com #53'
+  name: '580|❓未知丨yoyapai.com #54'
   network: xhttp
   port: 443
   server: 199.232.239.2
@@ -4211,16 +4385,6 @@ proxies:
     headers:
       Host: shuma.ccwu.cc
     path: '%2F'
-- alterId: 0
-  cipher: auto
-  name: 580|未知 VMESS-1538 | free-nodes
-  network: tcp
-  port: '9022'
-  server: star.starnick2030.ir
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 11c9da87-198b-40d5-a83e-546e8c73a50e
 - client-fingerprint: chrome
   name: '580|FR法国(mibei77.com 米贝节点分享) #20'
   network: ws
@@ -8628,6 +8792,17 @@ proxies:
     headers:
       Host: steep-bonus-8e6a.amirhon1376.workers.dev
     path: /eyJqdW5rIjoid2JBOTRVclNMOVdBSVQiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119
+- name: 580|🇫🇷FR_1068|603KB/s|M003-260806 ...
+  network: ws
+  port: 8080
+  server: 188.114.97.6
+  tls: false
+  type: vless
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+    path: /138.2.74.219-28616
 - client-fingerprint: chrome
   name: 580|🇫🇷FR_1069|1.6MB/s|M002-260618 ...
   network: ws
@@ -9467,6 +9642,18 @@ proxies:
     headers:
       Host: muddy-shadow-8905.qara-atayi-1.workers.dev
     path: /eyJqdW5rIjoiVGtvRGR4TXdHSzdseGpZWCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJlZml4IiwicGFuZWxJUHMiOlsiWzI2MDI6ZmM1OTpiMDo2NDo6XSJdfQ
+- name: 580|🇫🇷FR_1250|607KB/s|T001-260618 ...
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: nautica-cff.kloningstrife002.workers.dev
+  tls: false
+  type: vless
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+    path: /138.2.74.219-28616
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -9915,6 +10102,15 @@ proxies:
   port: 443
   server: 104.21.8.107
   sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: /assignment
+- name: 580|🇫🇷FR_1347|916KB/s|M003-260806 ...
+  network: ws
+  password: humanity
+  port: 443
+  server: 193.239.160.134
+  sni: www.calmlunch.com
   type: trojan
   ws-opts:
     path: /assignment
@@ -11272,6 +11468,15 @@ proxies:
     headers:
       Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
     path: /
+- name: 580|🇫🇷FR_1677|685KB/s|M003-260806 ...
+  network: ws
+  password: 19877587-ed94-4033-88cd-4ac50a5e8718
+  port: 443
+  server: 104.18.153.182
+  sni: dimskiee.biz.id
+  type: trojan
+  ws-opts:
+    path: /WangCai-8
 - name: 580|🇫🇷FR_1682|392KB/s|T001-260618 ...
   network: ws
   port: 8080
@@ -15217,20 +15422,6 @@ proxies:
     headers:
       Host: 23g-lively-resonance-96b9hsf.msc633k2.workers.dev
     path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc-common3
-  name: 580|🇫🇷FR_2541|706KB/s|V003-260618 ...
-  network: grpc
-  port: 35108
-  reality-opts:
-    public-key: X_lOw5Zz4SJBa1cRHV4dAq5msYE-ClY5-WNcBmBWRxg
-    short-id: 52add08b86a5ccea
-  server: 152.228.139.33
-  servername: www.nvidia.com
-  tls: false
-  type: vless
-  uuid: 81dc0b61-f9fe-4ad6-8b4e-b8c067b73712
 - name: 580|🇫🇷FR_2542|261KB/s|A004-260618 ...
   network: ws
   port: 8880
@@ -15255,20 +15446,6 @@ proxies:
     headers:
       Host: xi.tbv.ccwu.cc
     path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: grpc_common3
-  name: 580|🇫🇷FR_2548|1.8MB/s|A004-260618 ...
-  network: grpc
-  port: 51671
-  reality-opts:
-    public-key: -5PowNUY37Pi01YKO9fjRTrum1m_9n6XauaPDpmOJzU
-    short-id: 2fed44d8c59f7e71
-  server: 152.228.139.33
-  servername: www.sony.com
-  tls: false
-  type: vless
-  uuid: 75cc7568-abb0-46a8-88be-8137d3c647d4
 - name: 580|🇫🇷FR_2552|5.4MB/s|A004-260618 ...
   network: tcp
   port: 22222
