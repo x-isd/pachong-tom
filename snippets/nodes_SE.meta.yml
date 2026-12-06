@@ -5,6 +5,28 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: '306,514,519,551,566|🇬🇧 英国 | GBR #9'
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: true
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 306,514,519,551,566|🇳🇱 荷兰 | NLD 4
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: true
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
@@ -29,7 +51,7 @@ proxies:
     path: /vless
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514,548,551,566,717|SE【高速节点：https://vip.a3f.xyz】27 #1'
+  name: '340,502,514,519,551,566,717|SE【高速节点：https://vip.a3f.xyz】27 #1'
   network: tcp
   port: 443
   reality-opts:
@@ -43,17 +65,15 @@ proxies:
   uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '340,502,514,551,566|🇸🇪 瑞典 | SWE #4'
-  network: tcp
+  name: '340,502,514,551|🇸🇪 瑞典 | SWE #1 #3'
   port: 52006
   server: bmw.sdohnite.org
   servername: bmw.sdohnite.org
   tls: true
   type: vless
-  udp: true
   uuid: db68bdb8-4f2f-32c8-8ac3-bc82d3c1b13f
 - client-fingerprint: firefox
-  name: '340,502,514,519,548,551,566|🇸🇪 瑞典 | SWE 2 #1'
+  name: '340,472,473,474,502,514,551|🇸🇪 瑞典 | SWE #2 #3'
   network: tcp
   port: 443
   reality-opts:
@@ -63,7 +83,6 @@ proxies:
   servername: 6d0d3ct.se5.h1clayd.shop
   tls: true
   type: vless
-  udp: true
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - alterId: 0
   cipher: auto
@@ -197,7 +216,20 @@ proxies:
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇸🇪SE_2|1.7MB/s | 更多节点: https:/...'
+  name: '438|🇸🇪SE_2|1.7MB/s | 网盘搜宝: https:/...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.155
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438|🇸🇪SE_3|1.7MB/s | 更多节点: https:/...'
   network: tcp
   port: 52014
   reality-opts:
@@ -209,7 +241,7 @@ proxies:
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
-  name: '438|🇸🇪SE_3|1.9MB/s | 福利姬: https://...'
+  name: '438|🇸🇪SE_4|1.8MB/s | 更多节点: https:/...'
   network: xhttp
   port: 8444
   reality-opts:
@@ -293,37 +325,105 @@ proxies:
   tls: false
   type: vmess
   uuid: 744847f4-8549-4bab-a8e4-6b410d271c16
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  fingerprint: chrome
+  name: '514,519,551|🇸🇪237820 | ⚡️Telegram = t.me/S... #2'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 24415
+  server: mahan.drag0n.ir
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: '514,519,551|🇸🇪237853 | ⚡️Telegram = t.me/S... #2'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 29571
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  fingerprint: chrome
+  name: '514,519,551|🇸🇪237819 | ⚡️Telegram = t.me/S... #2'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 49600
+  server: mahan.drag0n.ir
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
+- name: '514,519,551|🇸🇪237852 | ⚡️Telegram = t.me/S... #2'
+  obfs: salamander
+  obfs-password: yrv38qwan34ik795
+  password: mcfnc10qzs0jt5g5
+  port: 52819
+  server: mahan.drag0n.ir
+  skip-cert-verify: true
+  sni: mahan.drag0n.ir
+  tls: false
+  type: hysteria2
 - client-fingerprint: firefox
-  flow: xtls-rprx-vision
   name: 519|🇸🇪 瑞典 | SWE 2
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
-    short-id: 441f606393768ae4
-  server: 31.57.211.76
-  servername: thumbs.larchstatic.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇸🇪_瑞典 #1'
+  network: xhttp
   port: 443
   reality-opts:
-    public-key: yI6maXxTQ8zRHg39X8YMQtKW-IVfNIn0_OCUIQKmcXw
-  server: lens.papar.online
-  servername: lens.papar.online
-  skip-cert-verify: false
-  sni: lens.papar.online
+    public-key: oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ
+    short-id: 8c2e0bea91576b8a
+  server: 74bd2fx.se5.hopnode.icu
+  servername: 74bd2fx.se5.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 84a28628-23f2-41b4-a13e-e24dbe39da23
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  xhttp-opts:
+    host: 74bd2fx.se5.hopnode.icu
+    mode: auto
+    path: /4976cd8bf3f6
+- client-fingerprint: chrome
+  name: '523,524|🇸🇪_瑞典 #1'
+  network: ws
+  port: 8443
+  server: 167.104.104.138
+  servername: n.tmkkarss.online
+  skip-cert-verify: false
+  sni: n.tmkkarss.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: a5194487-9b9a-462f-a047-ac7580d80201
+  ws-opts:
+    path: /
+- name: '523,524|🇸🇪_瑞典 (6) #1'
+  network: ws
+  port: 443
+  server: 70.34.214.205
+  servername: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  sni: eeeccc.ttttlefjljl.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: /images
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '523,524|🇸🇪_瑞典 (2) #1'
+  name: '523,524|🇸🇪_瑞典 (7) #1'
   port: 443
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
@@ -336,6 +436,20 @@ proxies:
   type: vless
   udp: true
   uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+- client-fingerprint: chrome
+  name: '523,524|🇸🇪_瑞典 (5) #1'
+  port: 8880
+  reality-opts:
+    public-key: DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4
+    short-id: 3d97b991
+  server: trz.2drive.sbs
+  servername: stage.partners.nvbugs.nvidia.com
+  skip-cert-verify: false
+  sni: stage.partners.nvbugs.nvidia.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31e34c54-4980-49ac-bc5d-c765fe8d5d68
 - client-fingerprint: chrome
   name: 580|🇸🇪瑞典丨yoyapai.com
   network: ws

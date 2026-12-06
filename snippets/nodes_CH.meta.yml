@@ -5,7 +5,7 @@ proxies:
   port: 19999
   server: 23.166.88.127
   type: ss
-- name: '306,340,502,514,551,566|🇲🇾 马来西亚 | MYS 3 #4'
+- name: '306,340,502,514,519,551|🇲🇾 马来西亚 | MYS 3 #4'
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -18,7 +18,7 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: /images
-- name: '306,340,378,502,514,536,537,551,568|🇲🇾 马来西亚 | MYS #13'
+- name: '306,340,378,502,514,519,536,537,551|🇲🇾 马来西亚 | MYS #3 #4'
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: 179.43.156.121
@@ -100,6 +100,38 @@ proxies:
   port: 443
   server: 156.146.62.160
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438|🇨🇭CH_1|1.7MB/s | 网盘搜宝: https:/...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 134.195.199.16
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '438|🇨🇭CH_2|1.2MB/s | 网盘搜宝: https:/...'
+  network: tcp
+  port: '1270'
+  server: 186.190.215.4
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '438|🇨🇭CH_3|1.5MB/s | 更多节点: https:/...'
+  network: tcp
+  port: '42831'
+  server: 179.43.140.24
+  tls: false
+  type: vmess
+  uuid: a925a98c-ad7a-40c6-9fdf-130a1de69416
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '456,580|🇨🇭CH瑞士丨yoyapai.com #3'
@@ -237,21 +269,52 @@ proxies:
     headers:
       Host: nbhhh.mrcool.kdns.fr
     path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇨🇭_瑞士 #1'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: fbc9077ac9ef
+  name: '519,566|🇨🇭 瑞士 | CHE #1'
+  network: grpc
   port: 443
   reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
-  server: 45.90.59.15
-  servername: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
-  skip-cert-verify: false
-  sni: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  server: 6484e3g.ch3.nodegate.club
+  servername: 6484e3g.ch3.nodegate.club
   tls: true
   type: vless
   udp: true
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- client-fingerprint: chrome
+  name: '523,524|🇨🇭_瑞士 #1'
+  network: ws
+  port: 443
+  server: 194.147.173.117
+  servername: uk1.connectsuite.org
+  skip-cert-verify: false
+  sni: uk1.connectsuite.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    headers:
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '566|🇨🇭 瑞士 | CHE 2 #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4
+    short-id: 2c2219a4915ce0b8
+  server: 4b7159t.ch3.nodegate.club
+  servername: 4b7159t.ch3.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '580|🇨🇭CH瑞士丨yoyapai.com #2'

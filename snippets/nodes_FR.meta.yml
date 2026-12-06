@@ -1,4 +1,17 @@
 proxies:
+- client-fingerprint: chrome
+  name: 127|FR_1|2.1MB/s|GPT⁺|0%
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: i4Mx_tDND0Xxac3WyA7HgT9rvXdZlXpm5m1EGiQF-Uk
+    short-id: b8aa
+  server: 194.226.169.36
+  servername: yahoo.com
+  skip-cert-verify: true
+  tls: false
+  type: vless
+  uuid: fae3277c-0541-4ae9-bbbb-8247453ea652
 - alterId: 0
   cipher: auto
   name: '128,430|法国1 #2'
@@ -1153,19 +1166,6 @@ proxies:
   sni: trj.rollingnext.co.uk
   type: trojan
 - client-fingerprint: chrome
-  name: 426|FR_1|2.1MB/s|GPT⁺|0%
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: i4Mx_tDND0Xxac3WyA7HgT9rvXdZlXpm5m1EGiQF-Uk
-    short-id: b8aa
-  server: 194.226.169.36
-  servername: yahoo.com
-  skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: fae3277c-0541-4ae9-bbbb-8247453ea652
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 438,456|🇫🇷FR_2|1.4MB/s|M003-260806 [99...
   network: raw
@@ -1178,62 +1178,42 @@ proxies:
   tls: false
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- alterId: 0
-  cipher: auto
-  name: '438|🇫🇷FR_4|1.2MB/s | 福利姬: https://...'
-  network: tcp
-  port: '1270'
-  server: 46.105.222.153
-  servername: xmfhlpy.com
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '438|🇫🇷FR_4|1.6MB/s | 福利姬: https://...'
+  network: xhttp
+  port: 8443
+  server: 5.83.150.62
+  servername: newmama2.baklajann.ru
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '438|🇫🇷FR_5|1.2MB/s | 网盘搜宝: https:/...'
-  network: tcp
-  port: '1270'
-  server: 46.105.222.155
-  servername: xmfhlpy.com
+  type: vless
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  ws-opts:
+    headers:
+      Host: newmama2.baklajann.ru
+    path: '%2F'
+- client-fingerprint: chrome
+  name: '438|🇫🇷FR_5|1.9MB/s | 福利姬: https://...'
+  network: xhttp
+  port: 443
+  server: 194.122.84.6
+  servername: fl1.internium.forum
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  uuid: e6d52328-2d60-4fcf-812c-9734493baf11
+  ws-opts:
+    headers:
+      Host: fl1.internium.forum
+    path: '%2Fconnect'
 - alterId: 0
   cipher: auto
-  name: '438|🇫🇷FR_6|1.2MB/s | 更多节点: https:/...'
+  name: '438|🇫🇷FR_6|1.0MB/s | 网盘搜宝: https:/...'
   network: tcp
   port: '1270'
-  server: 46.105.222.156
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '438|🇫🇷FR_7|1.2MB/s | 福利姬: https://...'
-  network: tcp
-  port: '1270'
-  server: 46.105.222.157
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '438|🇫🇷FR_8|1.1MB/s | 更多节点: https:/...'
-  network: tcp
-  port: '1270'
-  server: 79.137.99.183
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '438|🇫🇷FR_9|1.0MB/s | 网盘搜宝: https:/...'
-  network: tcp
-  port: '1270'
-  server: 91.134.35.72
+  server: 162.19.82.57
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -2856,21 +2836,6 @@ proxies:
         (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
     path: /
   xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 489|D🔴🇫🇷hos[🎮🐙🔍]_dokng.com_453f91e...
-  network: tcp
-  packet-encoding: xudp
-  port: 2092
-  reality-opts:
-    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
-    short-id: 716b7eba38125f3a
-  server: 185.71.216.177
-  servername: www.apple.com
-  tls: true
-  type: vless
-  uuid: ca21222b-caf1-4418-b404-345ea713daa4
-  x-toolall-mihomo: true
 - name: '508,509|法国 002 #1'
   network: ws
   packet-encoding: xudp
@@ -3785,6 +3750,15 @@ proxies:
   type: vless
   udp: true
   uuid: f894d5ed-530d-4f9f-ab7d-468bf8ac5dda
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '514,551|🇫🇷FR_2|1.2MB/s #1'
+  port: 443
+  server: 9.247.23.186
+  servername: crops-video.download
+  tls: true
+  type: vless
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -3799,20 +3773,32 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-- client-fingerprint: chrome
+- fingerprint: ''
+  name: 519|🇫🇷FR_3|3.7MB/s
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: false
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+  username: dongtaiwang.com
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
   name: 519|🇫🇷 法国 | FRA
   network: ws
   port: 443
-  server: pub.plumstatic.com
-  servername: pub.plumstatic.com
+  server: 108.158.198.2
+  servername: dkfsoyk9ju2as.cloudfront.net
   tls: true
   type: vless
   udp: true
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
   ws-opts:
     headers:
-      Host: pub.plumstatic.com
-    path: /ws
+      Host: dkfsoyk9ju2as.cloudfront.net
+    path: /
 - name: '536|🇫🇷FR-146.70.158.111-8051 #1'
   network: ws
   password: 11ae0edd-2f63-4495-8683-037abbda9986
@@ -3840,6 +3826,32 @@ proxies:
   server: pop.b1c7d2ec-e636-4521-a9f7-abb10044e3a5.heima360.cc
   skip-cert-verify: false
   type: trojan
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '566|🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 566|🇫🇷 法国 | FRA 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 9.247.23.153
+  servername: crops-video.download
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
 - alterId: 0
   cipher: auto
   name: '577|法国1 #4'
@@ -8783,19 +8795,6 @@ proxies:
     headers:
       Host: holy-glitter-39f9.wwewee2dasdds.workers.dev
     path: /eyJqdW5rIjoiRHF6VWU4SmYiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyNjAyOmZjNTk6YjA6NjQ6Ol0iXX0
-- client-fingerprint: chrome
-  name: 580|🇫🇷FR_1120|1.3MB/s|M003-260806 ...
-  network: ws
-  port: 443
-  server: 162.159.152.4
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
-  tls: true
-  type: vless
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
-  ws-opts:
-    headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-    path: /
 - name: 580|🇫🇷FR_1122|520KB/s|M003-260806 ...
   network: ws
   port: 8080
@@ -9807,15 +9806,6 @@ proxies:
   port: 443
   server: 104.21.8.107
   sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: /assignment
-- name: 580|🇫🇷FR_1347|916KB/s|M003-260806 ...
-  network: ws
-  password: humanity
-  port: 443
-  server: 193.239.160.134
-  sni: www.calmlunch.com
   type: trojan
   ws-opts:
     path: /assignment
