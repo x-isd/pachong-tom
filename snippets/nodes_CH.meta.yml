@@ -6,13 +6,13 @@ proxies:
   server: 23.166.88.127
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 306,378,537,538|🇬🇧GB-178.83.185.156-0207 | 0.6...
+  name: 306,378,519,537,538|🇬🇧GB-178.83.185.156-0207 | 0.6...
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 178.83.185.156
   type: ss
 - auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '340,502,514,551,566,568|🇨🇭 瑞士 | CHE #2'
+  name: '340,502,519,551|🇨🇭 瑞士 | CHE #1 #3'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-ch.251313.xyz
@@ -21,7 +21,7 @@ proxies:
   tls: false
   type: hysteria2
 - auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '340,502,514,551,566,568|🇨🇱 智利 | CHL #3'
+  name: '340,502,519,551|🇨🇱 智利 | CHL #1 #3'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-cl.251313.xyz
@@ -104,17 +104,19 @@ proxies:
   port: 443
   server: 156.146.62.160
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 438,508,509,636|🇺🇸 美国 771
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438|🇨🇭CH_1|1.5MB/s | 网盘搜宝: https:/...'
   network: tcp
-  port: '1270'
-  server: 186.190.215.4
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 134.195.199.16
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '453,456,580|🇨🇭CH瑞士丨yoyapai.com #6'
@@ -365,16 +367,38 @@ proxies:
   type: vless
   udp: true
   uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: 519|🇨🇱 智利 | CHL
-  password: 224KGDpajJ8B4SYqxtC-lfh2
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbc9077ac9ef
+  name: 514,548,551|🇨🇭CH_1|3.5MB/s
+  network: grpc
   port: 443
-  server: starlink-cl.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
+  reality-opts:
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  server: 188.190.23.120
+  servername: 6484e3g.ch3.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
 - client-fingerprint: chrome
-  name: '523,524|🇨🇭_瑞士 #1'
+  name: '523,524|🇨🇭_瑞士 (2) #1'
+  network: ws
+  port: 443
+  server: 185.18.250.252
+  servername: edu.ruangguru.com.r3xxe.eu.cc
+  skip-cert-verify: false
+  sni: edu.ruangguru.com.r3xxe.eu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
+  ws-opts:
+    headers:
+      Host: edu.ruangguru.com.r3xxe.eu.cc
+    path: /nl-tw
+- name: '523,524|🇨🇭_瑞士 (3) #1'
   network: ws
   port: 443
   server: 194.147.173.117
@@ -389,6 +413,52 @@ proxies:
     headers:
       Host: uk1.connectsuite.org
     path: /cdn-cgi/ws
+- client-fingerprint: firefox
+  name: '523,524|🇨🇭_瑞士 (4) #1'
+  network: ws
+  port: 443
+  server: 82.21.4.172
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: fbc9077ac9ef
+  name: 566|🇨🇭 瑞士 | CHE
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  server: 6484e3g.ch3.nodegate.club
+  servername: 6484e3g.ch3.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 566|🇨🇭 瑞士 | CHE 2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KwC9qmUkhXgSSBXAYMVKl84PTqr5HwLXwT91KJM8mR4
+    short-id: 2c2219a4915ce0b8
+  server: 4b7159t.ch3.nodegate.club
+  servername: 4b7159t.ch3.nodegate.club
+  tls: true
+  type: vless
+  udp: true
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
 - client-fingerprint: chrome
   name: 580|🇨🇭CH_2|654KB/s|B007-260618 01
   network: ws
