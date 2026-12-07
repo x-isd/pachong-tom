@@ -40,19 +40,19 @@ proxies:
   udp: true
   uuid: 21629fa5-8a06-4c2c-bdaa-85a6fe5222d5
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇨🇦CA-51.222.141.125-0230 | 1.9...
+  name: 306,378,519,537,538|🇨🇦CA-51.222.141.125-0230 | 2.1...
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.141.125
   type: ss
 - cipher: aes-256-gcm
-  name: '306,378,519,537|🇦CA-51.79.85.185-0465 #1'
+  name: '306,378,519,537|🇨🇦CA-51.79.85.185-0465 #2'
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇨🇦CA-51.222.136.236-0213 | 8.9...
+  name: 306,378,519,537,538|🇨🇦CA-51.222.136.236-0213 | 6.1...
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 51.222.136.236
@@ -66,38 +66,58 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '306,378,519,537|🇨CA-51.222.155.32-0227 #1'
+  name: '306,378,519,537|🇦CA-51.222.155.32-0468 #1'
   password: g5MeD6Ft3CWlJId
   port: 5003
   server: 51.222.155.32
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇨🇦CA-51.222.12.127-0225 | 5.01...
+  name: 306,378,519,537,538|🇨🇦CA-51.222.12.127-0225 | 3.46...
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇫🇷FR-167.17.64.27-0198 | 15.40...
+  name: 306,378,519,537,538|🇫🇷FR-167.17.64.27-0198 | 15.30...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇫🇷FR-167.17.64.175-0195 | 13.7...
+  name: 306,378,519,537,538|🇫🇷FR-167.17.64.175-0195 | 10.3...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|🇫🇷FR-167.17.64.22-0180 | 45.13...
+  name: 306,378,519,537,538|🇫🇷FR-167.17.64.22-0180 | 48.71...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   type: ss
+- name: '306,502,519,551|🇨🇦 加拿大 | CAN #4'
+  network: ws
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  skip-cert-verify: true
+  sni: likejennie.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: likejennie.pages.dev
+    path: /
+- name: '306,378,502,519,537,551|🇨🇦 加拿大 | CAN #1 #2'
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  skip-cert-verify: true
+  sni: likejennie.pages.dev
+  type: trojan
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 340,502,580|🇨🇦CA_21|715KB/s|A004-260618 01
+  name: 340,502,514,551,580|🇨🇦CA_21|715KB/s|A004-260618 01
   network: raw
   port: 443
   reality-opts:
@@ -108,15 +128,6 @@ proxies:
   tls: false
   type: vless
   uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-- auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '340,502,519,551|🇨🇦 加拿大 | CAN #1 #3'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 443
-  server: starlink-ca.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - cipher: aes-128-gcm
   name: 356|🇨🇦1 |  14.1MB/s
   password: shadowsocks
@@ -179,43 +190,58 @@ proxies:
   udp: true
   uuid: 52704bc6-015d-4c36-bead-87053a8a9641
 - cipher: aes-256-gcm
+  name: '378,537|CA-134.195.198.95-0015 #1'
+  password: Y6R9pAtvxxzmGC
+  port: 3389
+  server: 134.195.198.95
+  type: ss
+- cipher: aes-256-gcm
+  name: '378,537|🇦CA-134.195.196.231-0016 #1'
+  password: g5MeD6Ft3CWlJId
+  port: 5004
+  server: 134.195.196.231
+  type: ss
+- cipher: aes-256-gcm
+  name: '378,537|🇨🇦CA-134.195.196.231-0017 #1'
+  password: e4FCWrgpkji3QY
+  port: 9102
+  server: 134.195.196.231
+  type: ss
+- cipher: rc4-md5
+  country: 🇺🇸US
+  name: 378,435,537,538|🇨🇦CA-137.184.174.93-0187 | 39....
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 137.184.174.93
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 378,537,538|🇺🇸US-169.197.143.223-1759 | 1....
+  network: ws
+  port: 443
+  server: avgobeat.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /
+- cipher: aes-256-gcm
   name: 378,537,538|🇨🇦CA-134.195.196.231-0082 | 0....
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 134.195.196.231
   type: ss
-- cipher: rc4-md5
-  name: 378,537,538|🇨🇦CA-137.184.174.93-0187 | 35....
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 137.184.174.93
-  type: ss
 - cipher: aes-256-gcm
-  name: 378,537,538|🇨🇦CA-51.222.200.165-0223 | 0.0...
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-- cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-51.79.49.116-0226 #2'
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.79.49.116
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.156-0271 #1'
-  password: G!yBwPWH3Vao
-  port: 809
-  server: 196.247.59.156
-  type: ss
-- cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-0326 #1'
+  name: '378,537|🇦CA-134.195.196.149-0327 #1'
   password: FoOiGlkAA9yPEGP
   port: 7307
   server: 134.195.196.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.154-0343 #1'
+  name: '378,537|🇦CA-196.247.59.154-0344 #1'
   password: G!yBwPWH3Vao
   port: 800
   server: 196.247.59.154
@@ -226,7 +252,7 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇺🇸 美国 038
+  name: 378,494,508,509,536,537,636|🇺🇸 美国 038
   network: http
   port: '3389'
   server: 134.122.41.160
@@ -366,100 +392,100 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇨🇦 加拿大 023
+  name: 378,494,508,509,536,537,636|🇺🇸 美国 783
   network: ws
   port: '443'
-  server: aidrivercat.org
+  server: avgobeat.org
   servername: ''
   skip-cert-verify: false
   tls: true
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: aidrivercat.org
+      Host: avgobeat.org
     path: /linkvws
-- name: '378,536,537|🇦CA-148.113.141.99-1882 #1'
+- name: '378,536,537|🇦CA-148.113.141.99-1904 #1'
   password: HdsUZmsHQW
   port: 443
   server: 148.113.141.99
   skip-cert-verify: false
   type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨CA-138.197.174.245-2059 #1'
+  name: '378,537|🇨CA-138.197.174.245-2081 #1'
   password: yuMqkGIx6Ia0
   port: 56443
   server: 138.197.174.245
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2322 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2344 #1'
   password: G!yBwPWH3Vao
   port: 801
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-51.161.118.38-2395 #1'
+  name: '378,537|🇦CA-51.161.118.38-2417 #1'
   password: G!yBwPWH3Vao
   port: 812
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-51.161.118.38-2396 #1'
+  name: '378,537|🇦CA-51.161.118.38-2418 #1'
   password: G!yBwPWH3Vao
   port: 805
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2397 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2419 #1'
   password: G!yBwPWH3Vao
   port: 808
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2398 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2420 #1'
   password: G!yBwPWH3Vao
   port: 811
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-51.161.118.38-2399 #1'
+  name: '378,537|🇦CA-51.161.118.38-2421 #1'
   password: G!yBwPWH3Vao
   port: 807
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2400 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2422 #1'
   password: G!yBwPWH3Vao
   port: 802
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2401 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2423 #1'
   password: G!yBwPWH3Vao
   port: 804
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2402 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2424 #1'
   password: G!yBwPWH3Vao
   port: 810
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2404 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2426 #1'
   password: G!yBwPWH3Vao
   port: 803
   server: 51.161.118.38
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-2405 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-2427 #1'
   password: G!yBwPWH3Vao
   port: 800
   server: 51.161.118.38
   type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇦CA-132.145.99.228-2457 #1'
+  name: '378,536,537|🇦CA-132.145.99.228-2479 #1'
   network: ws
   port: 13724
   server: 132.145.99.228
@@ -470,7 +496,7 @@ proxies:
   uuid: 52768552-c2b2-4460-89f1-e740cc145b99
   ws-opts:
     path: /ws-path
-- name: '378,536,537|🇦CA-35.182.251.60-2509 #1'
+- name: '378,536,537|🇦CA-35.182.251.60-2531 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 35.182.251.60
@@ -479,7 +505,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇦CA-192.99.8.99-2557 #1'
+  name: '378,536,537|🇦CA-192.99.8.99-2579 #1'
   network: ws
   port: 36005
   server: 192.99.8.99
@@ -492,7 +518,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,536,537|CA-158.51.121.36-2971 #1'
+  name: '378,536,537|🇦CA-158.51.121.36-2991 #1'
   network: ws
   port: 443
   server: 158.51.121.36
@@ -504,38 +530,38 @@ proxies:
   ws-opts:
     path: /linkvws
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-198.57.27.218-2990 #1'
+  name: '378,537|🇦CA-198.57.27.218-3010 #1'
   password: g5MeD6Ft3CWlJId
   port: 5004
   server: 198.57.27.218
   type: ss
-- name: '378,536,537|🇨CA-51.222.86.136-2993 #1'
+- name: '378,536,537|🇨CA-51.222.86.136-3013 #1'
   password: bc7593fe-0604-4fbe-a70bYWVzLTI1Ni1nY206Q1VuZFNabllzUEtjdTaclWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
   port: 443
   server: ca-trojan.bonds.id
   skip-cert-verify: false
   type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-72.140.224.195-3107 #1'
+  name: '378,537|🇦CA-72.140.224.195-3127 #1'
   password: G!yBwPWH3Vao
   port: 800
   server: 72.140.224.195
   type: ss
-- name: '378,536,537|🇦CA-149.56.141.11-4309 #1'
+- name: '378,536,537|🇦CA-149.56.141.11-4329 #1'
   password: 8b6daf15-8342-482d-b894-1239fd98ce7f
   port: 443
   server: 149.56.141.11
   skip-cert-verify: false
   type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.156-5148 #1'
+  name: '378,537|🇦CA-196.247.59.156-5168 #1'
   password: G!yBwPWH3Vao
   port: 806
   server: 196.247.59.156
   type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇦CA-149.56.95.159-5260 #1'
+  name: '378,536,537|🇦CA-149.56.95.159-5280 #1'
   network: ws
   port: 23784
   server: 149.56.95.159
@@ -548,7 +574,7 @@ proxies:
     path: /
 - alterId: 4
   cipher: auto
-  name: '378,536,537|🇦CA-138.197.165.31-5571 #1'
+  name: '378,536,537|🇦CA-138.197.165.31-5591 #1'
   network: ws
   port: 8080
   server: 138.197.165.31
@@ -560,218 +586,224 @@ proxies:
   ws-opts:
     path: /cctv13/hd.m3u8
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.196.149-5808 #2'
+  name: '378,537|🇨🇦CA-134.195.196.149-5862 #1'
   password: PCnnH6SQSnfoS27
   port: 8090
   server: 134.195.196.149
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-5809 #1'
+  name: '378,537|🇦CA-134.195.196.149-5863 #1'
   password: Y6R9pAtvxxzmGC
   port: 3306
   server: 134.195.196.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.154-5815 #1'
+  name: '378,537|🇦CA-196.247.59.154-5869 #1'
   password: G!yBwPWH3Vao
   port: 801
   server: 196.247.59.154
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-5835 #1'
+  name: '378,537|🇦CA-134.195.196.149-5889 #1'
   password: TEzjfAYq2IjtuoS
   port: 6679
   server: 134.195.196.149
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-5836 #1'
+  name: '378,537|🇦CA-134.195.196.149-5890 #1'
   password: cdBIDV42DCwnfIN
   port: 8119
   server: 134.195.196.149
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.85-5837 #1'
+  name: '378,537|🇦CA-134.195.196.85-5891 #1'
   password: Y6R9pAtvxxzmGC
   port: 5001
   server: 134.195.196.85
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-196.247.59.154-5838 #2'
+  name: '378,537|🇨🇦CA-196.247.59.154-5892 #1'
   password: G!yBwPWH3Vao
   port: 806
   server: 196.247.59.154
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.154-5840 #1'
+  name: '378,537|🇦CA-196.247.59.154-5894 #1'
   password: G!yBwPWH3Vao
   port: 809
   server: 196.247.59.154
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.154-5841 #1'
+  name: '378,537|🇦CA-196.247.59.154-5895 #1'
   password: G!yBwPWH3Vao
   port: 803
   server: 196.247.59.154
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.231-5909 #1'
+  name: '378,537|🇦CA-134.195.196.231-5963 #1'
   password: PCnnH6SQSnfoS27
   port: 8090
   server: 134.195.196.231
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.196.230-5910 #2'
+  name: '378,537|🇨🇦CA-134.195.196.230-5964 #1'
   password: TEzjfAYq2IjtuoS
   port: 6679
   server: 134.195.196.230
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.196.231-5911 #2'
+  name: '378,537|🇨🇦CA-134.195.196.231-5965 #1'
   password: Y6R9pAtvxxzmGC
   port: 3306
   server: 134.195.196.231
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-38.111.114.246-6011 #1'
+  name: '378,537|🇦CA-38.111.114.246-6065 #1'
   password: cdBIDV42DCwnfIN
   port: 8119
   server: 38.111.114.246
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-38.111.114.246-6012 #2'
+  name: '378,537|🇨🇦CA-38.111.114.246-6066 #1'
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 38.111.114.246
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.154-6257 #1'
+  name: '378,537|🇦CA-196.247.59.154-6311 #1'
   password: G!yBwPWH3Vao
   port: 805
   server: 196.247.59.154
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.156-6262 #1'
+  name: '378,537|🇦CA-196.247.59.156-6316 #1'
   password: G!yBwPWH3Vao
   port: 803
   server: 196.247.59.156
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-196.247.59.154-6263 #2'
+  name: '378,537|🇨🇦CA-196.247.59.154-6317 #1'
   password: G!yBwPWH3Vao
   port: 802
   server: 196.247.59.154
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-196.247.59.156-6264 #2'
+  name: '378,537|🇨🇦CA-196.247.59.156-6318 #1'
   password: G!yBwPWH3Vao
   port: 801
   server: 196.247.59.156
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-196.247.59.156-6265 #1'
+  name: '378,537|🇦CA-196.247.59.156-6319 #1'
   password: G!yBwPWH3Vao
   port: 808
   server: 196.247.59.156
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-196.247.59.156-6271 #2'
+  name: '378,537|🇨🇦CA-196.247.59.156-6322 #1'
+  password: G!yBwPWH3Vao
+  port: 809
+  server: 196.247.59.156
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '378,537|🇨🇦CA-196.247.59.156-6325 #1'
   password: G!yBwPWH3Vao
   port: 804
   server: 196.247.59.156
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇨🇦CA-51.161.118.38-6273 #2'
+  name: '378,537|🇨🇦CA-51.161.118.38-6327 #1'
   password: G!yBwPWH3Vao
   port: 806
   server: 51.161.118.38
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-6354 #1'
+  name: '378,537|🇦CA-134.195.196.149-6408 #1'
   password: XKFKl2rULjIp74
   port: 8009
   server: 134.195.196.149
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.198.95-6355 #1'
+  name: '378,537|🇦CA-134.195.198.95-6409 #1'
   password: faBAoD54k87UJG7
   port: 2376
   server: 134.195.198.95
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-6356 #1'
+  name: '378,537|🇦CA-134.195.196.149-6410 #1'
   password: kDWvXYZoTBcGkC4
   port: 8881
   server: 134.195.196.149
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.198.95-6357 #1'
+  name: '378,537|🇦CA-134.195.198.95-6411 #1'
   password: pKEW8JPByTVTLtM
   port: 443
   server: 134.195.198.95
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-6358 #1'
+  name: '378,537|🇦CA-134.195.196.149-6412 #1'
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 134.195.196.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-134.195.196.143-6359 #1'
+  name: '378,537|🇦CA-134.195.196.143-6413 #1'
   password: G!yBwPWH3Vao
   port: 805
   server: 134.195.196.143
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.196.107-6360 #2'
+  name: '378,537|🇨🇦CA-134.195.196.107-6414 #1'
   password: FoOiGlkAA9yPEGP
   port: 7306
   server: 134.195.196.107
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|🇦CA-134.195.196.178-6361 #1'
+  name: '378,537|🇦CA-134.195.196.178-6415 #1'
   password: G!yBwPWH3Vao
   port: 804
   server: 134.195.196.178
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.196.149-6363 #2'
+  name: '378,537|🇨🇦CA-134.195.196.149-6417 #1'
   password: g5MeD6Ft3CWlJId
   port: 5003
   server: 134.195.196.149
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.196.107-6365 #2'
+  name: '378,537|🇨🇦CA-134.195.196.107-6419 #1'
   password: XKFKl2rULjIp74
   port: 8009
   server: 134.195.196.107
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇨🇦CA-134.195.198.95-6366 #2'
+  name: '378,537|🇨🇦CA-134.195.198.95-6420 #1'
   password: PCnnH6SQSnfoS27
   port: 8091
   server: 134.195.198.95
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.198.95-6367 #1'
+  name: '378,537|🇦CA-134.195.198.95-6421 #1'
   password: PCnnH6SQSnfoS27
   port: 8090
   server: 134.195.198.95
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.107-6370 #1'
+  name: '378,537|🇦CA-134.195.196.107-6424 #1'
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 134.195.196.107
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇦CA-134.195.196.149-6372 #1'
+  name: '378,537|🇦CA-134.195.196.149-6426 #1'
   password: KixLvKzwjekG00rm
   port: 8080
   server: 134.195.196.149
   type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|CA-137.184.164.233-7474 #1'
+  name: '378,536,537|CA-137.184.164.233-7528 #1'
   network: ws
   port: 80
   server: 137.184.164.233
@@ -782,20 +814,30 @@ proxies:
   uuid: 5cee90e3-b915-4f1e-bb8d-efadad0c6feb
   ws-opts:
     path: /vmess
-- name: '378,536,537|CA-35.182.28.167-7879 #1'
+- name: '378,536,537|CA-35.182.28.167-7933 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 35.182.28.167
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇦CA-3.96.217.9-7905 #1'
+- name: '378,536,537|🇦CA-3.96.217.9-7959 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 3.96.217.9
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  country: 🇦CA
+  name: '435,523,524|🇳🇱_荷兰 (25) #1'
+  password: 6daLqV3AjUb3
+  port: 443
+  server: 108.181.124.226
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   name: '453,456,580|CA加拿大丨yoyapai.com #6'
   network: ws
@@ -843,7 +885,7 @@ proxies:
     headers:
       Host: svn-panel-team.lorqino.ir
     path: '%2Fmmd'
-- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #11'
+- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #8'
   network: ws
   port: 8880
   server: 155.46.167.30
@@ -890,7 +932,7 @@ proxies:
     headers:
       Host: ad-013.pixel9xdmq.info
     path: '%2F'
-- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #245'
+- name: '453,456,580|US美国(mibei77.com 米贝节点分享) #218'
   network: ws
   password: humanity
   port: 443
@@ -900,7 +942,7 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fassignment'
-- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #8'
+- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #12'
   network: ws
   password: humanity
   port: 443
@@ -912,9 +954,9 @@ proxies:
     path: '%2Fassignment'
 - alterId: 0
   cipher: auto
-  name: '453,456,475,480|🇦CA加拿大 #1'
+  name: '453,456,475,480,494|🔥Join+Telegram:@Farah_VPN🟣 #9841'
   network: ws
-  port: 443
+  port: '443'
   server: hk2.998998.best
   servername: server15.9966338.xyz
   skip-cert-verify: false
@@ -927,7 +969,7 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
-- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #9'
+- name: '453,456|🇨🇦CA加拿大丨yoyapai.com #7'
   network: ws
   port: 8080
   server: 104.21.70.21
@@ -942,7 +984,7 @@ proxies:
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '453,456|🇨🇦CA加拿大丨yoyapai.com #10'
+  name: '453,456|🇨🇦CA加拿大丨yoyapai.com #13'
   network: ws
   port: 443
   server: 104.17.147.208
@@ -968,8 +1010,44 @@ proxies:
     headers:
       Host: top-e4s.pages.dev
     path: '%2F'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #2'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: '%2Fimages'
+- name: '456|CA加拿大(mibei77.com 米贝节点分享) #3'
+  network: ws
+  port: 443
+  server: 23.227.38.171
+  servername: eeeccc.ttttlefjljl.xyz
+  tls: true
+  type: vless
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: '%2Fimages'
+- client-fingerprint: chrome
+  name: 456|🇫🇷FR_20|426KB/s|B004-260618 [7...
+  network: ws
+  port: 443
+  server: 162.159.198.1
+  servername: v6-95o.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v6-95o.pages.dev
+    path: '%2F'
 - client-fingerprint: unsafe
-  name: '456|CA加拿大(mibei77.com 米贝节点分享) #2'
+  name: '456|CA加拿大(mibei77.com 米贝节点分享) #6'
   network: ws
   port: 443
   server: 172.64.152.19
@@ -981,19 +1059,6 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: '%2Ftyxyws'
-- client-fingerprint: chrome
-  name: '456|CA加拿大(mibei77.com 米贝节点分享) #4'
-  network: ws
-  port: 2083
-  server: 147.182.158.54
-  servername: v1n4.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n4.11676767.xyz
-    path: '%2Fpdf%2Fout.html'
 - name: 460|加拿大_多伦多
   network: ws
   port: 443
@@ -2606,7 +2671,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #204'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5374'
   network: ws
   port: 2086
   server: 104.19.47.22
@@ -2626,7 +2691,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #206'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #6137'
   network: ws
   port: 2086
   server: www.visa.com
@@ -2646,7 +2711,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #208'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #4929'
   network: ws
   port: 2086
   server: 162.159.140.19
@@ -2888,7 +2953,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #232'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5285'
   network: ws
   port: 2086
   server: 104.18.15.19
@@ -2928,7 +2993,7 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #236'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #6681'
   network: ws
   port: 2086
   server: russia.com
@@ -3042,7 +3107,7 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #242'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5476'
   network: ws
   port: 2086
   server: 104.26.13.31
@@ -3107,10 +3172,11 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #248'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9260'
   network: ws
-  port: 443
+  port: '443'
   server: capellare.com
+  servername: capellare.com
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -3368,9 +3434,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #275'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5408'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.20.17.186
   tls: false
   type: vmess
@@ -3433,10 +3499,11 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #281'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #10120'
   network: ws
-  port: 443
+  port: '443'
   server: sareikela.com
+  servername: sareikela.com
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -3719,7 +3786,7 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #303'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5746'
   network: ws
   port: 443
   server: 172.67.170.13
@@ -3732,10 +3799,11 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #304'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #4934'
   network: ws
-  port: 443
+  port: '443'
   server: 172.67.170.11
+  servername: linde06.indiavideo.sbs
   tls: true
   type: vmess
   uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
@@ -3889,10 +3957,11 @@ proxies:
     path: /link
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #315'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9282'
   network: ws
-  port: 443
+  port: '443'
   server: cdnjs.com
+  servername: hdfy1c3.iraniancpi.uk
   tls: true
   type: vmess
   uuid: 6b880b07-e952-4c0b-b4a3-6c9ac4cf9d3f
@@ -3941,10 +4010,11 @@ proxies:
     path: /afrhms16v.bestxray.buzz/linkws
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #319'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #4937'
   network: ws
-  port: 443
+  port: '443'
   server: 173.245.59.8
+  servername: 77h2quiet-dream-5c34.foratay741.workers.dev
   tls: true
   type: vmess
   uuid: 1052f24e-7b09-45eb-b0c5-d858eb124192
@@ -4058,10 +4128,11 @@ proxies:
     path: /LINKWS
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #328'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9828'
   network: ws
-  port: 443
+  port: '443'
   server: hms19.best-tizi.top
+  servername: hms19.best-tizi.top
   tls: true
   type: vmess
   uuid: 62aa5f80-0328-4004-a375-7f5a59df4022
@@ -4071,10 +4142,11 @@ proxies:
     path: /linkws
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #329'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #9318'
   network: ws
-  port: 443
+  port: '443'
   server: a.baradiha.com
+  servername: a.baradiha.com
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -4149,10 +4221,11 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #335'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #7110'
   network: ws
-  port: 443
+  port: '443'
   server: 104.21.83.208
+  servername: afrhms16v.bestxray.buzz
   tls: true
   type: vmess
   uuid: f584de15-2034-4170-a723-f48c2bae5e0f
@@ -4176,9 +4249,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '461|加拿大_多伦多 #337'
+  name: '461,494|🔥Join+Telegram:@Farah_VPN🟣 #5290'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.18.57.111
   tls: false
   type: vmess
@@ -4302,9 +4375,9 @@ proxies:
     path: /api/v3/download.getFile
 - alterId: 0
   cipher: auto
-  name: '462|加拿大_多伦多 #346'
+  name: '462,494|🔥Join+Telegram:@Farah_VPN🟣 #4949'
   network: ws
-  port: '2086'
+  port: 2086
   server: 104.19.38.62
   servername: ''
   tls: false
@@ -4419,9 +4492,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_渥太華 #12'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5918'
   network: ws
-  port: 2086
+  port: '2086'
   server: 23.227.38.6
   tls: false
   type: vmess
@@ -4432,9 +4505,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #360'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5344'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.46.233
   tls: false
   type: vmess
@@ -4471,9 +4544,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #365'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5319'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.45.13
   tls: false
   type: vmess
@@ -4484,7 +4557,7 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #367'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #4946'
   network: ws
   port: 2086
   server: 104.19.47.36
@@ -4497,9 +4570,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #368'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5388'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.47.77
   tls: false
   type: vmess
@@ -4536,9 +4609,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #373'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5387'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.47.77
   tls: false
   type: vmess
@@ -4588,9 +4661,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #377'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5306'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.32.216
   tls: false
   type: vmess
@@ -4653,9 +4726,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #386'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5405'
   network: ws
-  port: 2086
+  port: '2086'
   server: 104.19.59.89
   tls: false
   type: vmess
@@ -4718,9 +4791,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #394'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5400'
   network: ws
-  port: 2052
+  port: '2052'
   server: 104.19.57.24
   tls: false
   type: vmess
@@ -4796,9 +4869,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #401'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5385'
   network: ws
-  port: 2052
+  port: '2052'
   server: 104.19.47.75
   tls: false
   type: vmess
@@ -4809,9 +4882,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #402'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5307'
   network: ws
-  port: 2052
+  port: '2052'
   server: 104.19.32.226
   tls: false
   type: vmess
@@ -4822,9 +4895,9 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #403'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5479'
   network: ws
-  port: 2052
+  port: '2052'
   server: 104.26.7.152
   tls: false
   type: vmess
@@ -5003,9 +5076,9 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: '463|加拿大_多伦多 #423'
+  name: '463,494|🔥Join+Telegram:@Farah_VPN🟣 #5324'
   network: ws
-  port: 2095
+  port: '2095'
   server: 104.19.45.194
   tls: false
   type: vmess
@@ -5040,7 +5113,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 465|14,16|加拿大 003
+  name: '465,494|🔥Join+Telegram:@Farah_VPN🟣 #6136'
   network: ws
   port: 8080
   server: www.velvetmountain.shop
@@ -5405,16 +5478,6 @@ proxies:
     headers:
       Host: jp3.yohototo.top
     path: /tyxyws
-- alterId: 0
-  cipher: auto
-  client-fingerprint: ''
-  name: 508,509,636|🇨🇦 加拿大 006
-  network: tcp
-  port: '35034'
-  server: 165.154.195.38
-  tls: false
-  type: vmess
-  uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
 - name: '508,509|加拿大 007 #1'
   network: ws
   packet-encoding: xudp
@@ -5430,59 +5493,6 @@ proxies:
     headers:
       Host: hhvl.hhapp.kdns.fr
     path: /l9vgjc
-- name: '508,509|加拿大 024 #1'
-  network: xhttp
-  port: 443
-  server: 104.234.135.88
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0aec6598-7fb5-44e6-bff7-a4d550117830
-- flow: ''
-  name: '508,509|加拿大 025 #1'
-  network: ws
-  port: 443
-  server: fr-free.fastestrelay.com
-  servername: fr-free.fastestrelay.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
-  ws-opts:
-    headers:
-      Host: fr-free.fastestrelay.com
-    path: /700gvl?ed
-- client-fingerprint: chrome
-  name: '508,509|加拿大 026 #1'
-  network: ws
-  port: 443
-  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-  servername: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
-  ws-opts:
-    headers:
-      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-    path: /vless
-- name: '508,509|加拿大 027 #1'
-  network: tcp
-  port: 443
-  server: 184.107.106.68
-  servername: lizca2.footballfantasyforum.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 716426fa-bcb7-4eb9-b460-36399ebf740d
 - cipher: aes-256-cfb
   client-fingerprint: chrome
   name: 513|15|🇨🇦 加拿大|@ripaojiedian
@@ -5491,14 +5501,6 @@ proxies:
   server: 95.217.158.231
   tfo: false
   type: ss
-- name: 519|🇨🇦 加拿大 | CAN
-  password: 760fee73-e5fa-49ee-8609-a931498e8c25
-  port: 443
-  server: im.lovehk.xyz
-  skip-cert-verify: true
-  sni: im.lovehk.xyz
-  type: anytls
-  udp: true
 - client-fingerprint: chrome
   name: '523,524|🇨🇦_加拿大 #1'
   network: ws
@@ -5568,6 +5570,12 @@ proxies:
   tls: false
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: 538|🇨🇦CA-51.222.200.165-0223 | 0.0...
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 51.222.200.165
+  type: ss
 - cipher: chacha20-ietf-poly1305
   name: 558|0|🇦加拿大 01 | 1x CA
   password: 035ceef0-c949-4e4e-bcaa-aaaafb9d0549
@@ -5582,55 +5590,20 @@ proxies:
   server: free.2weradf.xyz
   type: ss
   udp: true
-- name: '566|🇨🇦 加拿大 | CAN #2'
+- client-fingerprint: chrome
+  name: '566|🇨🇦 加拿大 | CAN #5'
   network: ws
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  port: 2053
-  server: 104.248.107.186
-  skip-cert-verify: true
-  sni: likejennie.pages.dev
-  type: trojan
+  port: 443
+  server: 172.93.167.175
+  servername: proxytunnel-3uq.pages.dev
+  tls: true
+  type: vless
   udp: true
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
   ws-opts:
     headers:
-      Host: likejennie.pages.dev
+      Host: proxytunnel-3uq.pages.dev
     path: /
-- name: '568|🇨🇦 加拿大 | CAN #3'
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  port: 2053
-  server: 104.248.107.186
-  skip-cert-verify: true
-  sni: likejennie.pages.dev
-  type: trojan
-- alterId: 0
-  cipher: auto
-  h2-opts: {}
-  http-opts: {}
-  name: 575|VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGP...
-  network: ws
-  port: 80
-  server: 15.235.41.200
-  skip-cert-verify: true
-  type: vmess
-  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
-  ws-opts:
-    path: /IOebhLMhl1CTbFHbL95myfRX2
-- alterId: 0
-  cipher: auto
-  h2-opts: {}
-  http-opts: {}
-  name: '575|VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGP... #1'
-  network: ws
-  port: 80
-  server: 51.79.102.253
-  servername: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-  skip-cert-verify: true
-  type: vmess
-  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
-  ws-opts:
-    headers:
-      HOST: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-    path: /IOebhLMhl1CTbFHbL95myfRX2
 - alterId: 0
   cipher: auto
   name: '577|加拿大1 #4'
@@ -5649,7 +5622,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 070f662b-3c75-4e7f-8381-287d6d8f45b2
-- name: '580|US美国(mibei77.com 米贝节点分享) #297'
+- name: '580|US美国(mibei77.com 米贝节点分享) #270'
   network: ws
   password: humanity
   port: 443
@@ -5697,7 +5670,7 @@ proxies:
     headers:
       Host: www.ignitelimit.com
     path: '%2Fassignment'
-- name: '580|US美国(mibei77.com 米贝节点分享) #306'
+- name: '580|US美国(mibei77.com 米贝节点分享) #279'
   network: ws
   password: humanity
   port: 443
@@ -5707,7 +5680,7 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fassignment'
-- name: '580|US美国(mibei77.com 米贝节点分享) #197'
+- name: '580|US美国(mibei77.com 米贝节点分享) #170'
   network: ws
   password: humanity
   port: 443
@@ -5774,7 +5747,7 @@ proxies:
   ws-opts:
     headers:
       Host: vms.lifetime50.workers.dev
-- name: '580|CA加拿大(mibei77.com 米贝节点分享) #6'
+- name: '580|CA加拿大(mibei77.com 米贝节点分享) #8'
   network: ws
   password: humanity
   port: 443
@@ -5785,7 +5758,7 @@ proxies:
     headers:
       Host: www.ignitelimit.com
     path: '%2Fassignment'
-- name: '580|CA加拿大(mibei77.com 米贝节点分享) #7'
+- name: '580|CA加拿大(mibei77.com 米贝节点分享) #9'
   network: ws
   password: humanity
   port: 443
@@ -5794,7 +5767,7 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fassignment'
-- name: '580|CA加拿大(mibei77.com 米贝节点分享) #10'
+- name: '580|CA加拿大(mibei77.com 米贝节点分享) #12'
   network: ws
   password: humanity
   port: 443
