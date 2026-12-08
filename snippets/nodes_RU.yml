@@ -1,6 +1,6 @@
 proxies:
 - cipher: chacha20-ietf-poly1305
-  name: '306,378,519,537|🇷🇺RU-90.156.203.62-0514 #1'
+  name: '306,378,537|🇷🇺RU-90.156.203.62-0514 #1'
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62
@@ -143,9 +143,18 @@ proxies:
   uuid: 9ede1821-81cf-484b-d710-f9c4712a30bc
   ws-opts:
     path: /
-- name: '378,494,536,537|🇺RU-159.194.246.98-0202 #1'
+- name: '378,456,536,537|🇺RU-159.194.246.98-0202 #1'
+  network: tcp
   password: 5GLNLmNZFM
   port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- name: '378,456,536,537|🇺RU-159.194.246.98-0245 #1'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2095
   server: 159.194.246.98
   skip-cert-verify: false
   sni: 159.194.246.98
@@ -169,9 +178,16 @@ proxies:
   uuid: a25881f3-967f-3265-bc7f-9e66857b016b
   ws-opts:
     path: /fr-unlimitxxx
+- name: '378,536,537|🇺RU-159.194.246.98-0524 #1'
+  password: 5GLNLmNZFM
+  port: 2083
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
 - alterId: 64
   cipher: auto
-  name: 378,508,509,536,537,636|🇷🇺 俄罗斯 031
+  name: 378,508,509,536,537,636|🇷🇺 俄罗斯 052
   network: ws
   port: '30002'
   server: 185.173.94.1
@@ -190,9 +206,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇷🇺 俄罗斯 033
+  name: '378,536,537|🇺RU-194.87.248.27-1690 #1'
   network: http
-  port: '26743'
+  port: 26743
   server: 194.87.248.27
   servername: ''
   skip-cert-verify: false
@@ -205,9 +221,9 @@ proxies:
     method: GET
     path:
     - /
-  name: 378,508,509,536,537,636|🇷🇺 俄罗斯 034
+  name: '378,536,537|🇺RU-176.119.159.245-1713 #1'
   network: http
-  port: '37672'
+  port: 37672
   server: 176.119.159.245
   servername: ''
   skip-cert-verify: false
@@ -411,6 +427,45 @@ proxies:
   port: 444
   server: 146.185.198.44
   type: ss
+- name: '456|RU俄罗斯(mibei77.com 米贝节点分享) #33'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  type: trojan
+- alpn:
+  - h2
+  name: '456|RU俄罗斯(mibei77.com 米贝节点分享) #34'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 8443
+  server: 159.194.246.98
+  sni: 159.194.246.98
+  type: trojan
+- alpn:
+  - h2
+  name: '456|RU俄罗斯(mibei77.com 米贝节点分享) #35'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  sni: 159.194.246.98
+  type: trojan
+- alpn:
+  - h2
+  name: '456|RU俄罗斯(mibei77.com 米贝节点分享) #36'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  sni: 159.194.246.98
+  type: trojan
+- name: '456|RU俄罗斯(mibei77.com 米贝节点分享) #38'
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  type: trojan
 - name: '461|俄罗斯联邦_莫斯科 #2'
   network: tcp
   password: 88903f70-b50b-11ed-8775-f23c9164ca5d
@@ -804,6 +859,26 @@ proxies:
   tls: false
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 508,509,636|🇷🇺 俄罗斯 004
+  network: tcp
+  port: '22324'
+  server: 5.188.190.252
+  tls: false
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+- alterId: 0
+  cipher: auto
+  name: 508,509,636|🇷🇺 俄罗斯 051
+  network: tcp
+  port: '11052'
+  server: 45.67.230.79
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 314185f7-931d-4656-922d-0857e7afd224
 - alterId: 0
   cipher: auto
   name: '513,517|2|🇷🇺_RU_俄罗斯联邦 #2'
