@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: firefox
-  name: '340,502,514,519,551,566|🇪🇪 爱沙尼亚 | EST #2'
+  name: 340,502,514,551,566|🇪🇪 爱沙尼亚 | EST
   network: tcp
   port: 443
   reality-opts:
@@ -27,7 +27,7 @@ proxies:
   uuid: 8da3432a-d4da-4f43-801f-342cda5eae9f
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇪EE-176.112.146.190-0626 #1'
+  name: '378,536,537|🇪EE-176.112.146.190-0631 #1'
   network: ws
   port: 80
   server: 176.112.146.190
@@ -38,31 +38,44 @@ proxies:
   uuid: f9247df4-02d5-4b31-acc5-4022652c5953
   ws-opts:
     path: /
-- name: '378,536,537|🇪EE-138.124.183.222-3072 #1'
+- name: '378,536,537|🇪EE-138.124.183.222-3089 #1'
   password: xxoo
   port: 443
   server: 138.124.183.222
   skip-cert-verify: false
   sni: 138.124.183.222
   type: trojan
-- name: '378,536,537|🇪EE-138.124.183.216-3469 #1'
+- name: '378,536,537|🇪EE-138.124.183.216-3486 #1'
   password: xxoo
   port: 443
   server: 138.124.183.216
   skip-cert-verify: false
   type: trojan
-- name: '378,536,537|🇪EE-138.124.183.226-3558 #1'
+- name: '378,536,537|🇪EE-138.124.183.226-3575 #1'
   password: xxoo
   port: 443
   server: 138.124.183.226
   skip-cert-verify: false
   type: trojan
 - cipher: aes-256-cfb
-  name: '378,537|🇪EE-37.252.5.234-4995 #1'
+  name: '378,537|🇪EE-37.252.5.234-5012 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 37.252.5.234
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494,508,509|美国 769 #1'
+  network: tcp
+  port: 8443
+  server: 196.198.111.244
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '453,456|🇪🇪EE爱沙尼亚丨yoyapai.com #3'
@@ -392,7 +405,7 @@ proxies:
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
 - client-fingerprint: firefox
-  name: '502,548,717|EE【高速节点：https://vip.a3f.xyz】19 #1'
+  name: '502,548,551,717|EE【高速节点：https://vip.a3f.xyz】19 #1'
   network: tcp
   port: 443
   reality-opts:
@@ -400,42 +413,68 @@ proxies:
     short-id: 755b0495328ac861
   server: c3c488t.de27.hopnode.icu
   servername: c3c488t.de27.hopnode.icu
+  skip-cert-verify: false
   tls: false
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: firefox
-  name: '523,524|🇪🇪_爱沙尼亚 #1'
-  network: ws
+- client-fingerprint: chrome
+  name: '508,509|爱沙尼亚 001 #1'
+  network: xhttp
   port: 443
-  server: 45.12.28.202
-  servername: vip.freevpn.cloudns.biz
+  server: 165.231.177.60
+  servername: cab-6b07048f.ferrin.uk
   skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  ws-opts:
-    headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
+- client-fingerprint: firefox
+  name: '523,524|🇪🇪_爱沙尼亚 (4) #1'
+  port: 443
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  server: 95e489t.pl17.hopnode.icu
+  servername: 95e489t.pl17.hopnode.icu
+  skip-cert-verify: false
+  sni: 95e489t.pl17.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - client-fingerprint: firefox
   name: '523,524|🇪🇪_爱沙尼亚 (2) #1'
-  network: ws
   port: 443
-  server: 5.101.118.146
-  servername: vip.freevpn.cloudns.biz
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  server: c3c488t.de27.hopnode.icu
+  servername: c3c488t.de27.hopnode.icu
   skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
+  sni: c3c488t.de27.hopnode.icu
   tls: true
   type: vless
   udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
-  ws-opts:
-    headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+  name: '523,524|🇪🇪_爱沙尼亚 (3) #1'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  server: c2a3fcg.de27.hopnode.icu
+  servername: c2a3fcg.de27.hopnode.icu
+  skip-cert-verify: false
+  sni: c2a3fcg.de27.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
 - name: 580|🇪🇪EE_8|1.2MB/s|C002-260622 01
   network: tcp
   password: oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1

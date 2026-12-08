@@ -1,41 +1,27 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 306,378,519,537,538|SE-138.199.55.243-0182 | 56.75...
+  name: 306,378,519,537,538|SE-138.199.55.243-0173 | 49.47...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   type: ss
-- name: '306,340,378,494,514,537|🇺RU-159.194.246.98-0554 #1'
+- name: '306,378,494,502,519,536,537,551|🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   password: 5GLNLmNZFM
   port: 2083
   server: 159.194.246.98
   skip-cert-verify: false
   sni: 159.194.246.98
   type: trojan
-- client-fingerprint: chrome
-  name: '306,340,378,494,514,523,524,536,537|🇷🇺RU-159.194.246.98-0535 #1'
+- name: '306,378,494,502,519,536,537,551|🇬🇧[www.v2nodes.com] trojan-GB-... #6'
   password: 5GLNLmNZFM
   port: 2095
   server: 159.194.246.98
-  servername: 159.194.246.98
   skip-cert-verify: false
   sni: 159.194.246.98
-  tls: true
   type: trojan
-  udp: true
-- name: '340,502,514,519,551|Channel : @Daily_Configs #4'
-  obfs: salamander
-  obfs-password: yrv38qwan34ik795
-  password: mcfnc10qzs0jt5g5
-  port: 29571
-  server: mahan.drag0n.ir
-  skip-cert-verify: true
-  sni: mahan.drag0n.ir
-  tls: false
-  type: hysteria2
 - client-fingerprint: firefox
-  flow: ''
-  name: 340,453,456,472,473,474,494,502,514,519,548|瑞典_D3ED4B
+  name: '340,453,456,472,473,474,494,502,514,548,551|🇸🇪[www.v2nodes.com] vless-SE-1...
+    #10'
   network: tcp
   port: 443
   reality-opts:
@@ -53,18 +39,17 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '340,494,502,508,509,514,519,551|🇸🇪[www.v2nodes.com] vless-SE-1... #9'
+  name: '340,494,502,508,509,514,519,551|🇸🇪[www.v2nodes.com] vless-SE-1... #11'
   network: grpc
   port: 48115
   server: 138.124.86.230
   servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,453,456,494,502,514,551|🇸🇪[www.v2nodes.com] vless-SE-1... #11'
+  name: '340,453,456,494,502,514,551|🇸🇪[www.v2nodes.com] vless-SE-1... #12'
   network: tcp
   port: 443
   reality-opts:
@@ -78,65 +63,27 @@ proxies:
   ws-opts:
     headers:
       Host: key-master-saver.com
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '340,494,502,514,519,551,566|🇸🇪 瑞典 | SWE #5'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.185.83.38
-  servername: brointelengence.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: cc7ad600b3af
-  name: '340,514,519|🇸🇪 瑞典 | SWE 3 #2'
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
-    short-id: 95f0026670f74aee
-  server: 136.148.213.89
-  servername: 0ec80ag.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-- client-fingerprint: firefox
-  name: 340,514,519|🇸🇪 瑞典 | SWE 4
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  name: '340,494,514,566|🇸🇪 瑞典 | SWE #2'
   network: xhttp
   port: 443
-  reality-opts:
-    public-key: o1JKRXaaJZxROKcz-fN_J2rl09TySHY4wed3nXRusmk
-    short-id: 7ed3bf41c96c38ca
-  server: 206.1.101.209
-  servername: f0ec5ex.se-p1.hopnode.icu
+  server: url.valuenethealth.ir
+  servername: sni.valuenethealth.ir
+  skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  uuid: e2503076-9efb-dc26-58ab-015174650b25
+  ws-opts:
+    path: /
   xhttp-opts:
-    host: f0ec5ex.se-p1.hopnode.icu
+    host: zormqavel.global.ssl.fastly.net
     mode: auto
-    path: /c5c7aba7cd92
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '340,514|🇸🇪 瑞典 | SWE #3 #1'
-  network: grpc
-  port: 443
-  server: 136.148.213.89
-  servername: 0ec80ag.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+    path: /
+    x-padding-bytes: 32-256
 - alterId: 0
   cipher: auto
   name: '362,363|🇸🇪 SE 057 |  20.8MB/s #1'
@@ -154,9 +101,21 @@ proxies:
   skip-cert-verify: true
   sni: trojan.burgerip.co.uk
   type: trojan
+- name: '378,519,537|SE-149.50.216.65-0567 #1'
+  port: 443
+  server: 149.50.216.65
+  skip-cert-verify: false
+  tls: true
+  type: http
+- name: '378,519,537|🇪SE-77.221.136.60-0578 #1'
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: false
+  tls: true
+  type: http
 - alterId: 64
   cipher: auto
-  name: 378,508,509,536,537,636|🇸🇪 瑞典 007
+  name: 378,508,509,536,537,636|🇸🇪 瑞典 019
   network: ws
   port: '31002'
   server: 37.120.209.126
@@ -169,7 +128,7 @@ proxies:
     headers:
       Host: www.68547476.xyz
     path: /path/191019072927
-- name: '378,536,537|SE-13.48.202.26-2549 #1'
+- name: '378,536,537|SE-13.48.202.26-2563 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.48.202.26
@@ -178,7 +137,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '378,536,537|SE-13.50.153.230-3629 #1'
+  name: '378,536,537|SE-13.50.153.230-3646 #1'
   network: ws
   port: 25289
   server: 13.50.153.230
@@ -190,79 +149,77 @@ proxies:
   ws-opts:
     path: /
 - cipher: chacha20-ietf-poly1305
-  name: '378,537|SE-13.49.241.14-5004 #1'
+  name: '378,537|SE-13.49.241.14-5021 #1'
   password: pydQILh06AvJ
   port: 27092
   server: 13.49.241.14
   type: ss
-- country: 🇪SE
-  name: '378,435,436,537|SE-95.143.196.32-5701 #1'
+- name: '378,536,537|SE-95.143.196.32-5718 #1'
   password: FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF
   port: 443
   server: 95.143.196.32
   skip-cert-verify: false
   type: trojan
-  udp: true
 - cipher: aes-256-cfb
-  name: '378,537|🇸SE-37.19.222.214-7928 #1'
+  name: '378,537|🇸SE-37.19.222.214-7945 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.214
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇪SE-37.19.222.213-7929 #1'
+  name: '378,537|🇪SE-37.19.222.213-7946 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.213
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇸🇪SE-37.19.222.212-7930 #1'
+  name: '378,537|🇸🇪SE-37.19.222.212-7947 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.212
   type: ss
 - cipher: aes-256-cfb
-  name: '378,537|🇸🇪SE-37.19.222.211-7931 #1'
+  name: '378,537|🇸🇪SE-37.19.222.211-7948 #1'
   password: asdKkaskJKfnsa
   port: 443
   server: 37.19.222.211
   type: ss
-- name: '378,536,537|🇸🇪SE-16.171.58.121-8330 #1'
+- name: '378,536,537|🇸🇪SE-16.171.58.121-8347 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 16.171.58.121
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸SE-13.50.16.231-8485 #1'
+- name: '378,536,537|🇸SE-13.50.16.231-8502 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.50.16.231
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.49.46.49-8486 #1'
+- name: '378,536,537|🇸🇪SE-13.49.46.49-8503 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.49.46.49
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.49.224.224-8490 #1'
+- name: '378,536,537|🇸🇪SE-13.49.224.224-8507 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 13.49.224.224
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.48.45.205-8493 #1'
+- name: '378,536,537|🇸🇪SE-13.48.45.205-8510 #1'
   password: telegram-id-privatevpns
   port: 22222
   server: 13.48.45.205
   skip-cert-verify: false
   sni: trj.rollingnext.co.uk
   type: trojan
-- name: '378,536,537|🇸🇪SE-13.48.105.114-8499 #1'
+- name: '378,536,537|🇸🇪SE-13.48.105.114-8516 #1'
   password: telegram-id-directvpn
   port: 22222
   server: 13.48.105.114
@@ -270,14 +227,27 @@ proxies:
   sni: trj.rollingnext.co.uk
   type: trojan
 - cipher: aes-256-cfb
-  name: '378,537|🇸SE-121.127.46.147-8510 #1'
+  name: '378,537|🇸SE-121.127.46.147-8527 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 121.127.46.147
   type: ss
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #696'
+  network: tcp
+  port: 443
+  server: 143.246.199.181
+  servername: sw9e.yndx-game.com
+  tls: true
+  type: vless
+  uuid: 1495e183-791c-4d1a-b01d-5d0c3ba02e4a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #2278'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #2333'
   network: tcp
   port: 52014
   reality-opts:
@@ -327,7 +297,7 @@ proxies:
   sni: trojan.burgerip.co.uk
   type: trojan
 - client-fingerprint: chrome
-  name: '508,509|瑞典 010 #1'
+  name: '508,509|瑞典 003 #1'
   network: xhttp
   port: 443
   server: 146.75.57.111
@@ -339,7 +309,7 @@ proxies:
   udp: true
   uuid: 0632a4e7-d55a-4d17-a47b-9958b471be90
 - client-fingerprint: chrome
-  name: '508,509|瑞典 013 #1'
+  name: '508,509|瑞典 006 #1'
   network: xhttp
   port: 443
   server: 146.75.57.238
@@ -350,71 +320,41 @@ proxies:
   type: vless
   udp: true
   uuid: 2373eb03-66b2-4f42-bb40-95db8b210877
-- client-fingerprint: firefox
-  name: '523,524|🇸🇪_瑞典 (8) #1'
+- client-fingerprint: chrome
+  name: '508,509|瑞典 010 #1'
   network: ws
   port: 443
-  server: 77.221.138.243
-  servername: vip.freevpn.cloudns.biz
+  server: Zmaoz.Faculty.Ucdavis.Edu
+  servername: downloadlynet.ir.
   skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: 9866995e-7225-4919-8de8-19a3f941c4d4
   ws-opts:
     headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
-- client-fingerprint: firefox
-  name: '523,524|🇸🇪_瑞典 (10) #1'
+      Host: downloadlynet.ir.
+    path: /
+- client-fingerprint: chrome
+  name: '508,509|瑞典 012 #1'
   network: ws
   port: 443
-  server: 5.175.236.36
-  servername: vip.freevpn.cloudns.biz
+  server: piracy-android.video-streams.org
+  servername: piracy-android.video-streams.org
   skip-cert-verify: false
-  sni: vip.freevpn.cloudns.biz
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  uuid: b9f1fce4-3d74-4933-ab81-f8073224a016
   ws-opts:
     headers:
-      Host: vip.freevpn.cloudns.biz
-    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+      Host: piracy-android.video-streams.org
+    path: /ws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '523,524|🇸🇪_瑞典 (7) #1'
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.185.83.38
-  servername: key-master-saver.com
-  skip-cert-verify: false
-  sni: key-master-saver.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '523,524|🇸🇪_瑞典 (6) #1'
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 94.185.83.38
-  servername: key-master-saver.com
-  skip-cert-verify: false
-  sni: key-master-saver.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 73bd5b6b-bb81-0002-bc4e-726633ae8e6d
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '523,524|🇸🇪_瑞典 (9) #1'
+  name: '523,524|🇸🇪_瑞典 (5) #1'
   port: 443
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
@@ -427,20 +367,21 @@ proxies:
   type: vless
   udp: true
   uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
-- client-fingerprint: chrome
-  name: '523,524|🇸🇪_瑞典 (11) #1'
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '523,524|🇸🇪_瑞典 (3) #1'
   port: 443
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  server: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  server: 94.185.83.38
+  servername: key-master-saver.com
   skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
+  sni: key-master-saver.com
   tls: true
   type: vless
   udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 73bd5b6b-bb81-0002-bc4e-726633ae8e6d
 - client-fingerprint: chrome
   name: 580|🇸🇪瑞典丨yoyapai.com
   network: ws
