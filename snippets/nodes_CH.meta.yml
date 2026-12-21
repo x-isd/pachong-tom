@@ -1,18 +1,18 @@
 proxies:
 - cipher: aes-256-gcm
-  name: '306,378,537|🇨🇭CH-23.166.88.65-4400 #1'
+  name: '306,378,537|🇨🇭CH-23.166.88.65-0502 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.65
   type: ss
 - cipher: aes-256-gcm
-  name: '306,378,537|🇨🇭CH-23.166.88.63-4401 #1'
+  name: '306,378,537|🇨🇭CH-23.166.88.63-0503 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.63
   type: ss
 - cipher: aes-256-gcm
-  name: '306,378,537|🇨🇭CH-23.166.88.147-4402 #1'
+  name: '306,378,537|🇨🇭CH-23.166.88.147-0504 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.147
@@ -29,7 +29,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,566|🇨🇭 瑞士 | CHE #7'
+  name: 306|Switzerland_Zurich_vmess_10208
   port: 1270
   server: 134.195.199.25
   servername: xmfhlpy.com
@@ -39,7 +39,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,566|🇳🇴 挪威 | NOR #2'
+  name: 306|Switzerland_Brütten_vmess_1023...
   port: 1270
   server: 84.75.165.17
   servername: xmfhlpy.com
@@ -50,26 +50,25 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,514,568|🇨🇭 瑞士 | CHE #8'
+  name: 306|Switzerland_Zurich_vmess_10244
   network: tcp
-  port: '1270'
+  port: 1270
   server: 134.195.199.25
-  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,514,568|🇳🇴 挪威 | NOR #3'
+  name: 306,514|🇳🇴NO_1|2.3MB/s
   network: tcp
-  port: '1270'
+  port: 1270
   server: 84.75.165.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  name: '306,502,551|🇺🇸US_10|1.1MB/s #1'
+  name: 306|Switzerland_None_trojan_11229
   network: ws
   password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
   port: 443
@@ -79,6 +78,9 @@ proxies:
   type: trojan
   udp: true
   ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.87 Safari/537.36
     path: /au-mt
 - alterId: 0
   cipher: auto
@@ -102,7 +104,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,340,502,551|🇨🇭 瑞士 | CHE #1 #3'
+  name: '306,340|🇨🇭 瑞士 | CHE #1'
   network: tcp
   port: 11371
   server: 178.83.209.24
@@ -112,18 +114,23 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '306,340,502,551|🇨🇭 瑞士 | CHE #2 #3'
+  name: 306,340,508,509,636|🇨🇭 瑞士 007
   network: tcp
-  port: 11371
+  port: '11371'
   server: 178.83.209.6
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '340,502,514,551|🇨🇭[www.v2nodes.com] vless-CH-1... #4'
+  name: '340,438,502,514,551|🇨🇭[www.v2nodes.com] vless-CH-1... #4'
+  network: tcp
   port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   server: 82.153.233.70
   servername: cloudflare.com
   tls: true
@@ -146,11 +153,15 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,551|🇨🇭CH_3|1.3MB/s #1'
+  name: '340,438|🇨🇭CH_7|1.3MB/s | 福利姬: https://...'
+  network: tcp
   port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   server: 82.153.233.43
   servername: cloudflare.com
-  tls: true
+  tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
@@ -165,11 +176,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '340,508,509|英国 005 #1'
+  name: 340,508,509,636|🇬🇧 英国 067
   network: tcp
-  port: 11371
+  port: '11371'
   server: 82.153.233.60
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -236,101 +248,75 @@ proxies:
   udp: true
   uuid: 7c317161-5cf8-4cbc-811a-d1297c41bb23
   xudp: true
-- cipher: aes-256-cfb
-  name: '378,537|CH-185.126.116.125-0646 #1'
-  password: ueLXVkvh4hckhErQ
-  port: 9060
-  server: 185.126.116.125
-  type: ss
-- cipher: aes-256-cfb
-  name: '378,537|🇭CH-185.126.116.125-0647 #1'
-  password: aLpQtfEZe445QyHk
-  port: 9098
-  server: 185.126.116.125
-  type: ss
-- name: '378,537|CH-185.126.116.235-1370 #1'
-  password: 28d98f761aca9d636f44db62544628eb
-  port: 443
-  server: 185.126.116.235
-  skip-cert-verify: false
-  type: trojan
-- name: '378,537|🇨🇭CH-185.126.116.235-1372 #1'
-  password: 36ebef7d1b1d6205fd0c55f28800e674
-  port: 443
-  server: 185.126.116.235
-  skip-cert-verify: false
-  type: trojan
-- cipher: aes-256-cfb
-  name: '378,537|🇨CH-185.126.116.123-1451 #1'
-  password: EXN3S3eQpjE7EJu8
-  port: 9027
-  server: 185.126.116.123
-  type: ss
-- cipher: aes-256-cfb
-  name: '378,537|🇭CH-185.126.116.123-1452 #1'
-  password: S7KwUu7yBy58S3Ga
-  port: 9042
-  server: 185.126.116.123
-  type: ss
-- cipher: aes-256-cfb
-  name: '378,537|🇨🇭CH-185.126.116.119-1453 #1'
-  password: f63gg8EruDnUrmz4
-  port: 9010
-  server: 185.126.116.119
-  type: ss
-- cipher: aes-256-cfb
-  name: '378,537|🇨CH-185.126.116.119-1454 #1'
-  password: f8npKgNzdkss2ytn
-  port: 9088
-  server: 185.126.116.119
-  type: ss
-- cipher: aes-256-cfb
-  name: '378,537|🇭CH-185.126.116.119-1455 #1'
-  password: S7KwUu7yBy58S3Ga
-  port: 9042
-  server: 185.126.116.119
-  type: ss
-- cipher: aes-256-cfb
-  name: '378,537|🇨🇭CH-185.126.116.123-1456 #1'
-  password: bf7v334KKDV3YDhH
-  port: 9070
-  server: 185.126.116.123
-  type: ss
 - cipher: aes-256-gcm
-  name: 378,537,538|CH-178.94.213.9-0195 | 71.649M...
+  name: 378,537,538|CH-178.94.213.9-0267 | 61.798M...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.213.9
   type: ss
 - cipher: aes-256-gcm
-  name: 378,537,538|CH-23.166.88.127-0270 | 59.191...
+  name: 378,537,538|CH-23.166.88.127-0315 | 56.012...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.127
   type: ss
-- name: '378,536,537|🇭CH-152.67.71.149-5763 #1'
+- cipher: aes-256-gcm
+  name: '378,537,566|🇨🇭 瑞士 | CHE #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 134.195.199.25
+  type: ss
+- name: '378,536,537|CH-152.67.71.149-3583 #1'
   password: 8a03bc28-2a33-42c4-be59-30464dbb9954
   port: 18818
   server: ch12.yukiss.eu.org
   skip-cert-verify: false
   type: trojan
 - cipher: aes-128-cfb
-  name: '378,537|🇨CH-156.146.62.160-6629 #1'
+  name: '378,537|🇨CH-156.146.62.160-5154 #1'
   password: shadowsocks
   port: 443
   server: 156.146.62.160
   type: ss
 - country: ZZ
-  name: '378,435,436,536,537|CH-208.69.78.33-7486 #1'
+  name: '378,435,436,536,537|CH-208.69.78.33-6011 #1'
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 208.69.78.33
   skip-cert-verify: false
   type: trojan
   udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '438|🇨🇭CH_1|1.1MB/s | 网盘搜宝: https:/...'
+  network: xhttp
+  port: 8010
+  server: 185.103.164.69
+  servername: ch3.skskks.top
+  tls: true
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  ws-opts:
+    headers:
+      Host: ch3.skskks.top
+    path: '%2Fxh'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇨🇭CH_1|1.2MB/s | 福利姬: https://...'
+  name: '438|🇨🇭CH_2|1.3MB/s | 网盘搜宝: https:/...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.209.133
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438|🇨🇭CH_3|1.4MB/s | 更多节点: https:/...'
   network: tcp
   port: 52014
   reality-opts:
@@ -343,7 +329,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '438|🇨🇭CH_2|1.2MB/s | 网盘搜宝: https:/...'
+  name: '438|🇨🇭CH_4|1.5MB/s | 福利姬: https://...'
   network: tcp
   port: 52014
   reality-opts:
@@ -356,13 +342,26 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '438|🇨🇭CH_3|1.4MB/s | 更多节点: https:/...'
+  name: '438|🇨🇭CH_5|1.4MB/s | 福利姬: https://...'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 178.94.213.16
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438|🇨🇭CH_6|1.4MB/s | 网盘搜宝: https:/...'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.94.213.7
   servername: cloudflare.com
   tls: false
   type: vless
@@ -455,39 +454,13 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '502,551|🇨🇭CH_2|2.9MB/s #1'
-  port: 52014
-  server: 82.153.233.34
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: '502,551|🇨🇭CH_7|1.4MB/s #1'
-  port: 443
-  server: 171.22.18.65
-  servername: public.external.exit51.eclipsecore.is
-  tls: true
-  type: vless
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-- client-fingerprint: chrome
-  name: '502,551|🇨🇭CH_8|1.1MB/s #1'
-  port: 443
-  server: public.external.exit51.eclipsecore.is
-  servername: public.external.exit51.eclipsecore.is
-  tls: true
-  type: vless
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
 - alterId: 0
   cipher: auto
-  delay: 2265
-  name: '508,509|瑞士 002 #1'
+  name: 502,508,509,514,551,568,636|🇨🇭 瑞士 002
   network: tcp
-  port: 11371
-  server: 178.83.209.60
-  skip-cert-verify: true
+  port: '11371'
+  server: 178.83.209.141
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -522,9 +495,9 @@ proxies:
     path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
 - alterId: 0
   cipher: auto
-  name: '508,509|瑞士 006 #1'
+  name: 508,509,636|🇨🇭 瑞士 006
   network: tcp
-  port: 11371
+  port: '11371'
   server: 178.83.209.78
   skip-cert-verify: true
   tls: true
@@ -532,19 +505,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '508,509|瑞士 007 #1'
+  name: 508,509,636|🇨🇭 瑞士 008
   network: tcp
-  port: 11371
-  server: 178.83.209.15
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '508,509|瑞士 008 #1'
-  network: tcp
-  port: 11371
+  port: '11371'
   server: 84.75.165.24
   skip-cert-verify: true
   tls: true
@@ -552,19 +515,19 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '508,509|瑞士 009 #1'
+  name: 508,509,636|🇨🇭 瑞士 009
   network: tcp
-  port: 1270
-  server: 178.83.114.89
+  port: '11371'
+  server: 178.83.209.132
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '508,509|瑞士 010 #1'
+  name: 508,509,636|🇨🇭 瑞士 010
   network: tcp
-  port: 11371
+  port: '11371'
   server: 178.83.209.42
   skip-cert-verify: true
   tls: true
@@ -572,9 +535,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '508,509|瑞士 011 #1'
+  name: 508,509,636|🇨🇭 瑞士 011
   network: tcp
-  port: 11371
+  port: '11371'
   server: 178.83.209.69
   skip-cert-verify: true
   tls: true
@@ -582,7 +545,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 508,509,580|未知 VMESS-1141 | free-nodes
+  name: 508,509,636|🇨🇭 瑞士 012
+  network: tcp
+  port: '11371'
+  server: 178.83.209.60
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 508,509,574,580,636|🇨🇭 瑞士 013
   network: tcp
   port: '38998'
   server: 178.83.45.29
@@ -593,15 +566,35 @@ proxies:
   uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
 - alterId: 0
   cipher: auto
-  name: '508,509|瑞士 013 #1'
+  name: 508,509,636|🇨🇭 瑞士 014
   network: tcp
-  port: 11371
+  port: '11371'
   server: 185.222.203.6
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '508,509|瑞士 014 #1'
+- alterId: 0
+  cipher: auto
+  name: 508,509,636|🇨🇭 瑞士 015
+  network: tcp
+  port: '11371'
+  server: leviko-no0570.shopingggg.ir
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 508,509,636|🇨🇭 瑞士 016
+  network: tcp
+  port: '11371'
+  server: leviko-sk1622.shopingggg.ir
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '508,509|瑞士 017 #1'
   network: ws
   port: 2032
   server: turkey.nyanners.ir
@@ -618,7 +611,7 @@ proxies:
     path: /audio
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '508,509|瑞士 015 #1'
+  name: '508,509|瑞士 018 #1'
   network: tcp
   port: 8443
   server: 138.124.244.77
@@ -630,7 +623,7 @@ proxies:
   udp: true
   uuid: 8787dd0a-095a-414e-804f-a7d16a1ae166
 - client-fingerprint: chrome
-  name: '508,509|瑞士 016 #1'
+  name: '508,509|瑞士 019 #1'
   network: tcp
   port: 443
   server: 179.43.187.67
@@ -641,40 +634,26 @@ proxies:
   type: vless
   udp: true
   uuid: 9dd38d60-e683-47c6-bd53-d71bdfee78f3
-- name: '508,509|瑞士 017 #1'
-  network: tcp
-  port: 2086
-  server: 138.124.123.127
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
+- name: 536|🇨🇭CH-185.126.116.235-1370
+  password: 28d98f761aca9d636f44db62544628eb
+  port: 443
+  server: 185.126.116.235
+  type: trojan
+- name: 536|🇨🇭CH-185.126.116.235-1372
+  password: 36ebef7d1b1d6205fd0c55f28800e674
+  port: 443
+  server: 185.126.116.235
+  type: trojan
 - alterId: 0
   cipher: auto
-  name: 514|🇨🇭CH_1|2.6MB/s
-  network: tcp
+  name: '566|🇨🇭 瑞士 | CHE 2 #4'
   port: 11371
-  server: 178.83.209.132
+  server: 178.83.209.141
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '514,566|🇨🇭 瑞士 | CHE 2 #3'
-  network: xhttp
-  port: 8010
-  server: 143.246.202.102
-  servername: ch2.skskks.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  xhttp-opts:
-    host: SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray_SpiderV2ray
-    mode: auto
-    path: /xh
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 580|🇨🇭CH瑞士丨yoyapai.com
@@ -800,6 +779,13 @@ proxies:
     headers:
       Host: shuma.ccwu.cc
     path: /
+- name: 636|🇨🇭 瑞士 003
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 64.110.70.64
+  skip-cert-verify: false
+  sni: tjsp.hhxaf.cc.cd
+  type: trojan
 - name: 727|🇨🇭 瑞士1
   password: LCXzMd9rngX_38o4mcgwZ6SF
   port: 443
