@@ -594,26 +594,32 @@ proxies:
   server: 120.240.103.35
   type: ss
 - cipher: aes-256-gcm
-  country: 🇮🇱 IL
-  name: '306,378,435,537|🇸🇬SG-149.88.106.74-0603 #1'
+  country: 🇱 IL
+  name: '306,378,435,477,482,537|🇸🇬SG-149.88.106.74-0603 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
+  sub_tag: A001-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  country: 🇱 IL
-  name: 306,378,435,537,538|🇸🇬SG-149.88.107.74-0305 | 61.2...
+  country: 🇮🇱 IL
+  name: 306,378,435,477,482,537,538|🇸🇬SG-149.88.107.74-0305 | 61.2...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
+  sub_tag: A001-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   country: 🇱 IL
-  name: '306,378,435,537|🇸🇬SG-149.88.107.47-0605 #1'
+  name: '306,378,435,477,482,537|🇸🇬SG-149.88.107.47-0605 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
+  sub_tag: A001-260618
   type: ss
+  udp: true
 - name: 306,340,502,508,509,514,551,556,557,636|🇺🇸 美国 008
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
@@ -630,6 +636,32 @@ proxies:
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '306,494,514|🇨🇦 加拿大 | CAN #2 #2'
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27300
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '306,489,494,514|🇭🇰 香港 | HKG #6'
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27120
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  tls: true
+  type: trojan
+  udp: true
+- name: '306,489,494,514|🇰🇷 韩国 | KOR #1 #2'
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  tls: true
   type: trojan
   udp: true
 - name: '321,322,323|tg群组: https://t.me/tjiajc1 #3'
@@ -675,29 +707,37 @@ proxies:
   skip-cert-verify: true
   type: trojan
 - cipher: rc4-md5
-  name: 356|🇸🇬2 |  4.2MB/s
+  name: '356,477,482|🇬SG_90|442KB/s|A004-260618 [7c... #1'
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.45
+  sub_tag: A004-260618
   type: ss
+  udp: true
 - cipher: rc4-md5
-  name: 356|🇸🇬3 |  4.3MB/s
+  name: '356,477,482|🇬SG_1|426KB/s|M003-260806 [b5c... #1'
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 128.199.172.224
+  sub_tag: M003-260806
   type: ss
+  udp: true
 - cipher: rc4-md5
-  name: 356|🇸🇬4 |  5.3MB/s
+  name: '356,477,482|🇬SG_49|412KB/s|A004-260618 [43... #1'
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.4
+  sub_tag: A004-260618
   type: ss
+  udp: true
 - cipher: rc4-md5
-  name: 356|🇸🇬5 |  4.5MB/s
+  name: '356,477,482|🇸🇬SG_59|450KB/s|B007-260618 [0... #1'
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 68.183.227.236
+  sub_tag: B007-260618
   type: ss
+  udp: true
 - cipher: aes-256-cfb
   name: '362,363|145|VIP-HK, New Territories | ... #3'
   password: amazonskr05
@@ -2290,19 +2330,23 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,536,537,636|🇨🇳 中国 077
+  name: 378,453,456,477,482,494,508,509,536,537,636|🇨🇳 中国 077
   network: ws
+  packet-encoding: xudp
   port: '54327'
   server: 8.222.172.146
   servername: ''
   skip-cert-verify: false
+  sub_tag: M003-260806
   tls: false
   type: vmess
+  udp: true
   uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
   ws-opts:
     headers:
       Host: 8.222.172.146
     path: /pages
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 378,508,509,537,636|🇮🇳 印度 009
@@ -2700,7 +2744,7 @@ proxies:
   type: ss
 - alterId: 64
   cipher: auto
-  name: '378,536,537|🇸🇬SG-159.223.94.156-5771 #1'
+  name: '378,494,536,537|🇸🇬SG-159.223.94.156-5771 #1'
   network: ws
   port: 80
   server: 159.223.94.156
@@ -2713,11 +2757,13 @@ proxies:
     path: /anti13.zingfast.vn
 - cipher: aes-256-gcm
   country: 🇱 IL
-  name: '378,435,537|🇬SG-149.88.106.73-5874 #1'
+  name: '378,435,477,482,537|🇬SG-149.88.106.73-5874 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
+  sub_tag: B007-260618
   type: ss
+  udp: true
 - country: 🇺RU
   name: '378,435,436,536,537|🇸🇬SG-81.28.13.92-5924 #1'
   password: IQ68037294
@@ -2726,14 +2772,12 @@ proxies:
   skip-cert-verify: false
   type: trojan
   udp: true
-- country: 🇬SG
-  name: '378,435,436,536,537|🇸SG-91.243.81.78-5927 #1'
+- name: '378,536,537|🇸SG-91.243.81.78-5927 #1'
   password: IQ68037294
   port: 443
   server: endless-kiwi.rooster465.autos
   skip-cert-verify: false
   type: trojan
-  udp: true
 - cipher: aes-256-gcm
   name: '378,537|SG-139.99.68.21-6467 #1'
   password: zDNVedRFPQexG9v
@@ -3099,229 +3143,1454 @@ proxies:
   server: 103.172.116.79
   type: ss
 - cipher: aes-256-gcm
-  country: ' SG'
-  name: 435|🇸 SG_157
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.1.127
-  type: ss
-- cipher: aes-256-gcm
   country: 🇬 SG
-  name: 435|🇬 SG_158
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.132.94
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_160
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.10.204
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_163
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.3.160
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_164
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.131.30
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_169
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.9.41
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇬 SG
-  name: 435|🇸🇬 SG_170
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.196.11
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_171
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.197.190
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇬 SG
-  name: 435|🇸🇬 SG_172
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.253.213
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_173
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.129.80
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇬 SG
-  name: 435|🇸🇬 SG_174
+  name: 435|🇸🇬 SG_146
   password: '!!str 123456'
   port: 5555
   server: 8.209.222.150
   type: ss
 - cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_177
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.19.169
-  type: ss
-- cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_179
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.221.183
-  type: ss
-- cipher: aes-256-gcm
   country: 🇬 SG
-  name: 435|🇸🇬 SG_181
+  name: 435|🇸🇬 SG_147
   password: '!!str 123456'
   port: 5555
   server: 8.211.154.126
   type: ss
 - cipher: aes-256-gcm
-  country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_182
+  country: 🇬 SG
+  name: 435|🇸🇬 SG_148
   password: '!!str 123456'
   port: 5555
   server: 8.216.9.190
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_183
+  name: 435|🇸🇬 SG_149
   password: '!!str 123456'
   port: 5555
   server: 8.216.5.230
   type: ss
 - cipher: aes-256-gcm
-  country: 🇬 SG
-  name: 435|🇸🇬 SG_184
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_150
   password: '!!str 123456'
   port: 5555
   server: 8.216.8.176
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_185
+  name: 435|🇸🇬 SG_151
   password: '!!str 123456'
   port: 5555
   server: 8.209.236.2
   type: ss
 - cipher: aes-256-gcm
   country: 🇬 SG
-  name: 435|🇸🇬 SG_186
+  name: '435,477,482|🇵JP_133|736KB/s|B007-260618 [4... #1'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.16.98
+  server: 8.216.18.139
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇬 SG
+  name: 435|🇸🇬 SG_153
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.253.213
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_187
+  name: '435,477,482|🇵JP_99|71KB/s|B007-260618 [fcd... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.174.191
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇬 SG
+  name: '435,477,482|🇯🇵JP_82|764KB/s|B007-260618 [7... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.0.168
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_156
   password: '!!str 123456'
   port: 5555
   server: 8.216.4.158
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_189
+  name: 435|🇸🇬 SG_158
   password: '!!str 123456'
   port: 5555
   server: 8.216.15.55
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_190
+  name: 435|🇸🇬 SG_159
   password: '!!str 123456'
   port: 5555
-  server: 8.216.8.135
+  server: 8.216.7.248
   type: ss
 - cipher: aes-256-gcm
   country: 🇬 SG
-  name: 435|🇸🇬 SG_191
+  name: '435,477,482|🇯🇵JP_135|93KB/s|B007-260618 [7... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.8.135
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇬 SG
+  name: 435|🇸🇬 SG_161
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.196.11
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_162
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.4.146
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_163
   password: '!!str 123456'
   port: 6666
   server: 8.216.17.86
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇬 SG_192
+  name: '435,477,482|🇵JP_27|102KB/s|B007-260618 [2e... #1'
   password: '!!str 123456'
   port: 5555
   server: 8.216.15.46
+  sub_tag: B007-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_193
+  name: '435,477,482|🇵JP_97|70KB/s|A004-260618 [87a... #1'
   password: '!!str 123456'
   port: 5555
   server: 8.216.9.15
+  sub_tag: A004-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  country: 🇬 SG
-  name: 435|🇸🇬 SG_194
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_166
   password: '!!str 123456'
   port: 5555
   server: 8.216.17.19
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_196
+  name: 435|🇸🇬 SG_168
   password: '!!str 123456'
   port: 5555
   server: 8.209.236.164
   type: ss
 - cipher: aes-256-gcm
   country: 🇬 SG
-  name: 435|🇸🇬 SG_197
+  name: 435|🇸🇬 SG_169
   password: '!!str 123456'
   port: 5555
   server: 8.216.18.173
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_198
+  name: '435,477,482|🇵JP_98|92KB/s|B006-260618 [a97... #1'
   password: '!!str 123456'
   port: 5555
   server: 8.216.3.83
+  sub_tag: B006-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_199
+  name: 435|🇸🇬 SG_171
   password: '!!str 123456'
   port: 5555
   server: 8.216.11.25
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_201
+  name: 435|🇸🇬 SG_174
   password: '!!str 123456'
   port: 5555
-  server: 8.216.18.139
+  server: 8.216.16.98
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇬 SG
+  name: 435|🇸🇬 SG_177
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.199.75
   type: ss
 - cipher: aes-256-gcm
   country: 🇸🇬 SG
-  name: 435|🇸🇬 SG_204
+  name: 435|🇸🇬 SG_178
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.9.142
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: '435,477,482|🇵JP_45|733KB/s|M003-260806 [06... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.9.41
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_180
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.221.183
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_181
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.249.205
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_184
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.198.176
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: '435,477,482|🇵JP_81|89KB/s|B007-260618 [76d... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.132.94
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_192
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.10.204
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_193
   password: '!!str 123456'
   port: 5555
   server: 8.211.128.146
   type: ss
+- cipher: aes-256-gcm
+  country: 🇬 SG
+  name: '435,477,482|🇵JP_134|99KB/s|B007-260618 [c7... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.19.169
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_198
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.3.160
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_199
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.131.30
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_200
+  password: '!!str 123456'
+  port: 5555
+  server: 8.211.129.80
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_201
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.1.127
+  type: ss
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: '435,477,482|🇵JP_34|92KB/s|A004-260618 [21f... #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.197.190
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  country: 🇸🇬 SG
+  name: 435|🇸🇬 SG_203
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.8.185
+  type: ss
+- client-fingerprint: chrome
+  country: 🇸🇬SG
+  name: 435,436,489|D🔴🇩🇪hos[🤖💬🔮🎵]_dokng.com_cb3262...
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8669'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_178|452KB/s|A004-260618 [3... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.60
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8664'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7033'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8662'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8111'
+  network: raw
+  packet-encoding: xudp
+  port: 18000
+  server: 149.88.23.207
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_24|385KB/s|A004-260618 [83... #1'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_174|414KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8660'
+  network: tcp
+  packet-encoding: xudp
+  port: '11371'
+  server: 178.83.114.96
+  servername: 178.83.114.96
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_168|407KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8643'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_79|330KB/s|A004-260618 [39... #1'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8667'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8649'
+  network: tcp
+  packet-encoding: xudp
+  port: '1270'
+  server: 178.83.114.62
+  servername: 178.83.114.62
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8668'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8652'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8663'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8658'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8657'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_96|421KB/s|A004-260618 [8... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 149.88.107.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #8182'
+  network: tcp
+  port: '11371'
+  server: 155.117.141.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 453,456,477,482,494,508,509,636|🇮🇱 以色列 001
+  network: tcp
+  packet-encoding: xudp
+  port: '18000'
+  server: 149.88.23.202
+  servername: 149.88.23.202
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7028'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #9515'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 217.119.143.10
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_163|438KB/s|A004-260618 [2... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_179|435KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 453,456,477,482,494,580|🇸🇬SG_16|806KB/s|A004-260618 01
+  network: tcp
+  password: sshs8_6481354771
+  port: 2087
+  server: 86.38.247.109
+  skip-cert-verify: true
+  sni: ul-singapore1.09vpn.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: ?telegram---planb_net---planb_net---planb_net---planb_net
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8185'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 155.117.141.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 453,456,477,482,494,508,509,636|🇮🇱 以色列 002
+  network: tcp
+  packet-encoding: xudp
+  port: '18000'
+  server: 149.88.23.207
+  servername: 149.88.23.207
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8245'
+  network: tcp
+  packet-encoding: xudp
+  port: '11371'
+  server: 158.173.246.98
+  servername: 158.173.246.98
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_147|424KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8670'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_177|442KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 147.136.86.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8656'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_150|445KB/s|A004-260618 [2... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 217.119.143.10
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7037'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #85'
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: false
+  sni: faithful-lemming.otter826.click
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8246'
+  network: tcp
+  packet-encoding: xudp
+  port: '11371'
+  server: 158.173.247.130
+  servername: 158.173.247.130
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_175|452KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_143|432KB/s|A004-260618 [5... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8645'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #10536'
+  network: ws
+  port: 54327
+  server: 8.222.172.146
+  tls: false
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: ''
+    path: /pages
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_25|386KB/s|A004-260618 [75... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8665'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_145|444KB/s|A004-260618 [d... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8655'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7025'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_181|433KB/s|A004-260618 [8... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8647'
+  network: tcp
+  packet-encoding: xudp
+  port: '11371'
+  server: 178.83.114.60
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_7|457KB/s|A004-260618 [03... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 18000
+  server: 149.88.23.202
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_156|417KB/s|A004-260618 [8... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #5674'
+  network: raw
+  packet-encoding: xudp
+  port: '11371'
+  server: 178.83.114.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8247'
+  network: tcp
+  packet-encoding: xudp
+  port: 46236
+  server: 158.178.239.36
+  servername: null
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7018'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #10746'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 87.229.48.6
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8059'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 147.136.86.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7016'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8666'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #5678'
+  network: raw
+  packet-encoding: xudp
+  port: '1270'
+  server: 178.83.114.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8248'
+  network: tcp
+  packet-encoding: xudp
+  port: 63360
+  server: 158.178.239.36
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: B006-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8058'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 147.136.86.6
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_208|477KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 46236
+  server: 158.178.239.36
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 056cbc6a-8a51-4d1d-b825-555f4a269f64
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8094'
+  network: tcp
+  packet-encoding: xudp
+  port: '1270'
+  server: 149.88.107.51
+  servername: 149.88.107.51
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7026'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8651'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇬SG_172|339KB/s|A004-260618 [8... #1'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.35
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8650'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7036'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_176|458KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,477,482|🇸🇬SG_182|451KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 87.229.48.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #7019'
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '456,477,482|🇸🇬SG_151|397KB/s|A004-260618 [... #2'
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8646'
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #9259'
+  network: tcp
+  packet-encoding: xudp
+  port: 10086
+  server: 195.133.135.238
+  servername: ''
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #8654'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 178.83.114.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #5676'
+  network: raw
+  packet-encoding: xudp
+  port: '1270'
+  server: 178.83.114.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - name: '460|新加坡_新加坡 #4'
   network: ws
   password: NISHIKUITAN222
@@ -3621,37 +4890,70 @@ proxies:
   skip-cert-verify: true
   sni: ''
   type: trojan
+- cipher: rc4-md5
+  name: '477,482|🇸🇬SG_110|393KB/s|A004-260618 [... #1'
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.132
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '477,482|🇬SG_195|508KB/s|F003-260618 [3... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.9
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: '477,482|🇬SG_87|448KB/s|A004-260618 [38... #1'
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.122
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '477,482|🇬SG_196|481KB/s|F003-260618 [4... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 155.117.141.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: '477,482|🇸🇬SG_47|433KB/s|A004-260618 [7... #1'
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.240
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: '477,482|🇬SG_48|417KB/s|A004-260618 [9f... #1'
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.73
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '477,482|🇬SG_142|480KB/s|A004-260618 [c... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.247.130
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 489|U⚪🏳️ukn[🔮🧩🎮✈️]_dokng.com_886d9...
+  name: '477,482|🇬SG_130|76KB/s|A001-260618 [cf... #1'
   password: 4b6bc6ca5a8dc860
   port: 18888
   server: 43.160.157.206
-  skip-cert-verify: false
-  tls: false
+  sub_tag: A001-260618
   type: ss
   udp: true
-  x-toolall-mihomo: true
-- cipher: chacha20-ietf-poly1305
-  name: 489|C🟠🇸🇬hos[🤖💬🔮🧩]_dokng.com_d56e2c...
-  password: 4b6bc6ca5a8dc860
-  port: 18888
-  server: 43.160.158.197
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 508,509,580,636|🇸🇬 新加坡 012
-  network: tcp
-  port: '47630'
-  server: 43.228.126.187
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 9e5c6ebf-35f9-49a3-9f12-cba2b7cdbccb
 - cipher: aes-256-cfb
   name: '513,517|1|_SG_ #1'
   password: amazonskr05
@@ -4077,13 +5379,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 070f662b-3c75-4e7f-8381-287d6d8f45b2
-- name: 580|🇸🇬SG_16|806KB/s|A004-260618 01
-  network: tcp
-  password: sshs8_6481354771
-  port: 2087
-  server: 86.38.247.109
-  sni: ul-singapore1.09vpn.com
-  type: trojan
 - name: 580|🇸🇬SG_94|499KB/s|A004-260618 01
   network: raw
   password: skynet

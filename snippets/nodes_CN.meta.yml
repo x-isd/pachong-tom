@@ -1,15 +1,6 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,551|🇬🇧[www.v2nodes.com] vless-GB-1... #9'
-  port: 5457
-  server: 08027.sdwan.digitaldashcloud.com
-  servername: api.adidas.com
-  tls: true
-  type: vless
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '362,363|297,393|0|🌀7-CN |  6.0MB/s |  ... #1'
   network: tcp
   port: 28680
@@ -1342,14 +1333,17 @@ proxies:
   port: 870
   server: 183.240.222.15
   type: ss
-- country: CN
-  name: 435,436|🇨🇳CN_08
-  password: 736cd94d-7b94-3e44-8106-3419f64eaf09
-  port: 3462
-  server: a12.taipeicitygovernment.org.ua
-  skip-cert-verify: true
-  type: trojan
-  udp: true
+- alterId: 0
+  cipher: auto
+  name: '453,456,478,483|_CN_国_IPV4 #1'
+  network: ws
+  port: 10086
+  server: 39.108.113.127
+  tls: false
+  type: vmess
+  uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
+  ws-opts:
+    path: /
 - alterId: 64
   cipher: auto
   name: '462|中国_广州市 #1'
@@ -1401,7 +1395,7 @@ proxies:
     path: /path/153428133302
 - alterId: 0
   cipher: auto
-  name: '465,508,509,513,517,525,636|其他 080 #2'
+  name: '465,494,508,509,513,517,525,636|其他 080 #2'
   network: ws
   port: '20401'
   server: data-us-v1.shwjfkw.cn
@@ -1414,81 +1408,6 @@ proxies:
     headers:
       Host: data-us-v1.shwjfkw.cn
     path: /debian
-- alterId: 0
-  cipher: auto
-  name: '478,483|_CN_国_IPV4 #1'
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  tls: false
-  type: vmess
-  uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  delay: 191
-  name: 489|D🔴🇨🇳hos_dokng.com_0dbed526
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  type: vmess
-  udp: true
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 489|A🟢🇨🇳res[🐙]_dokng.com_a27ce583
-  port: 22222
-  server: guangzhou.ednovas.life
-  type: vmess
-  uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-- alterId: 0
-  cipher: auto
-  name: 489|D🔴🇨🇳hos[🐙]_dokng.com_d9f3df9e
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  delay: 198
-  name: 489|D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  type: vmess
-  udp: true
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 489|D🔴🇨🇳hos_dokng.com_194ca714
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  country: 🇨🇳CN
-  delay: 416
-  h2-opts: {}
-  http-opts: {}
-  name: 489,528|中国 - 北京 - 1
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  skip-cert-verify: true
-  type: vmess
-  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-  ws-opts:
-    path: /
 - client-fingerprint: chrome
   name: '508,509|中国 004 #1'
   network: ws
@@ -1582,55 +1501,6 @@ proxies:
     headers:
       Host: notls.lukongtou.eu.org
     path: telegram-wangcai2🇨🇳
-- name: '508,509|中国 015 #1'
-  network: tcp
-  port: 10000
-  server: 180.178.60.253
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 431fe973-a43a-4fac-bf83-2a772e0d0625
-- name: 508,509,580|🇫🇷FR_1701|286KB/s|C002-260622 ...
-  network: ws
-  port: 8880
-  server: 154.197.64.30
-  servername: vms.lifetime36.workers.dev
-  skip-cert-verify: false
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime36.workers.dev
-    path: /
-- name: '508,509|中国 017 #1'
-  network: ws
-  port: 8880
-  server: 154.197.75.40
-  servername: vms.lifetime37.workers.dev
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-  ws-opts:
-    headers:
-      Host: vms.lifetime37.workers.dev
-- name: '508,509|中国 018 #1'
-  network: xhttp
-  port: 1014
-  server: 01--ir.napsternetx.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 72006378-a103-47e2-b464-9adeb4b34818
 - name: '508,509|中国 019 #1'
   network: xhttp
   port: 5010
@@ -1641,26 +1511,6 @@ proxies:
   type: vless
   udp: true
   uuid: 7fc66585-96b6-4389-9d39-2ed470eb18dc
-- name: '508,509|中国 020 #1'
-  network: xhttp
-  port: 999
-  server: 04--gr.napsternetx.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
-- name: '508,509|中国 021 #1'
-  network: xhttp
-  port: 1008
-  server: dubai.napsternetx.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
 - name: '508,509|中国 022 #1'
   network: xhttp
   port: 2086
@@ -1671,26 +1521,6 @@ proxies:
   type: vless
   udp: true
   uuid: cbc5c74f-95f8-4c52-835c-c6e3429cb9f4
-- name: '508,509|中国 023 #1'
-  network: tcp
-  port: 9090
-  server: 62.60.223.109
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d9f4bcb7-d0cf-49e9-9009-f275852df5ee
-- name: '508,509|中国 024 #1'
-  network: xhttp
-  port: 1007
-  server: 01-grnet.napsternetx.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9e5e3e4-13e3-48a4-81ca-712d8d6420a3
 - alterId: 0
   cipher: auto
   name: 508,509,636|🇨🇳 中国 080
@@ -1739,16 +1569,7 @@ proxies:
   type: ss
 - alterId: 64
   cipher: auto
-  name: '513,517|3,17|🇨🇳_CN_中国 #1 #1'
-  network: tcp
-  port: 54882
-  server: 183.240.235.162
-  tls: false
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-- alterId: 64
-  cipher: auto
-  name: 522|🇳_CN_中国
+  name: '522,548|🇨🇳_CN_中国 #1'
   port: 50002
   server: 112.132.215.108
   skip-cert-verify: true
@@ -1756,6 +1577,21 @@ proxies:
   type: vmess
   udp: true
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+- alterId: 0
+  cipher: auto
+  country: 🇨🇳CN
+  delay: 416
+  h2-opts: {}
+  http-opts: {}
+  name: 528|中国 - 北京 - 1
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  skip-cert-verify: true
+  type: vmess
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  ws-opts:
+    path: /
 - name: 535|🇨🇳CN-183.56.247.206-000
   password: f441a2b0-31ef-490d-bd91-9b1cd960f4ce
   port: 29482
