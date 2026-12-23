@@ -1,56 +1,36 @@
 proxies:
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: '340,453,456,502,514,551|🏳[www.v2nodes.com] vless- #2 #3'
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '340,502,551|🇸🇪 瑞典 | SWE #1 #3'
-  port: 443
-  server: vpnosiris-id-3.avngshop.ir
-  servername: office.net
-  tls: true
-  type: vless
-  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
-- alterId: 0
-  cipher: auto
-  name: '340,502,551|🇸🇪 瑞典 | SWE #2 #3'
-  network: tcp
-  port: 1270
-  server: 62.93.166.174
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  name: '340,502,551|🇸🇪 瑞典 | SWE #3 #3'
-  port: 443
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '340,438,502,551|🇸🇪 瑞典 | SWE #4 #2'
+  name: 340,502,514,551,566|🇸🇪 瑞典 | SWE 3
   network: tcp
+  packet-encoding: xudp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.52
+  server: 151.247.88.34
   servername: cloudflare.com
   tls: true
   type: vless
+  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '340,502,514,551|🇸🇪 瑞典 | SWE #2 #3'
+  network: tcp
+  port: 11371
+  server: 45.159.13.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '340,502,514,551|🇸🇪 瑞典 | SWE #3 #3'
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - alterId: 0
   cipher: auto
   name: '362,363|🇸🇪 SE 057 |  20.8MB/s #1'
@@ -82,9 +62,9 @@ proxies:
   type: ss
 - alterId: 64
   cipher: auto
-  name: 378,508,509,536,537,636|🇸🇪 瑞典 009
+  name: '378,508,509,536,537|SE-37.120.209.126-1457 #1'
   network: ws
-  port: '31002'
+  port: 31002
   server: 37.120.209.126
   servername: ''
   skip-cert-verify: false
@@ -214,45 +194,6 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '438,453|AE阿拉伯(mibei77.com 米贝节点分享) #2'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.7
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 438,456|🇸🇪SE_1|456KB/s|B007-260618 [2b...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.155
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: edge
-  flow: xtls-rprx-vision
-  name: 438,456|🇸🇪SE_4|446KB/s|A004-260618 [09...
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 62.93.166.168
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   name: '453,456,580|🇸🇪瑞典丨yoyapai.com #2'
   network: ws
@@ -347,6 +288,19 @@ proxies:
   tls: false
   type: vless
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: 456|🇸🇪SE_4|446KB/s|A004-260618 [09...
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.168
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: firefox
   name: 456|🇸🇪SE_7|427KB/s|M003-260806 [0c...
   network: tcp
@@ -378,6 +332,19 @@ proxies:
   sni: 48.102.166.185
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 456|🇸🇪SE_1|456KB/s|B007-260618 [2b...
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 62.93.166.155
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: 456|🇸🇪SE_36|450KB/s|B007-260618 [2...
@@ -458,11 +425,12 @@ proxies:
   uuid: 08c66d85-3958-48f7-9292-b09585e21774
 - alterId: 0
   cipher: auto
-  name: 456|🇸🇪SE_10|458KB/s|A004-260618 [6...
+  name: 456,574|未知44
   network: tcp
   port: 1270
   server: 62.93.166.184
   servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -602,57 +570,52 @@ proxies:
     path: /download?ed=2560
 - alterId: 0
   cipher: auto
-  name: 508,509,636|🇸🇪 瑞典 007
+  name: '508,509|瑞典 007 #1'
   network: tcp
-  port: '35500'
+  port: 35500
   server: 148.135.184.84
   skip-cert-verify: true
-  tls: false
   type: vmess
   uuid: 744847f4-8549-4bab-a8e4-6b410d271c16
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 514,566|🇸🇪 瑞典 | SWE
-  network: tcp
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.88.34
-  servername: cloudflare.com
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+  name: 566|🇸🇪 瑞典 | SWE
+  network: xhttp
+  port: 443
+  server: vpnosiris-id-3.avngshop.ir
+  servername: office.net
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: '514,568|🇸🇪 瑞典 | SWE #5'
-  network: tcp
-  port: '11371'
-  server: 45.159.13.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '514,566,568|🇸🇪 瑞典 | SWE #6'
-  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
+  uuid: 9008de31-e247-6e77-b540-0adbcffcc3a4
+  xhttp-opts:
+    host: ulvazoren.global.ssl.fastly.net
+    mode: auto
+    path: /
+    sc-max-each-post-bytes: 32768
+    sc-min-posts-interval-ms: 5
+    x-padding-bytes: 32-256
 - alterId: 0
   cipher: auto
   name: '566|🇸🇪 瑞典 | SWE 2 #4'
   port: 11371
-  server: 45.159.13.15
+  server: 151.247.88.15
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '568|🇸🇪 瑞典 | SWE #4'
+  network: tcp
+  port: '11371'
+  server: 151.247.88.15
+  tls: true
+  type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   name: 580|🇸🇪SE_1|803KB/s|M003-260806 01
