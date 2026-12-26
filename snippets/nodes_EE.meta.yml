@@ -1,4 +1,48 @@
 proxies:
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '340,494,502,514,551|🇪🇪 爱沙尼亚 | EST #1 #3'
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+- client-fingerprint: firefox
+  name: 340,494,502,514,551,566|🇪🇪 爱沙尼亚 | EST 2
+  network: xhttp
+  port: 8443
+  server: 132.243.65.76
+  servername: ee2.relaysurf.icu
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: '%2Fconnect'
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 340,494,502,514,551,566|🇪🇪 爱沙尼亚 | EST
+  network: xhttp
+  port: 8443
+  server: 132.243.65.36
+  servername: ee1.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 372|🇪🇪 Estonia 1 TG:@nodpai
@@ -13,9 +57,15 @@ proxies:
   tls: true
   type: vless
   uuid: 8da3432a-d4da-4f43-801f-342cda5eae9f
+- cipher: aes-256-gcm
+  name: 378,537,538|EE-158.173.197.18-0518 | 59.91...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.197.18
+  type: ss
 - alterId: 0
   cipher: auto
-  name: '378,536,537|🇪EE-176.112.146.190-0861 #1'
+  name: '378,536,537|🇪EE-176.112.146.190-0843 #1'
   network: ws
   port: 80
   server: 176.112.146.190
@@ -26,34 +76,34 @@ proxies:
   uuid: f9247df4-02d5-4b31-acc5-4022652c5953
   ws-opts:
     path: /
-- name: '378,536,537|🇪EE-138.124.183.222-3344 #1'
+- name: '378,536,537|🇪EE-138.124.183.222-3343 #1'
   password: xxoo
   port: 443
   server: 138.124.183.222
   skip-cert-verify: false
   sni: 138.124.183.222
   type: trojan
-- name: '378,536,537|🇪EE-138.124.183.216-3741 #1'
+- name: '378,536,537|🇪EE-138.124.183.216-3740 #1'
   password: xxoo
   port: 443
   server: 138.124.183.216
   skip-cert-verify: false
   type: trojan
-- name: '378,536,537|🇪EE-138.124.183.226-3830 #1'
+- name: '378,536,537|🇪EE-138.124.183.226-3829 #1'
   password: xxoo
   port: 443
   server: 138.124.183.226
   skip-cert-verify: false
   type: trojan
 - cipher: aes-256-cfb
-  name: '378,537|🇪EE-37.252.5.234-5267 #1'
+  name: '378,537|🇪EE-37.252.5.234-5266 #1'
   password: f8f7aCzcPKbsF8p3
   port: 989
   server: 37.252.5.234
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '453|🇪🇪EE爱沙尼亚丨yoyapai.com #1'
+  name: '453,456|🇪🇪EE爱沙尼亚丨yoyapai.com #3'
   network: tcp
   port: 443
   reality-opts:
@@ -68,7 +118,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '453,580|🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.... #3'
+  name: '453,456,580|🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.... #4'
   network: tcp
   port: 443
   server: 138.124.100.128
@@ -318,7 +368,7 @@ proxies:
       Host: a.ssll.gay
     path: twitterfreecodessecurity%3Dtls
 - client-fingerprint: chrome
-  name: '472,473,474,489,502,717|NE【高速节点：https://vip.a3f.xyz】9 #1'
+  name: '472,473,474,489,502,507,717|NE【高速节点：https://vip.a3f.xyz】9 #1'
   network: tcp
   port: 443
   reality-opts:
@@ -354,7 +404,7 @@ proxies:
   - http/1.1
   client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '475,480|🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.... #2'
+  name: '475,480|🇪🇪 EE丨yoyapai.com爱沙尼亚丨yoyapai.... #3'
   port: 443
   server: 138.124.100.128
   servername: ee4.fast-connect-service.site
@@ -364,51 +414,51 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 514,566|🇪🇪 爱沙尼亚 | EST 3
-  network: xhttp
-  port: 8443
-  server: 132.243.65.36
-  servername: ee1.relayhub.icu
+- cipher: aes-256-gcm
+  name: '477,482|🇪EE_3|441KB/s|F003-260618 [0f4... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 5.253.176.70
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 477,482,580|🇮🇹IT_36|359KB/s|C002-260622 01
+  network: ws
+  packet-encoding: xudp
+  port: 444
+  server: 109.120.155.155
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 566|🇪🇪 爱沙尼亚 | EST
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
+  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
+  ws-opts:
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '477,482|EE_2|298KB/s|M003-260806 [d3cf... #1'
+  network: ws
+  packet-encoding: xudp
+  port: 444
+  server: 109.120.155.155
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-- client-fingerprint: firefox
-  name: 566|🇪🇪 爱沙尼亚 | EST 2
-  network: xhttp
-  port: 8443
-  server: 132.243.65.76
-  servername: ee2.relaysurf.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
+  uuid: c325206e-0f0c-4472-9d76-43e9b9b2ef63
+  ws-opts:
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - name: 580|🇪🇪EE_8|1.2MB/s|C002-260622 01
   network: tcp
   password: oiiaB38ywjEHCWRs_O_a_1113_Il_KeyyyHop_Bes1
@@ -419,7 +469,7 @@ proxies:
   type: trojan
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '580|🇪🇪EE爱沙尼亚丨yoyapai.com #2'
+  name: '580|🇪🇪EE爱沙尼亚丨yoyapai.com #4'
   network: tcp
   port: 2053
   reality-opts:
