@@ -19,7 +19,7 @@ proxies:
   type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,438,494,514|🇨🇭[www.v2nodes.com] vless-CH-1... #1'
+  name: '340,438,494,502,514,551|🇨🇭[www.v2nodes.com] vless-CH-1... #6'
   network: tcp
   port: 52014
   reality-opts:
@@ -32,17 +32,12 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 340,502,514,548,551,566|🇨🇭 瑞士 | CHE
-  network: tcp
+  name: '340,502,514,551|🇨🇭 瑞士 | CHE #1 #2'
   port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   server: 178.94.213.16
   servername: cloudflare.com
   tls: true
   type: vless
-  udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - cipher: aes-128-gcm
   name: '356,357|4 #4'
@@ -107,6 +102,20 @@ proxies:
   udp: true
   uuid: 7c317161-5cf8-4cbc-811a-d1297c41bb23
   xudp: true
+- cipher: aes-256-gcm
+  name: '378,477,482,537|🇨🇭CH-186.190.215.207-0513 #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.207
+  sub_tag: B004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '378,537|🇨🇭CH-79.127.184.75-0514 #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
+  type: ss
 - name: '378,536,537|CH-152.67.71.149-2703 #1'
   password: 8a03bc28-2a33-42c4-be59-30464dbb9954
   port: 18818
@@ -119,16 +128,32 @@ proxies:
   port: 443
   server: 156.146.62.160
   type: ss
-- name: '378,536,537|CH-208.69.78.33-5186 #1'
+- country: ZZ
+  name: '378,435,436,536,537|CH-208.69.78.33-5186 #1'
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 208.69.78.33
   skip-cert-verify: false
   type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1088'
+  network: xhttp
+  port: 8010
+  server: 143.246.202.102
+  servername: ch2.skskks.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  ws-opts:
+    headers:
+      Host: ch2.skskks.top
+    path: /xh
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1083'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1096'
   network: xhttp
   port: 8010
   server: ch3.skskks.top
@@ -143,7 +168,7 @@ proxies:
     path: '%2Fxh'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1707'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1739'
   network: tcp
   port: 52014
   reality-opts:
@@ -159,13 +184,13 @@ proxies:
       Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1789'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1822'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.209.52
+  server: 178.83.209.79
   servername: cloudflare.com
   tls: false
   type: vless
@@ -507,6 +532,15 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '502,514,551|🇨🇭[www.v2nodes.com] vless-CH-1... #5'
+  port: 52014
+  server: 82.153.233.70
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   name: 580|🇨🇭CH_2|654KB/s|B007-260618 01
   network: ws
