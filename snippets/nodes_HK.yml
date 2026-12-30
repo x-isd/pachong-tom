@@ -559,15 +559,14 @@ proxies:
     path: /stream?ed=2048
 - alterId: 0
   cipher: auto
-  name: '340,378,494,514,536,537,551,566,568|🇭🇰 香港 | HKG #4'
+  name: '340,378,494,502,514,536,537,551|🇭🇰 香港 | HKG #2 #3'
   network: ws
-  port: '80'
+  port: 80
   server: 47.86.198.75
   servername: ''
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: false
   type: vmess
-  udp: true
   uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   ws-opts:
     headers:
@@ -1347,13 +1346,11 @@ proxies:
     path: /dongtaiwang.com
 - cipher: aes-256-gcm
   country: ' IR'
-  name: '378,435,477,482,537|HK-151.247.44.9-0317 #1'
+  name: '378,435,537|HK-151.247.44.9-0317 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
-  sub_tag: A001-260618
   type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: '378,536,537|🇰HK-20.239.145.115-0864 #1'
@@ -1980,13 +1977,15 @@ proxies:
   ws-opts:
     path: /
 - cipher: chacha20-ietf
-  name: '378,537|🇰HK-103.149.182.79-5225 #1'
+  country: 🇰HK
+  name: '378,435,537|🇰HK-103.149.182.79-5225 #1'
   password: asd123456
   port: 8388
   server: 103.149.182.79
   type: ss
 - cipher: chacha20-ietf
-  name: '378,537|🇭🇰HK-103.149.182.158-5226 #1'
+  country: 🇰HK
+  name: '378,435,537|🇭🇰HK-103.149.182.158-5226 #1'
   password: asd123456
   port: 8388
   server: 103.149.182.158
@@ -2474,22 +2473,70 @@ proxies:
   skip-cert-verify: true
   sni: v1.littlexing.eu.org
   type: trojan
-- cipher: aes-256-gcm
-  name: '477,482|🇰HK_4|535KB/s|A004-260618 [550... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 87.83.171.18
-  sub_tag: A004-260618
+- cipher: chacha20-ietf-poly1305
+  name: 489|C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_c21ae2...
+  password: lengyue!
+  port: 8313
+  server: vpn.ruby-chatgpt.cn
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '477,482|HK_2|575KB/s|A004-260618 [f9a4... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.18
-  sub_tag: A004-260618
+  x-toolall-mihomo: true
+- cipher: chacha20-ietf-poly1305
+  name: 489|C🟠🇭🇰hos[🔮🧩📺🎵]_dokng.com_410576...
+  password: FZh5icSzB5JbuesNccpBP7LL
+  port: 8388
+  server: vpn.ruby-chatgpt.cn
   type: ss
   udp: true
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 489|C🟠🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_25a67...
+  network: ws
+  port: 16632
+  server: t6c4u.xiaoyan.io
+  type: vmess
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  ws-opts:
+    headers:
+      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 489|C🟠🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_d76d5...
+  network: ws
+  port: 16632
+  server: u11ou.xiaoyan.io
+  type: vmess
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  ws-opts:
+    headers:
+      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 489|D🔴🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_ec880...
+  network: ws
+  port: 16622
+  server: u11ou.xiaoyan.io
+  type: vmess
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  ws-opts:
+    headers:
+      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 489|D🔴🇭🇰hos[🔮🧩🎵🎞️]_dokng.com_17130...
+  network: ws
+  port: 16622
+  server: t6c4u.xiaoyan.io
+  type: vmess
+  uuid: cd9fca8b-7bc9-4194-8aa3-bdc9366c9329
+  ws-opts:
+    headers:
+      host: 893337652dc54fdffbd025f33133e843.mobgslb.tbcache.com
+    path: /
 - client-fingerprint: chrome
   name: '513,517|15|🇭🇰 香港|@ripaojiedian #1'
   network: ws
@@ -2609,6 +2656,13 @@ proxies:
   server: 107.149.254.26
   skip-cert-verify: true
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 556|🇭🇰 香港|@ripaojiedian
+  password: '!!str 428873705822'
+  port: 30341
+  server: 34.150.88.71
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 558|0|🇭 01 | 1x HK
   password: 035ceef0-c949-4e4e-bcaa-aaaafb9d0549
