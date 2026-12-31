@@ -1,19 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '127,426|🇷🇺 NL_1|2.5MB/s|GPT⁺|YT-RU|NF|... #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: mk-fkkWvUHz2ubIOkr8kfDeglXowdCI3Z4OssjWIIwg
-    short-id: 2b145d99dc39e2cc
-  server: nl-1.rknzaebalyzhe.com
-  servername: nl-1.rknzaebalyzhe.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  uuid: 3c3c3969-b06a-43ff-ad1e-11621c542946
 - cipher: chacha20-ietf-poly1305
   name: 356|🇷🇺1 |  5.2MB/s
   password: 0zyDRZ1XmNXaaCAN7KEA8a
@@ -479,7 +464,7 @@ proxies:
   type: ss
 - alterId: 64
   cipher: auto
-  name: '378,536,537|🇺RU-171.22.134.12-8411 #1'
+  name: '378,494,536,537|🇺RU-171.22.134.12-8411 #1'
   network: ws
   port: 443
   server: 171.22.134.12
@@ -509,6 +494,21 @@ proxies:
   port: 444
   server: 146.185.198.44
   type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 426|🇷🇺 NL_1|2.5MB/s|GPT⁺|YT-RU|NF|...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mk-fkkWvUHz2ubIOkr8kfDeglXowdCI3Z4OssjWIIwg
+    short-id: 2b145d99dc39e2cc
+  server: nl-1.rknzaebalyzhe.com
+  servername: nl-1.rknzaebalyzhe.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  uuid: 3c3c3969-b06a-43ff-ad1e-11621c542946
 - client-fingerprint: chrome
   name: '453,580|🇷🇺俄羅斯丨yoyapai.com #1'
   network: ws
@@ -1494,58 +1494,49 @@ proxies:
   type: vless
   udp: true
   uuid: 88888888-8888-8888-8888-888888888888
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇷🇺 俄罗斯 007
-  network: tcp
-  port: '22324'
-  server: 5.188.190.252
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: 508,509,574,636|🇷🇺 俄罗斯 008
-  network: tcp
-  port: '22324'
-  server: 89.223.95.77
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇷🇺 俄罗斯 009
-  network: tcp
-  port: '1270'
-  server: 185.164.175.80
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇷🇺 俄罗斯 010
-  network: tcp
-  port: '1270'
-  server: 185.164.175.144
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '508,509|俄罗斯 011 #1'
-  network: tcp
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '494|🇷🇺 🔥Join+Telegram:@Farah_VPN🟣 #1'
+  network: ws
   port: 443
-  server: 81.163.22.114
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  server: cdn.dobrotogether.fun
+  servername: cdn.dobrotogether.fun
   skip-cert-verify: false
-  tfo: false
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  ws-opts:
+    headers:
+      Host: cdn.dobrotogether.fun
+    path: '%2Fsession-ws'
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: google.storage.v2.Storage
+  name: '494|🇷🇺 🔥Join+Telegram:@Farah_VPN🟣 #2'
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
+    short-id: 316d0a3751f3122d
+  server: api-07.maxcdn.lc
+  servername: api-07.maxcdn.lc
+  tls: false
+  type: vless
+  uuid: fea44a61-4341-40ec-9695-7e8af54f94b9
+- client-fingerprint: firefox
+  name: '508,509|俄罗斯 002 #1'
+  network: xhttp
+  port: 443
+  server: 185.72.146.239
+  servername: api-bl.data-media-social.org
   tls: true
   type: vless
   udp: true
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  xhttp-opts:
+    mode: auto
+    path: /data/d1a6ca
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 012 #1'
   network: ws
@@ -1579,16 +1570,6 @@ proxies:
     headers:
       Host: cdn.playremote.stream
     path: /session-ws
-- name: '508,509|俄罗斯 014 #1'
-  network: tcp
-  port: 13423
-  server: 31.15.16.154
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4a6013ef-36ed-4db7-9fde-f9a4f3171acf
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 015 #1'
   network: grpc
@@ -1601,16 +1582,6 @@ proxies:
   type: vless
   udp: true
   uuid: 5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84
-- name: '508,509|白俄罗斯 001 #1'
-  network: xhttp
-  port: 8080
-  server: 185.66.68.201
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 669b15b9-a618-47a6-ab0b-6210767ba6fd
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 016 #1'
   network: grpc
@@ -1633,31 +1604,6 @@ proxies:
   type: vless
   udp: true
   uuid: 6ba9547a-855b-4f37-932a-91b965ddb224
-- flow: xtls-rprx-vision
-  name: '508,509|俄罗斯 018 #1'
-  network: tcp
-  port: 8443
-  server: 92.63.189.39
-  servername: avelon.onl
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7aa77858-f235-0003-9434-7ab060848b17
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '508,509|俄罗斯 019 #1'
-  network: tcp
-  port: 8506
-  server: 188.130.139.13
-  servername: figuno.karzino-connected.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 020 #1'
   network: tcp
@@ -1670,16 +1616,6 @@ proxies:
   type: vless
   udp: true
   uuid: a154bc5a-9d52-4dc1-8df3-791913b13130
-- name: '508,509|俄罗斯 021 #1'
-  network: tcp
-  port: 443
-  server: 89.208.113.16
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: adce7c2a-3191-49ae-b61c-9b8258ea1b0e
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 022 #1'
   network: xhttp
@@ -1692,16 +1628,6 @@ proxies:
   type: vless
   udp: true
   uuid: b229d38c-35ec-4a0b-9c86-8fceba243d6c
-- name: '508,509|俄罗斯 023 #1'
-  network: tcp
-  port: 8080
-  server: 31.15.17.161
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b3ee68a7-2685-4cb1-b178-ae8dde77988a
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 024 #1'
   network: grpc
@@ -1714,39 +1640,6 @@ proxies:
   type: vless
   udp: true
   uuid: ba034b42-0ccb-4bbe-a89d-52c9e1460675
-- name: '508,509|俄罗斯 025 #1'
-  network: tcp
-  port: 443
-  server: 109.120.177.84
-  servername: decdn7.suio.me
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba9ddd0d-5ffd-4d40-b76d-df32ecb092a1
-- name: '508,509|俄罗斯 026 #1'
-  network: tcp
-  port: 443
-  server: 95.182.114.74
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: d5948eae-ef1b-45e4-81aa-d27076b56530
-- client-fingerprint: chrome
-  name: '508,509|俄罗斯 027 #1'
-  network: tcp
-  port: 3389
-  server: desktop.coremarketing.ir
-  servername: desktop.coremarketing.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e708492a-328c-422d-b925-cc8a75c07a4f
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '508,509|俄罗斯 028 #1'
@@ -1776,31 +1669,6 @@ proxies:
     headers:
       Host: st3b6e5.rumedia-cdn.com
     path: /cdn/v3/live
-- name: '508,509|俄罗斯 030 #1'
-  network: tcp
-  port: 42542
-  server: sv4.nonpath.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: fcbfb2a6-efa9-4d48-953b-f9bb9c4bd097
-- name: '508,509|俄罗斯 031 #1'
-  network: ws
-  port: 443
-  server: 91.210.169.181
-  servername: wstg.datasynctrue.online
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: ff0b6ba8-bed0-4c4d-bbc9-23af47582615
-  ws-opts:
-    headers:
-      Host: wstg.datasynctrue.online
-    path: /api/connect
 - client-fingerprint: chrome
   name: '508,509|俄罗斯 032 #1'
   network: ws

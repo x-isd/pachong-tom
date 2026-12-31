@@ -61,7 +61,7 @@ proxies:
   type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #12'
+  name: '340,494,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #12'
   port: 34038
   server: prem-n1.go-cdn.dev
   servername: prem.pythoncdn.com
@@ -71,8 +71,12 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
 - client-fingerprint: chrome
   flow: xtls-rprx-vision-udp443
-  name: '340,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #13'
+  name: '340,494,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #13'
+  network: tcp
   port: 443
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
   server: 161.97.160.224
   servername: passport.yandex.ru
   tls: true
@@ -80,7 +84,7 @@ proxies:
   uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '340,438,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #14'
+  name: '340,438,494,502,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #14'
   network: tcp
   port: 23576
   reality-opts:
@@ -88,10 +92,14 @@ proxies:
     short-id: '01'
   server: 62.210.91.10
   servername: fuck.rkn
+  skip-cert-verify: false
   tls: true
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: '340,502,508,509,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #15'
+  ws-opts:
+    headers:
+      Host: /?Telegram—PLANB_NET—PLANB_NET—PLANB_NET—PLANB_NET
+- name: '340,494,502,508,509,514,551|🇫🇷[www.v2nodes.com] vless-FR-1... #15'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -106,7 +114,7 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: 340,514,566|🇫🇷 法国 | FRA 2
+  name: 340,438,502,514,551,566|🇫🇷 法国 | FRA 2
   network: xhttp
   port: 8443
   server: drdrqex.omegagr.online
@@ -115,6 +123,10 @@ proxies:
   type: vless
   udp: true
   uuid: 2a7a9fe2-6cb0-4b64-9700-e8bcc557a88e
+  ws-opts:
+    headers:
+      Host: drdrqex.omegagr.online
+    path: '%2Forbit%2F23eeb53b95f6d87647c427f667c60530'
   xhttp-opts:
     host: drdrqex.omegagr.online
     mode: stream-up
@@ -807,10 +819,11 @@ proxies:
   uuid: 11ae0edd-2f63-4495-8683-037abbda9986
 - alterId: 0
   cipher: auto
-  name: 378,508,509,537,636|🇧🇪 比利时 025
+  name: 378,494,508,509,537,636|🇧🇪 比利时 025
   network: ws
   port: '80'
   server: 57.128.164.21
+  servername: ''
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -821,10 +834,11 @@ proxies:
     path: /d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560
 - alterId: 0
   cipher: auto
-  name: 378,508,509,537,636|🇺🇸 美国 509
+  name: 378,494,508,509,537,636|🇺🇸 美国 509
   network: ws
   port: '80'
   server: 54.37.131.126
+  servername: ''
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -835,10 +849,11 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 378,508,509,537,636|🇫🇷 法国 013
+  name: 378,494,508,509,537,636|🇫🇷 法国 013
   network: ws
   port: '80'
   server: 145.239.55.210
+  servername: ''
   skip-cert-verify: false
   tls: false
   type: vmess
@@ -1314,7 +1329,7 @@ proxies:
   type: trojan
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 438,580|🇫🇷FR_616|2.3MB/s|T001-260618 0...
+  name: 438,494,580|🇫🇷FR_616|2.3MB/s|T001-260618 0...
   network: tcp
   port: 23576
   reality-opts:
@@ -1325,28 +1340,49 @@ proxies:
   tls: false
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  ws-opts:
+    headers:
+      Host: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '438|🇫🇷FR_9|1.7MB/s | 福利姬: https://...'
+  network: xhttp
+  port: 443
+  server: 90.98.8.117
+  servername: grok.com
+  tls: true
+  type: vless
+  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  ws-opts:
+    headers:
+      Host: jacqueline.global.ssl.fastly.net
+    path: '%2FTELEGRAM--ZEDMODEONVPN--ZEDMODEON--ZEDMODEONVPN--JOIN--ZEDMODEONVPN--ZEDMODEON-CHANNEL--ZEDMODEONVPNed%3D2048'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇫🇷FR_9|1.8MB/s | 福利姬: https://...'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1864'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 57.128.117.185
+  server: 178.93.91.16
   servername: cloudflare.com
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  ws-opts:
+    headers:
+      Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438|🇫🇷FR_10|1.9MB/s | 网盘搜宝: https:...'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1968'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 57.128.126.34
+  server: 79.127.169.139
   servername: cloudflare.com
   tls: false
   type: vless
@@ -1961,8 +1997,21 @@ proxies:
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
-  sni: bing.com
   type: hysteria
+  up: 11
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 489,566|🇫🇷 法国 | FRA 3
+  port: 24667
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  type: hysteria
+  udp: true
   up: 11
   x-toolall-mihomo: true
 - alpn:
@@ -1977,11 +2026,33 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
+- cipher: aes-256-gcm
+  name: 489|D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_6317d0...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.99
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: 55 Mbps
+  name: 489|D🔴🇫🇷hos[🤖💬🔮🎵]_dokng.com_a5983c...
+  port: 33221
+  protocol: udp
+  server: 62.210.70.191
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11 Mbps
+  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 489|D🔴🇫🇷hos[🤖💬🔮🎵]_dokng.com_b6b968...
+  name: 489|D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_b6b968...
   password: dongtaiwang.com
   port: 33221
   server: 62.210.70.191
@@ -1992,56 +2063,27 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇫🇷 法国 010
-  network: tcp
-  port: '1270'
-  server: 46.105.222.157
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇫🇷 法国 011
-  network: tcp
-  port: '11371'
-  server: 91.134.35.19
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 508,509,636|🇫🇷 法国 012
-  network: tcp
-  port: '11371'
-  server: 91.134.35.39
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 508,509,574,636|🇫🇷 法国 014
-  network: tcp
-  port: '26126'
-  server: 188.165.61.68
-  skip-cert-verify: true
+- name: '494|🇫🇷 🔥Join+Telegram:@Farah_VPN🟣 #6'
+  network: ws
+  port: 80
+  server: 152.228.162.19
   tls: false
-  type: vmess
-  uuid: b09b111e-f41c-4145-83c9-029027a5a745
-- alterId: 0
-  cipher: auto
-  name: 508,509,574,636|🇫🇷 法国 015
-  network: tcp
-  port: '2053'
-  server: fr.connfull.org
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 500e29aa-c40b-43e1-905c-e6e7ac4a5b83
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  ws-opts:
+    path: '%2Fvless%2F'
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '494|🇫🇷 🔥Join+Telegram:@Farah_VPN🟣 #7'
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 167.17.64.245
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   name: '508,509|法国 016 #1'
   network: xhttp
@@ -2150,54 +2192,6 @@ proxies:
   udp: true
   uuid: 38bb2590-8ac2-4759-a38a-0e537b71a084
 - client-fingerprint: chrome
-  name: '508,509|法国 024 #1'
-  network: xhttp
-  port: 443
-  server: ipfaast1.kingmna.com
-  servername: office.net
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-- client-fingerprint: chrome
-  name: '508,509|法国 025 #1'
-  network: xhttp
-  port: 443
-  server: ipfaast2.kingmna.com
-  servername: office.net
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-- client-fingerprint: chrome
-  name: '508,509|法国 026 #1'
-  network: xhttp
-  port: 443
-  server: ipfaast3.kingmna.com
-  servername: office.net
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-- client-fingerprint: chrome
-  name: '508,509|法国 027 #1'
-  network: xhttp
-  port: 443
-  server: ipfaast5.kingmna.com
-  servername: office.net
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3921ead0-84a9-4ea6-8e1c-e15510bd67e5
-- client-fingerprint: chrome
   name: '508,509|法国 028 #1'
   network: xhttp
   port: 443
@@ -2209,21 +2203,6 @@ proxies:
   type: vless
   udp: true
   uuid: 3f1382ee-c2a4-5fb3-7632-0bcfa694e581
-- name: '508,509|法国 029 #1'
-  network: ws
-  port: 80
-  server: 163.172.214.188
-  servername: sc-thenetherlands1.09vpn.com
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  ws-opts:
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-    path: /vless/
 - name: '508,509|法国 030 #1'
   network: ws
   port: 80
@@ -2239,16 +2218,6 @@ proxies:
     headers:
       Host: SC-TheNetherlands1.09vpn.com
     path: /vless/
-- name: '508,509|法国 031 #1'
-  network: tcp
-  port: 37710
-  server: 136.244.112.46
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4283865b-7145-44d3-9855-96298c47424d
 - client-fingerprint: chrome
   flow: ''
   name: '508,509|法国 032 #1'
@@ -2299,161 +2268,6 @@ proxies:
   type: vless
   udp: true
   uuid: 4b013134-9a9d-4116-80f4-56356019b267
-- name: '508,509|法国 036 #1'
-  network: tcp
-  port: 39244
-  server: 192.248.182.183
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5fc7563b-552d-417f-9409-08ef92284599
-- name: '508,509|法国 037 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.164.134
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 038 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.164.43
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 039 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.165.172
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 040 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.166.68
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 041 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.167.188
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 042 #1'
-  network: grpc
-  port: 8880
-  server: 151.115.167.190
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 043 #1'
-  network: grpc
-  port: 8880
-  server: sca20.exodnsdir.xyz
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8dc7722c-2767-4eea-a28b-2f8daacc07e3
-- name: '508,509|法国 044 #1'
-  network: ws
-  port: 2087
-  server: 94.140.0.74
-  servername: aza002.vaslbash.site
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: dca945d2-6d9b-434f-8754-3626a6a75e21
-  ws-opts:
-    headers:
-      Host: aza002.vaslbash.site
-    path: /
-- name: '508,509|法国 045 #1'
-  network: tcp
-  port: 22222
-  server: 15.236.183.152
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 046 #1'
-  network: tcp
-  port: 22223
-  server: 15.237.102.10
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 047 #1'
-  network: tcp
-  port: 22223
-  server: 35.181.219.149
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 048 #1'
-  network: tcp
-  port: 22222
-  server: 35.181.253.252
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 049 #1'
-  network: tcp
-  port: 22223
-  server: 35.181.253.252
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-- name: '508,509|法国 050 #1'
-  network: tcp
-  port: 22224
-  server: 35.181.253.252
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
 - name: '508,509|法国 051 #1'
   network: tcp
   port: 22222
@@ -2511,19 +2325,6 @@ proxies:
   server: pop.b1c7d2ec-e636-4521-a9f7-abb10044e3a5.heima360.cc
   skip-cert-verify: false
   type: trojan
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 566|🇫🇷 法国 | FRA 3
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
 - alterId: 0
   cipher: auto
   name: '577|法国1 #4'
