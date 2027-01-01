@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 127|🇩🇪 DE_1|2.4MB/s|GPT⁺|YT-DE|NF|...
+  name: 127|DE_1|2.4MB/s|GPT⁺|YT-DE|NF|0%
   network: tcp
   port: 443
   reality-opts:
@@ -10,13 +10,12 @@ proxies:
   server: germany2.chickenkiller.com
   servername: germany2.chickenkiller.com
   skip-cert-verify: true
-  tfo: false
-  tls: true
+  tls: false
   type: vless
   uuid: d78c12c4-6927-40b8-8550-ed9be00334da
 - client-fingerprint: chrome
   flow: xtls-rprx-vision-udp443
-  name: '340,502,514,551|🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  name: '340,502,514,551|🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   port: 34038
   server: prem-n1.go-cdn.dev
   servername: prem.pythoncdn.com
@@ -26,7 +25,7 @@ proxies:
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 340,494,502,514,548,551,566|🇩🇪 德国 | DEU 2
+  name: '340,494,502,514,551|🇩🇪 德国 | DEU #2 #3'
   network: tcp
   port: 443
   reality-opts:
@@ -36,27 +35,28 @@ proxies:
   servername: starling.antiviruses.cc
   tls: true
   type: vless
-  udp: true
   uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
   ws-opts:
     headers:
       Host: starling.antiviruses.cc
 - client-fingerprint: chrome
-  name: 340,502,508,509,514,548,551,566|🇩🇪 德国 | DEU 5
+  name: '340,494,502,508,509,514,551|🇩🇪 德国 | DEU #5 #3'
   network: xhttp
-  packet-encoding: none
   port: 8443
   server: 84.21.189.167
   servername: de3.relaysurf.icu
+  skip-cert-verify: false
   tls: true
   type: vless
   udp: true
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: /connect
   xhttp-opts:
     mode: packet-up
     path: /connect
 - client-fingerprint: safari
-  name: 340,453,456,502,514,551,566|🇩🇪 德国 | DEU 6
+  name: '340,453,456,502,514,551|🇩🇪 德国 | DEU #6 #3'
   network: xhttp
   port: 8443
   reality-opts:
@@ -66,18 +66,12 @@ proxies:
   servername: cdn.study.golangwikito.cfd
   tls: true
   type: vless
-  udp: true
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   ws-opts:
     path: '%2F'
-  xhttp-opts:
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
 - alterId: 0
   cipher: auto
-  name: '340,494,502,508,509,514,551,568|🇩🇪 德国 | DEU #23'
+  name: 340,494,502,508,509,514,551,636|🇩🇪 德国 002
   network: tcp
   port: '443'
   server: 188.40.20.154
@@ -86,42 +80,28 @@ proxies:
   type: vmess
   uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - client-fingerprint: chrome
-  name: 340,502,514,551,566|🇩🇪 德国 | DEU 8
-  network: xhttp
+  name: '340,502,514,551|🇩🇪 德国 | DEU #8 #3'
   port: 8443
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
   server: r8.pythonmakemigreat.wiki
   servername: cdn.study.golangwikito.cfd
   tls: true
   type: vless
-  udp: true
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  xhttp-opts:
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 340,494,502,514,551,566|🇩🇪 德国 | DEU 10
-  network: tcp
+  name: '340,502,514,551|🇩🇪 德国 | DEU #10 #3'
   port: 443
-  reality-opts:
-    public-key: B-JchlqvX3kQ-08nQYXIaoeWogVWeKY_QGKFkigChBA
-    short-id: 0ed870f4132c246b
   server: 178.214.109.32
   servername: s4z21lap4a.mail.ru
   tls: true
   type: vless
-  udp: true
   uuid: 76e47424-5ecc-49ec-a257-b9ded7d6b214
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: firefox
   flow: ''
-  name: 340,494,502,514,551,566|🇩🇪 德国 | DEU 11
+  name: '340,494,502,514,551|🇩🇪 德国 | DEU #11 #3'
   network: xhttp
   port: 443
   server: img.lumenassets.top
@@ -129,39 +109,28 @@ proxies:
   skip-cert-verify: false
   tls: true
   type: vless
-  udp: true
   uuid: ce93f248-c943-497e-800d-670bdaf40366
   ws-opts:
-    path: /assets/e23e6cf04eeeefcc
-  xhttp-opts:
-    host: img.lumenassets.top
-    mode: auto
     path: /assets/e23e6cf04eeeefcc
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: 340,502,514,551,566|🇩🇪 德国 | DEU 13
-  network: xhttp
+  name: '340,502,514,551|🇩🇪 德国 | DEU #13 #3'
   port: 8443
   server: 31.77.248.237
   servername: fi1.relaysurf.icu
   tls: true
   type: vless
-  udp: true
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
       Host:
       - tgju.org
-    method: GET
     path:
     - /api/v1/stream
-  name: 340,494,502,508,509,514,548,551,566|🇩🇪 德国 | DEU 14
+  name: '340,494,502,508,509,514,548,551|🇩🇪 德国 | DEU #14 #3'
   network: http
   packet-encoding: none
   port: 80
@@ -175,7 +144,7 @@ proxies:
     headers:
       Host: tgju.org
 - client-fingerprint: safari
-  name: 340,453,456,502,514,551,566|🇩🇪 德国 | DEU 16
+  name: '340,453,456,502,514,551|🇩🇪 德国 | DEU #16 #3'
   network: xhttp
   port: 8443
   reality-opts:
@@ -184,26 +153,19 @@ proxies:
   servername: stream.study.golangwikito.cfd
   tls: true
   type: vless
-  udp: true
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   ws-opts:
     headers:
       Host: stream.study.golangwikito.cfd
     path: '%2F'
-  xhttp-opts:
-    host: stream.study.golangwikito.cfd
-    mode: packet-up
-    path: /
-    x-padding-bytes: 100-500
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
       Host:
       - tgju.org
-    method: GET
     path:
     - /api/v1/stream
-  name: 340,489,494,502,508,509,514,548,551,566|🇩🇪 德国 | DEU 19
+  name: '340,489,494,502,508,509,514,548,551|🇩🇪 德国 | DEU #19 #3'
   network: http
   packet-encoding: none
   port: 80
@@ -891,7 +853,7 @@ proxies:
 - cipher: chacha20-ietf-poly1305
   country: 🇳🇱NL
   delay: 712
-  name: 378,489,528,537,538,548,556,566|🇳🇱 荷兰 | NLD 6
+  name: 378,489,528,537,538,548,556|🇩🇪 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
   server: a-3f5364904830.cuivert.ir
@@ -900,7 +862,8 @@ proxies:
   udp: true
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.162-0218 | 114...
+  country: 🇺🇸US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.162-0218 | 114...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.162
@@ -908,7 +871,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.180-0268 | 109...
+  country: 🇺US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.180-0268 | 109...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.180
@@ -916,7 +880,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.243-0207 | 107...
+  country: 🇺US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.243-0207 | 107...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.243
@@ -924,7 +889,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-158.173.140.9-0234 | 65.9...
+  country: 🇩🇰DK
+  name: 378,435,477,482,537,538|🇩🇪DE-158.173.140.9-0234 | 65.9...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.140.9
@@ -932,7 +898,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.27-0276 | 65.1...
+  country: 🇮IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.27-0276 | 65.1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.27
@@ -940,7 +907,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.144-0313 | 65....
+  country: 🇮IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.144-0313 | 65....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.144
@@ -948,7 +916,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.117-0294 | 64....
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.117-0294 | 64....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.117
@@ -956,7 +925,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.99-0257 | 63.9...
+  country: 🇮🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.99-0257 | 63.9...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.99
@@ -964,7 +934,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.135-0255 | 62....
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.135-0255 | 62....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.135
@@ -972,7 +943,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.171-0223 | 62....
+  country: 🇮🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.171-0223 | 62....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.171
@@ -980,13 +952,15 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,537,538|🇩🇪DE-64.204.147.252-0209 | 62....
+  country: 🇸US
+  name: 378,435,537,538|🇩🇪DE-64.204.147.252-0209 | 62....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.252
   type: ss
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.207-0273 | 62....
+  country: 🇺US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.207-0273 | 62....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.207
@@ -994,7 +968,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.36-0237 | 62.2...
+  country: 🇮🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.36-0237 | 62.2...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.36
@@ -1010,7 +985,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.18-0264 | 61.9...
+  country: 🇮🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.18-0264 | 61.9...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.18
@@ -1018,7 +994,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.189-0345 | 61....
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.189-0345 | 61....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.189
@@ -1026,7 +1003,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.153-0260 | 61....
+  country: 🇸US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.153-0260 | 61....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.153
@@ -1034,7 +1012,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.234-0253 | 61....
+  country: 🇺US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.234-0253 | 61....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.234
@@ -1042,7 +1021,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.225-0238 | 61....
+  country: 🇺US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.225-0238 | 61....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.225
@@ -1050,7 +1030,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.162-5662 | 59....
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.162-5662 | 59....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.162
@@ -1058,7 +1039,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.153-0202 | 59....
+  country: 🇮🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.153-0202 | 59....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.153
@@ -1066,7 +1048,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.180-0206 | 59....
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.180-0206 | 59....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.180
@@ -1074,7 +1057,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.72-0295 | 59.6...
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.72-0295 | 59.6...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.72
@@ -1082,7 +1066,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.63-0239 | 59.5...
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.63-0239 | 59.5...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.63
@@ -1090,7 +1075,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-151.242.31.45-0292 | 58.0...
+  country: 🇷IR
+  name: 378,435,477,482,537,538|🇩🇪DE-151.242.31.45-0292 | 58.0...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.45
@@ -1098,7 +1084,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 378,477,482,537,538|🇩🇪DE-64.204.147.108-0312 | 56....
+  country: 🇸US
+  name: 378,435,477,482,537,538|🇩🇪DE-64.204.147.108-0312 | 56....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.108
@@ -1112,7 +1099,8 @@ proxies:
   server: 152.233.20.235
   type: ss
 - cipher: aes-256-gcm
-  name: 378,537,538|🇩🇪DE-64.204.147.198-0293 | 55....
+  country: 🇺US
+  name: 378,435,537,538|🇩🇪DE-64.204.147.198-0293 | 55....
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.198
@@ -1281,9 +1269,9 @@ proxies:
     path: /4ba99a39b90faa/
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-186.240.149.219-0944 #1'
+  name: 378,508,509,536,537,636|🇧🇷 巴西 006
   network: ws
-  port: 80
+  port: '80'
   server: 186.240.149.219
   servername: ''
   skip-cert-verify: false
@@ -1296,9 +1284,9 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-158.180.48.19-0959 #1'
+  name: 378,508,509,536,537,636|🇬🇧 英国 002
   network: ws
-  port: 23451
+  port: '23451'
   server: frankfurt.faforex.eu.org
   servername: ''
   skip-cert-verify: false
@@ -1311,9 +1299,9 @@ proxies:
     path: /itdog?ed=2560
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|DE-57.129.25.25-1111 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 002
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.25.25
   servername: ''
   skip-cert-verify: false
@@ -1326,9 +1314,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-57.129.24.130-1142 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 004
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.24.130
   servername: ''
   skip-cert-verify: false
@@ -1341,9 +1329,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-57.129.24.131-1143 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 005
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.24.131
   servername: ''
   skip-cert-verify: false
@@ -1356,9 +1344,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.25.20-1144 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 006
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.25.20
   servername: ''
   skip-cert-verify: false
@@ -1371,9 +1359,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.25.22-1145 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 007
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.25.22
   servername: ''
   skip-cert-verify: false
@@ -1386,9 +1374,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-57.129.25.23-1146 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 008
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.25.23
   servername: ''
   skip-cert-verify: false
@@ -1401,9 +1389,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.25.24-1147 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 009
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.25.24
   servername: ''
   skip-cert-verify: false
@@ -1416,9 +1404,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.25.26-1148 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 010
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.25.26
   servername: ''
   skip-cert-verify: false
@@ -1431,9 +1419,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.28.214-1149 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 011
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.28.214
   servername: ''
   skip-cert-verify: false
@@ -1446,9 +1434,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.28.216-1150 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 012
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.28.216
   servername: ''
   skip-cert-verify: false
@@ -1461,9 +1449,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.28.213-1151 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 013
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.28.213
   servername: ''
   skip-cert-verify: false
@@ -1476,9 +1464,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.28.63-1152 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 014
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.28.63
   servername: ''
   skip-cert-verify: false
@@ -1491,9 +1479,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.28.64-1153 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 015
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.28.64
   servername: ''
   skip-cert-verify: false
@@ -1506,9 +1494,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.59.195-1154 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 016
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.59.195
   servername: ''
   skip-cert-verify: false
@@ -1521,9 +1509,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.59.199-1155 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 017
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.59.199
   servername: ''
   skip-cert-verify: false
@@ -1536,9 +1524,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩DE-57.129.59.193-1156 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 018
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.59.193
   servername: ''
   skip-cert-verify: false
@@ -1551,9 +1539,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.59.200-1157 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 019
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.59.200
   servername: ''
   skip-cert-verify: false
@@ -1566,9 +1554,9 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩DE-57.129.59.201-1158 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 020
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.59.201
   servername: ''
   skip-cert-verify: false
@@ -1581,9 +1569,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.59.202-1159 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 021
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.59.202
   servername: ''
   skip-cert-verify: false
@@ -1596,9 +1584,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.64.157-1160 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 022
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.64.157
   servername: ''
   skip-cert-verify: false
@@ -1611,9 +1599,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.64.199-1161 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 023
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.64.199
   servername: ''
   skip-cert-verify: false
@@ -1626,9 +1614,9 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-57.129.64.238-1162 #1'
+  name: 378,508,509,536,537,636|🇧🇪 比利时 024
   network: ws
-  port: 443
+  port: '443'
   server: 57.129.64.238
   servername: ''
   skip-cert-verify: false
@@ -1641,9 +1629,9 @@ proxies:
     path: /linkvws
 - alterId: 64
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-89.163.247.25-1211 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 008
   network: ws
-  port: 30001
+  port: '30001'
   server: 89.163.247.25
   servername: ''
   skip-cert-verify: false
@@ -1656,9 +1644,9 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-64.190.63.222-1305 #1'
+  name: 378,508,509,536,537,636|🇺🇸 美国 282
   network: ws
-  port: 443
+  port: '443'
   server: cvywfavasdc.cymlr.xyz
   servername: ''
   skip-cert-verify: false
@@ -1671,9 +1659,9 @@ proxies:
     path: /ksebupo
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-64.190.63.222-1342 #1'
+  name: 378,508,509,536,537,636|🇺🇸 美国 309
   network: ws
-  port: 443
+  port: '443'
   server: khvwycch.cymlr.xyz
   servername: ''
   skip-cert-verify: false
@@ -1686,9 +1674,9 @@ proxies:
     path: /videnset
 - alterId: 64
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-157.90.33.73-1352 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 010
   network: ws
-  port: 443
+  port: '443'
   server: cdnde.irteyz.today
   servername: ''
   skip-cert-verify: false
@@ -1701,9 +1689,9 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-64.190.63.111-1410 #1'
+  name: 378,508,509,536,537,636|🇺🇸 美国 355
   network: ws
-  port: 80
+  port: '80'
   server: jpjoq.ftvpn.xyz
   servername: ''
   skip-cert-verify: false
@@ -1716,9 +1704,9 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-138.68.90.231-1432 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 011
   network: ws
-  port: 8080
+  port: '8080'
   server: 138.68.90.231
   servername: ''
   skip-cert-verify: false
@@ -1735,9 +1723,9 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,508,509,536,537|🇩🇪DE-157.90.20.18-1463 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 014
   network: http
-  port: 443
+  port: '443'
   server: 157.90.20.18
   servername: ''
   skip-cert-verify: false
@@ -1750,9 +1738,9 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,508,509,536,537|🇪DE-5.75.168.155-1464 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 015
   network: http
-  port: 443
+  port: '443'
   server: 5.75.168.155
   servername: ''
   skip-cert-verify: false
@@ -1765,9 +1753,9 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,508,509,536,537|🇩🇪DE-94.130.25.155-1465 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 016
   network: http
-  port: 443
+  port: '443'
   server: 94.130.25.155
   servername: ''
   skip-cert-verify: false
@@ -1780,9 +1768,9 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,508,509,536,537|🇩🇪DE-167.235.136.155-1466 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 017
   network: http
-  port: 443
+  port: '443'
   server: 167.235.136.155
   servername: ''
   skip-cert-verify: false
@@ -1795,9 +1783,9 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,508,509,536,537|🇪DE-5.75.247.192-1473 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 019
   network: http
-  port: 443
+  port: '443'
   server: 5.75.247.192
   servername: ''
   skip-cert-verify: false
@@ -1810,9 +1798,9 @@ proxies:
     method: GET
     path:
     - /
-  name: '378,508,509,536,537|🇪DE-88.198.104.211-1474 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 020
   network: http
-  port: 443
+  port: '443'
   server: 88.198.104.211
   servername: ''
   skip-cert-verify: false
@@ -1821,9 +1809,9 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-64.190.63.111-1477 #1'
+  name: 378,508,509,536,537,636|🇺🇸 美国 386
   network: ws
-  port: 443
+  port: '443'
   server: 17v2-cdn.hyproxy.xyz
   servername: ''
   skip-cert-verify: false
@@ -1836,9 +1824,9 @@ proxies:
     path: /hyproxy
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇪DE-64.190.63.222-1504 #1'
+  name: 378,508,509,536,537,636|🇺🇸 美国 404
   network: ws
-  port: 80
+  port: '80'
   server: gg1.tanglu.xyz
   servername: ''
   skip-cert-verify: false
@@ -1851,9 +1839,9 @@ proxies:
     path: /api/v3/download.getFile
 - alterId: 4
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-146.0.42.87-1525 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 021
   network: ws
-  port: 443
+  port: '443'
   server: 146.0.42.87
   servername: ''
   skip-cert-verify: false
@@ -1866,9 +1854,9 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '378,508,509,536,537|🇩🇪DE-165.227.175.88-1535 #1'
+  name: 378,508,509,536,537,636|🇩🇪 德国 022
   network: ws
-  port: 28164
+  port: '28164'
   server: 165.227.175.88
   servername: ''
   skip-cert-verify: false
@@ -1881,9 +1869,9 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '378,494,508,509,536,537|🇩🇪DE-178.83.45.188-1595 #1'
+  name: 378,494,508,509,536,537,636|🇨🇭 瑞士 002
   network: ws
-  port: 80
+  port: '80'
   server: 178.83.45.188
   servername: ''
   skip-cert-verify: false
@@ -1896,9 +1884,9 @@ proxies:
     path: /gla96UbKiaiR2OwHY1VF9A04F
 - alterId: 0
   cipher: auto
-  name: '378,494,508,509,536,537|🇩🇪DE-185.178.72.54-1602 #1'
+  name: 378,494,508,509,536,537,636|🇩🇪 德国 023
   network: ws
-  port: 2053
+  port: '2053'
   server: ger.traffic-tak.ir
   servername: ''
   skip-cert-verify: false
@@ -2271,15 +2259,18 @@ proxies:
   port: 30818
   server: wqfuinwqffq.dfcloud.xyz
   type: ss
-- name: '378,436,536,537|🇪DE-64.188.66.196-5616 #1'
+- country: 🇧GB
+  name: '378,435,436,536,537|🇪DE-64.188.66.196-5616 #1'
   password: 11559103-9993-4d00-b599-d6bcd8db2197
   port: 443
   server: free-v7-09.elbrusway.online
   skip-cert-verify: false
   sni: free-v7-09.elbrusway.online
   type: trojan
+  udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇪DE-151.242.31.108-5645 #1'
+  country: 🇷IR
+  name: '378,435,477,482,537|🇪DE-151.242.31.108-5645 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.108
@@ -2287,7 +2278,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-151.242.31.198-5646 #1'
+  country: 🇮🇷IR
+  name: '378,435,477,482,537|🇩🇪DE-151.242.31.198-5646 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.198
@@ -2295,7 +2287,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-151.242.31.90-5648 #1'
+  country: 🇷IR
+  name: '378,435,477,482,537|🇩🇪DE-151.242.31.90-5648 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.90
@@ -2303,25 +2296,29 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,537|🇪DE-151.242.31.81-5650 #1'
+  country: 🇷IR
+  name: '378,435,537|🇪DE-151.242.31.81-5650 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.81
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇪DE-64.204.147.27-5741 #1'
+  country: 🇺🇸US
+  name: '378,435,537|🇪DE-64.204.147.27-5741 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.27
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇪DE-64.204.147.90-5742 #1'
+  country: 🇸US
+  name: '378,435,537|🇪DE-64.204.147.90-5742 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.90
   type: ss
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-64.204.147.81-5744 #1'
+  country: 🇺US
+  name: '378,435,477,482,537|🇩🇪DE-64.204.147.81-5744 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.81
@@ -2329,7 +2326,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇪DE-64.204.147.117-5759 #1'
+  country: 🇺US
+  name: '378,435,477,482,537|🇪DE-64.204.147.117-5759 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.117
@@ -2337,7 +2335,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-64.204.147.9-5761 #1'
+  country: 🇺🇸US
+  name: '378,435,477,482,537|🇩🇪DE-64.204.147.9-5761 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.9
@@ -2345,7 +2344,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-64.204.147.126-5764 #1'
+  country: 🇺🇸US
+  name: '378,435,477,482,537|🇩🇪DE-64.204.147.126-5764 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.126
@@ -2353,7 +2353,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇪DE-64.204.147.99-5767 #1'
+  country: 🇺US
+  name: '378,435,477,482,537|🇪DE-64.204.147.99-5767 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.99
@@ -2361,7 +2362,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-64.204.147.18-5769 #1'
+  country: 🇺🇸US
+  name: '378,435,477,482,537|🇩🇪DE-64.204.147.18-5769 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.18
@@ -2369,19 +2371,22 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,537|🇩🇪DE-64.204.147.135-5770 #1'
+  country: 🇸US
+  name: '378,435,537|🇩🇪DE-64.204.147.135-5770 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.135
   type: ss
 - cipher: aes-256-gcm
-  name: '378,537|🇩🇪DE-64.204.147.45-5771 #1'
+  country: 🇺🇸US
+  name: '378,435,537|🇩🇪DE-64.204.147.45-5771 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.45
   type: ss
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-64.204.147.144-5772 #1'
+  country: 🇺US
+  name: '378,435,477,482,537|🇩🇪DE-64.204.147.144-5772 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.144
@@ -2389,13 +2394,15 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,537|🇩🇪DE-64.204.147.72-5773 #1'
+  country: 🇺🇸US
+  name: '378,435,537|🇩🇪DE-64.204.147.72-5773 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.72
   type: ss
 - cipher: aes-256-gcm
-  name: '378,477,482,537|🇩🇪DE-64.204.147.36-5774 #1'
+  country: 🇺US
+  name: '378,435,477,482,537|🇩🇪DE-64.204.147.36-5774 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.36
@@ -2403,7 +2410,8 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: '378,537|🇩🇪DE-64.204.147.63-5775 #1'
+  country: 🇺🇸US
+  name: '378,435,537|🇩🇪DE-64.204.147.63-5775 #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.63
@@ -2832,41 +2840,44 @@ proxies:
   skip-cert-verify: false
   sni: frtgrpc.mainssh.xyz
   type: trojan
-- name: 436|🇩🇪DE_11
+- country: 🇪DE
+  name: 435,436|🇩🇪DE_10
   password: '!!str 1234567890'
   port: 443
   server: 193.23.218.192
+  skip-cert-verify: true
   sni: kfm-bn0.pages.dev
   type: trojan
-- client-fingerprint: chrome
+  udp: true
+- client-fingerprint: ''
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #761'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1700'
   network: tcp
-  port: 8443
+  port: 52014
   reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  server: 48.102.35.157
-  servername: tradingview.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 158.173.199.16
+  servername: cloudflare.com
   tls: false
   type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #904'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1701'
   network: tcp
-  port: 443
+  port: 52014
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  server: 195.252.179.56
-  servername: key-master-saver.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 158.173.199.7
+  servername: cloudflare.com
   tls: false
   type: vless
-  uuid: 2af1d1f7-aabf-0004-9827-2a5d263bd59e
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1952'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1766'
   network: tcp
   port: 52014
   reality-opts:
@@ -2880,51 +2891,137 @@ proxies:
   ws-opts:
     headers:
       Host: '%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '438|🇩🇪DE_6|1.0MB/s | 更多节点: https:/...'
-  network: ws
-  port: 443
-  server: aws28-0cb6.ir-learn.com
-  servername: aws28-0cb6.ir-learn.com
-  tls: true
-  type: vless
-  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
-  ws-opts:
-    path: '%2FCpanel%2FApi%2FLogs%2Fkey%3Dm2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8'
-- client-fingerprint: ''
-  flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #3046'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 0Ja5mPh9DFuigzQVeCBS-IXirEU4SrK6Q5IL0zhkJTE
-    short-id: ddb51529ec3fe73a
-  server: 45.13.226.225
-  servername: www.ubuntu.com
-  tls: false
-  type: vless
-  uuid: b28b961d-a230-4259-918d-57230f1a74eb
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #3917'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1804'
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 57.129.76.106
+  servername: adfstat.yandex.ru
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1820'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 64.204.147.232
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1921'
   network: tcp
   port: 443
   reality-opts:
-    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
-    short-id: b7f1063a40
-  server: 31.77.10.49
-  servername: www.nvidia.com
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: 104.224.47.123
+  servername: mother-earth.fyi
   tls: false
   type: vless
-  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
-- name: '438,453,456|🇩🇪DE_105|550KB/s|K001-260618 [... #1'
-  password: f50c6965-df53-46fb-8015-bb7633af6835
-  port: 57733
-  server: 45.132.245.195
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #2147'
+  network: xhttp
+  port: 8443
+  server: 103.27.157.217
+  servername: de2.relayhub.icu
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    headers:
+      Host: 103.27.157.217
+    path: /connect
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #2148'
+  network: xhttp
+  port: 8443
+  server: 103.27.157.221
+  servername: de2.relayhub.icu
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
+    path: /connect
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 438,494,580|🇩🇪DE_119|4.6MB/s|A004-260618 0...
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  server: 82.118.19.153
+  servername: www.cloudflare.com
   skip-cert-verify: true
-  sni: qq.edgeo.site
+  tls: false
+  type: vless
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #3011'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
+    short-id: c44bcdb731f12c41
+  server: 31.70.206.203
+  servername: storage.yandexcloud.net
+  tls: false
+  type: vless
+  uuid: cb50423e-92a1-4afb-b767-8bd6bc435b67
+  ws-opts:
+    headers:
+      Host: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 438,494,580|未知 VLESS-1042 | free-nodes
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 82.39.171.12
+  servername: yahoo.com
+  tls: false
+  type: vless
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #3619'
+  network: tcp
+  port: 31012
+  reality-opts:
+    public-key: 0gn5xUYhgS8PJZGSuJDhT3jNchLO4d0HN0a3r3mXEXw
+    short-id: 73c3c657
+  server: 45.132.245.195
+  servername: apple.com
+  tls: false
+  type: vless
+  uuid: f50c6965-df53-46fb-8015-bb7633af6835
+- name: '438,453,456|🇩🇪DE_102|735KB/s|M003-260806 [... #1'
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 195.128.101.253
+  sni: ka2.freeguard.org
   tls: false
   type: hysteria2
 - client-fingerprint: qq
@@ -3010,7 +3107,7 @@ proxies:
       Host: round-haze-8783.294.workers.dev
     path: '%2Fpyip%3DTelegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2'
 - client-fingerprint: chrome
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1052'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #950'
   network: xhttp
   port: 443
   server: dey.lnmarketplace.net
@@ -3060,7 +3157,7 @@ proxies:
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6817'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6435'
   network: tcp
   port: 4443
   server: 57.131.151.126
@@ -3083,7 +3180,7 @@ proxies:
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6106'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5781'
   network: tcp
   port: 1270
   server: 151.242.31.125
@@ -3132,7 +3229,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: pl11grpc1212aa410b
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4071'
+  name: '453,456|DE德国(mibei77.com 米贝节点分享) #18'
   network: grpc
   port: 36443
   reality-opts:
@@ -3197,9 +3294,9 @@ proxies:
     headers:
       Host: 185.132.55.139
     path: '%2Fapi%2Fv4%2Fmedia%2Fsession%2Fpoll'
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1866'
+  name: '453,456|🇩🇪DE_95|515KB/s|M003-260806 [2... #1'
   network: tcp
   port: 52014
   reality-opts:
@@ -3210,13 +3307,6 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '453,456|🇩🇪DE_102|735KB/s|M003-260806 [... #1'
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 195.128.101.253
-  sni: ka2.freeguard.org
-  tls: false
-  type: hysteria2
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: '453,456|🇩🇪DE_127|516KB/s|B004-260618 [... #1'
@@ -3232,15 +3322,15 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6526'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5069'
   network: tcp
-  port: 11371
+  port: '11371'
   server: 217.216.243.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #2505'
+- name: '453,456,477,482,494|🔥Join+Telegram:@Farah_VPN🟣 #2232'
   network: tcp
   packet-encoding: xudp
   port: 49313
@@ -3254,7 +3344,7 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #2014'
+  name: '453,456|🇩🇪DE_165|514KB/s|M003-260806 [... #1'
   network: tcp
   port: 52014
   reality-opts:
@@ -3281,7 +3371,7 @@ proxies:
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: e5a7bdb1f8ee
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1240'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1144'
   network: grpc
   port: 443
   reality-opts:
@@ -3307,17 +3397,17 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5274'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4505'
   network: tcp
-  port: 11371
+  port: '11371'
   server: 151.242.31.168
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #2010'
+  name: '453,456|🇩🇪DE_133|513KB/s|A001-260618 [... #1'
   network: tcp
   port: 52014
   reality-opts:
@@ -3334,7 +3424,7 @@ proxies:
     path: '%2F'
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6851'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5474'
   network: tcp
   port: 1270
   server: 64.204.147.26
@@ -3357,7 +3447,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5264'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5283'
   network: tcp
   port: 1270
   server: 151.242.31.80
@@ -3380,9 +3470,9 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494,508,509|英国 026 #1'
+  name: 453,456,494,508,509,636|🇬🇧 英国 026
   network: tcp
-  port: 1270
+  port: '1270'
   server: 178.208.186.8
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -3406,9 +3496,17 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
+- name: '453,456|🇩🇪DE_105|550KB/s|K001-260618 [... #1'
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  port: 57733
+  server: 45.132.245.195
+  skip-cert-verify: true
+  sni: qq.edgeo.site
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1913'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1738'
   network: tcp
   port: 52014
   reality-opts:
@@ -3419,12 +3517,9 @@ proxies:
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  ws-opts:
-    headers:
-      Host: cloudflare.com
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1864'
+  name: '453,456|🇩🇪DE_137|512KB/s|M003-260806 [... #1'
   network: tcp
   port: 52014
   reality-opts:
@@ -3478,7 +3573,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4402'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4146'
   network: tcp
   port: '11371'
   server: 82.153.62.114
@@ -3488,7 +3583,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4283'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #3942'
   network: tcp
   port: '11371'
   server: 64.204.147.69
@@ -3498,9 +3593,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '453,456,494,508,509|伊朗 016 #1'
+  name: 453,456,494,508,509,636|🇮🇷 伊朗 016
   network: tcp
-  port: 1270
+  port: '1270'
   server: 151.242.31.98
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -3509,7 +3604,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #2013'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1823'
   network: tcp
   port: 52014
   reality-opts:
@@ -3522,7 +3617,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4657'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4525'
   network: tcp
   port: '11371'
   server: 151.242.31.114
@@ -3545,7 +3640,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6107'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5782'
   network: tcp
   port: 1270
   server: 151.242.31.152
@@ -3555,9 +3650,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5263'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #4553'
   network: tcp
-  port: 1270
+  port: '1270'
   server: 151.242.31.8
   servername: xmfhlpy.com
   tls: true
@@ -3579,7 +3674,7 @@ proxies:
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - alterId: 0
   cipher: auto
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #6104'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #5777'
   network: tcp
   port: 11371
   server: 151.242.31.60
@@ -3602,7 +3697,7 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #2008'
+  name: '453,456,494|🔥Join+Telegram:@Farah_VPN🟣 #1819'
   network: tcp
   port: 52014
   reality-opts:
@@ -3669,26 +3764,13 @@ proxies:
   uuid: c5694dc5-39fd-4a92-8430-3837baa522a3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '456,494|🔥Join+Telegram:@Farah_VPN🟣 #2015'
+  name: '456,494|🔥Join+Telegram:@Farah_VPN🟣 #1824'
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   server: 64.204.147.88
-  servername: cloudflare.com
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: '456|DE德国(mibei77.com 米贝节点分享) #11'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 64.204.147.232
   servername: cloudflare.com
   tls: false
   type: vless
@@ -3772,9 +3854,9 @@ proxies:
     headers:
       Host: plpl4354.skiki.pro
     path: '%2F953c3e13a98a06d0'
-- client-fingerprint: qq
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '456|DE德国(mibei77.com 米贝节点分享) #38'
+  name: '456,494|🔥Join+Telegram:@Farah_VPN🟣 #3501'
   network: tcp
   port: 8443
   reality-opts:
@@ -3836,9 +3918,9 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: '456,494,508,509|英国 052 #1'
+  name: 456,494,508,509,636|🇬🇧 英国 052
   network: tcp
-  port: 1270
+  port: '1270'
   server: 178.208.178.8
   servername: xmfhlpy.com
   skip-cert-verify: true
@@ -4800,32 +4882,122 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- client-fingerprint: firefox
-  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #15'
-  network: xhttp
-  port: 443
+- client-fingerprint: chrome
+  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #18'
+  network: tcp
+  port: 31017
   reality-opts:
-    public-key: K9gfrPLqa7i0LiikIKrSp6qcUlGsUZ2vRL8at4LFoSs
-    short-id: 11e4c4d6bca470a5
-  server: ww.fervian.ir
-  servername: www.cloudflare.com
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
+  server: vh-pan-17.kingmna.com
+  servername: aws.amazon.com
   tls: false
   type: vless
-  uuid: 02f56b3e-0fb0-4ce9-a6fa-fca46fdfcd79
+  uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
   ws-opts:
-    path: /
+    headers:
+      Host: '%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F'
+- client-fingerprint: chrome
+  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #19'
+  network: tcp
+  port: 31019
+  reality-opts:
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
+  server: vh-pan-19.kingmna.com
+  servername: aws.amazon.com
+  tls: false
+  type: vless
+  uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
+  ws-opts:
+    headers:
+      Host: '%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F'
+- client-fingerprint: chrome
+  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #20'
+  network: tcp
+  port: 31039
+  reality-opts:
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
+  server: vh-pan-39.kingmna.com
+  servername: aws.amazon.com
+  tls: false
+  type: vless
+  uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
+  ws-opts:
+    headers:
+      Host: '%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F'
+- client-fingerprint: chrome
+  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #21'
+  network: tcp
+  port: 31041
+  reality-opts:
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
+  server: vh-pan-41.kingmna.com
+  servername: aws.amazon.com
+  tls: false
+  type: vless
+  uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
+  ws-opts:
+    headers:
+      Host: '%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F'
+- client-fingerprint: chrome
+  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #23'
+  network: tcp
+  port: 31045
+  reality-opts:
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
+  server: vh-pan-45.kingmna.com
+  servername: aws.amazon.com
+  tls: false
+  type: vless
+  uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
+  ws-opts:
+    headers:
+      Host: '%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F'
+- client-fingerprint: chrome
+  name: '494|🇩🇪 🔥Join+Telegram:@Farah_VPN🟣 #24'
+  network: tcp
+  port: 31047
+  reality-opts:
+    public-key: 7bYUXf_BxTl2tokOjrHmVKS9QxJi65s_kdsLrUfGqWQ
+    short-id: b6195160d1118229
+  server: vh-pan-47.kingmna.com
+  servername: aws.amazon.com
+  tls: false
+  type: vless
+  uuid: 3c681643-8151-4047-8d81-d99f6396b6d7
+  ws-opts:
+    headers:
+      Host: '%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F'
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '494|🔥Join+Telegram:@Farah_VPN🟣 #2137'
+  name: '494|🔥Join+Telegram:@Farah_VPN🟣 #2367'
   network: tcp
-  port: 443
+  port: 3939
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: 104.224.47.123
-  servername: mother-earth.fyi
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
   tls: false
   type: vless
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  uuid: 91f2eed2-8764-4838-b5e1-1ab74a669ea6
+  ws-opts:
+    path: /@zibanabz
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '502,551|🇩🇪DE_4|4.4MB/s #1'
+  port: 443
+  server: c1f801b9.rasterparcel.tech
+  servername: c1f801b9.rasterparcel.tech
+  tls: true
+  type: vless
+  uuid: 0ced2225-8810-4154-893b-9089368af67d
 - client-fingerprint: chrome
   flow: ''
   name: '508,509|德国 031 #1'
@@ -4911,6 +5083,19 @@ proxies:
   udp: true
   uuid: 38d9aa32-f728-489d-84f9-0e9a76970ce1
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '508,509|德国 046 #1'
+  network: tcp
+  port: 443
+  server: 157.180.81.207
+  servername: tcptlsdigikala.savfasf.ir.
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 44285ef8-77e0-4d48-a1fc-e5cf58898f87
+- client-fingerprint: chrome
   name: '508,509|德国 047 #1'
   network: xhttp
   port: 8443
@@ -4934,6 +5119,21 @@ proxies:
   type: vless
   udp: true
   uuid: 501dd094-eb7e-4c52-9457-04333cc04744
+- name: '508,509|德国 052 #1'
+  network: ws
+  port: 443
+  server: 37.120.188.7
+  servername: 37.120.188.7
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
+  ws-opts:
+    headers:
+      Host: 37.120.188.7
+    path: /
 - client-fingerprint: chrome
   name: '508,509|德国 054 #1'
   network: ws
@@ -5127,21 +5327,6 @@ proxies:
   type: vless
   udp: true
   uuid: d0b92962-b469-47df-845d-2488b7eea9b7
-- name: '508,509|德国 092 #1'
-  network: ws
-  port: 443
-  server: 5.45.111.195
-  servername: p9cw2r4uvu.ts.xiu001.cc.cd
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
-  ws-opts:
-    headers:
-      Host: p9cw2r4uvu.ts.xiu001.cc.cd
-    path: /pg/li8571-f86256e9bb5299f2
 - client-fingerprint: chrome
   name: '508,509|德国 093 #1'
   network: ws
@@ -5170,6 +5355,16 @@ proxies:
   type: vless
   udp: true
   uuid: f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a
+- name: '508,509|德国 096 #1'
+  network: tcp
+  port: 8080
+  server: 91.107.148.88
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: faa08775-2a08-4631-8de5-a3f510275c4d
 - client-fingerprint: chrome
   flow: ''
   name: '508,509|德国 097 #1'
@@ -5188,9 +5383,9 @@ proxies:
       Host: nam.node-37.ir
 - alterId: 0
   cipher: auto
-  name: '508,509|德国 099 #1'
+  name: 508,509,636|🇩🇪 德国 099
   network: tcp
-  port: 8443
+  port: '8443'
   server: kz-v2ray.ipracevpn.com
   skip-cert-verify: true
   tls: true
@@ -5224,6 +5419,22 @@ proxies:
   protocol-param: ''
   server: glimmerdsds.sdl-sz.com
   type: ssr
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 548|德国_黑森州_03
+  network: ws
+  port: 443
+  server: 130.17.13.115
+  servername: app-base-njw3ky.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
+  ws-opts:
+    headers:
+      Host: app-base-njw3ky.pages.dev
+    path: /ws?ip=130.17.13.115:443
 - cipher: chacha20-ietf-poly1305
   name: 558|0|国 01 | 1x DE
   password: 035ceef0-c949-4e4e-bcaa-aaaafb9d0549
@@ -5238,18 +5449,61 @@ proxies:
   server: free.2weradf.xyz
   type: ss
   udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '566|🇩🇪 德国 | DEU 7 #4'
-  port: 443
-  server: 188.40.20.154
-  skip-cert-verify: true
-  tls: false
-  type: vmess
+- client-fingerprint: unsafe
+  name: 566|🇩🇪 德国 | DEU
+  network: ws
+  port: 2083
+  server: openai.com
+  servername: mizan.testupload.ir
+  tls: true
+  type: vless
   udp: true
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
+  uuid: 2ca3acb7-7528-45ab-b1f6-ecf27a3f5ed5
+  ws-opts:
+    headers:
+      Host: mizan.testupload.ir
+    path: /ghortangooleh
+- client-fingerprint: edge
+  name: 566|🇩🇪 德国 | DEU 2
+  network: tcp
+  port: 6655
+  reality-opts:
+    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
+    short-id: 6ab3373ea7da156f
+  server: static5.cnavippanel.com
+  servername: tgju.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 566|🇩🇪 德国 | DEU 3
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  server: 144.31.150.26
+  servername: fi-outgress.cdn.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 566|🇩🇪 德国 | DEU 5
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  server: 144.31.150.14
+  servername: fi-outgress.cdn.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
 - name: '580|DE德国(mibei77.com 米贝节点分享) #42'
   network: ws
   password: humanity

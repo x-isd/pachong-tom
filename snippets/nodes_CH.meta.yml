@@ -10,12 +10,8 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 340,502,514,551,566|🇨🇭 瑞士 | CHE
-  network: tcp
+  name: '340,502,514,551|🇨🇭 瑞士 | CHE #1 #3'
   port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
   server: 178.83.209.16
   servername: cloudflare.com
   tls: true
@@ -104,16 +100,33 @@ proxies:
   port: 443
   server: 156.146.62.160
   type: ss
-- name: '378,436,536,537|CH-208.69.78.33-5803 #1'
+- country: 🏁ZZ
+  name: '378,435,436,536,537|CH-208.69.78.33-5803 #1'
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 208.69.78.33
   skip-cert-verify: false
   type: trojan
+  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1231'
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1126'
+  network: xhttp
+  port: 8010
+  server: 185.103.164.69
+  servername: ch3.skskks.top
+  tls: true
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  ws-opts:
+    headers:
+      Host: ch3.skskks.top
+    path: /xh
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1136'
   network: xhttp
   port: 8010
   server: ch3.skskks.top
@@ -126,16 +139,22 @@ proxies:
     headers:
       Host: ch3.skskks.top
     path: '%2Fxh'
-- name: 438,453,456,580|🇨🇭CH_5|325KB/s|R002-260618 01
-  obfs: salamander
-  obfs-password: c13f29db6a638ad2b211b9ce2669ef27
-  password: 3a702d4d1de4949005d8431220e040fb
-  port: 443
-  server: 152.67.75.161
-  skip-cert-verify: true
-  sni: www.bing.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '438,494|🔥Join+Telegram:@Farah_VPN🟣 #1681'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.50.214.5
+  servername: cloudflare.com
   tls: false
-  type: hysteria2
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  ws-opts:
+    headers:
+      Host: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '453,456,580|🇨🇭CH瑞士丨yoyapai.com #6'
@@ -188,6 +207,16 @@ proxies:
   tls: false
   type: vless
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- name: 453,456,580|🇨🇭CH_5|325KB/s|R002-260618 01
+  obfs: salamander
+  obfs-password: c13f29db6a638ad2b211b9ce2669ef27
+  password: 3a702d4d1de4949005d8431220e040fb
+  port: 443
+  server: 152.67.75.161
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - name: '453,456|🇨🇭CH_52|540KB/s|A004-260618 [d... #1'
   password: 84a506ca5aca505696a454d828420b3f
   port: 50160
